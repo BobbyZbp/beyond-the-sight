@@ -1,0 +1,13 @@
+row,point,items_expected,items_found,missing,extra,N_values,K_mismatch,weight_sum_bad,nonfinite,pass,folder
+A0,0,126,126,0,0,1000,0,0,0,True,/pscratch/sd/r/olduser/rfr/stage0_v3/ROLEFIX_CANDIDATE/run_p0_piece00/forecasts/A0
+A0,2,126,126,0,0,1000,0,0,0,True,/pscratch/sd/r/olduser/rfr/stage0_v3/ROLEFIX_CANDIDATE/run_p2_piece00/forecasts/A0
+A0,8,126,126,0,0,1000,0,0,0,True,/pscratch/sd/r/olduser/rfr/stage0_v3/ROLEFIX_CANDIDATE/run_p8_piece00/forecasts/A0
+B2,0,126,126,0,0,1,0,0,0,False,/pscratch/sd/r/olduser/rfr/stage0_v3/ROLEFIX_CANDIDATE/run_p0_piece00/forecasts/B2
+B2,2,126,126,0,0,1,0,0,0,False,/pscratch/sd/r/olduser/rfr/stage0_v3/ROLEFIX_CANDIDATE/run_p2_piece00/forecasts/B2
+B2,8,126,126,0,0,1,0,0,0,False,/pscratch/sd/r/olduser/rfr/stage0_v3/ROLEFIX_CANDIDATE/run_p8_piece00/forecasts/B2
+STEPB2M,0,126,126,0,0,1000,0,0,0,True,/pscratch/sd/r/olduser/rfr/stage0_v3/ROLEFIX_CANDIDATE/run_p0_modelb/forecasts/STEPB2M
+STEPB2M,2,126,126,0,0,1000,0,0,0,True,/pscratch/sd/r/olduser/rfr/stage0_v3/ROLEFIX_CANDIDATE/run_p2_modelb/forecasts/STEPB2M
+STEPB2M,8,126,126,0,0,1000,0,0,0,True,/pscratch/sd/r/olduser/rfr/stage0_v3/ROLEFIX_CANDIDATE/run_p8_modelb/forecasts/STEPB2M
+ORACLE,0,126,126,0,0,500,0,0,0,False,/pscratch/sd/r/olduser/rfr/gs_physics_filter/oracle_corrected_126_N500/oracle_p0
+ORACLE,2,126,126,0,0,500,0,0,0,False,/pscratch/sd/r/olduser/rfr/gs_physics_filter/oracle_corrected_126_N500/oracle_p2
+ORACLE,8,126,126,0,0,500,0,0,0,False,/pscratch/sd/r/olduser/rfr/gs_physics_filter/oracle_corrected_126_N500/oracle_p8

@@ -1,0 +1,11 @@
+group,label,count,n,share,wilson_lo,wilson_hi,source
+M,STILL,17,40,0.425,0.285,0.578,oov2/audit/f1p8 (labels LABELS.csv; panels audit/f1p8/panels)
+M,DISPLACED,1,40,0.025,0.004,0.129,oov2/audit/f1p8 (labels LABELS.csv; panels audit/f1p8/panels)
+M,FELL,1,40,0.025,0.004,0.129,oov2/audit/f1p8 (labels LABELS.csv; panels audit/f1p8/panels)
+M,ARTIFACT,20,40,0.500,0.352,0.648,oov2/audit/f1p8 (labels LABELS.csv; panels audit/f1p8/panels)
+M,UNCLEAR,1,40,0.025,0.004,0.129,oov2/audit/f1p8 (labels LABELS.csv; panels audit/f1p8/panels)
+N,STILL,34,40,0.850,0.709,0.929,oov2/audit/f1p8 (labels LABELS.csv; panels audit/f1p8/panels)
+N,DISPLACED,0,40,0.000,-0.000,0.088,oov2/audit/f1p8 (labels LABELS.csv; panels audit/f1p8/panels)
+N,FELL,0,40,0.000,-0.000,0.088,oov2/audit/f1p8 (labels LABELS.csv; panels audit/f1p8/panels)
+N,ARTIFACT,6,40,0.150,0.071,0.291,oov2/audit/f1p8 (labels LABELS.csv; panels audit/f1p8/panels)
+N,UNCLEAR,0,40,0.000,-0.000,0.088,oov2/audit/f1p8 (labels LABELS.csv; panels audit/f1p8/panels)

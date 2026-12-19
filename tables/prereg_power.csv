@@ -1,0 +1,21 @@
+condition,text,point,pass_share,median_stat,stat_q05,stat_q95,median_ci_lo,median_ci_hi,dev126_stat,n_subsets,subset_size,boot
+A1,"d' method - d' base VACE-1.3B seed 0, +0, CI above 0",+0,0.9985,0.9697,0.7451,1.2201,0.5060,1.4363,0.9742,2000,80,1000
+A2,"d' method - d' LTX-Video seed 0, +0, CI above 0",+0,0.8650,0.8517,0.4965,1.0530,0.1714,1.2266,0.8521,2000,80,1000
+A3,"d' method - d' VACE-14B seed 0, +0, CI above 0",+0,1.0000,1.2178,1.0528,1.3696,0.9164,1.5261,1.2162,2000,80,1000
+A4,"H3 method - H3 base seed 0, +0, >= .30 and CI above 0",+0,1.0000,0.5192,0.4805,0.5569,0.4435,0.5941,0.5188,2000,80,1000
+A5,"d' method - d' base seed 0, +2, CI above 0",+2,1.0000,0.9580,0.7912,1.1194,0.6329,1.2965,0.9613,2000,80,1000
+B1,"coverage@4 pictures method - base (4 seeds), +0, CI above 0",+0,1.0000,0.2625,0.2125,0.3125,0.1625,0.3625,0.2619,2000,80,1000
+B2,"coverage@4 pictures method - base (4 seeds), +2, CI above 0",+2,1.0000,0.4125,0.3625,0.4625,0.3000,0.5250,0.4127,2000,80,1000
+B3,"coverage@4 pictures method - LTX-Video (4 seeds), +0, CI above 0",+0,1.0000,0.2750,0.2250,0.3125,0.1750,0.3750,0.2698,2000,80,1000
+B4,"coverage@4 pictures method - LTX-Video (4 seeds), +2, CI above 0",+2,1.0000,0.3375,0.2750,0.3875,0.2250,0.4500,0.3333,2000,80,1000
+B5,"coverage@4 state method - without the gate (SYSMW), +0, CI above 0",+0,0.8815,0.0625,0.0375,0.0875,0.0125,0.1250,0.0635,2000,80,1000
+C1,"F3 method - F3 naive sample 0 (same renderer), +0, CI below 0",+0,0.4500,-0.0649,-0.1010,-0.0299,-0.1328,0.0024,-0.0658,2000,80,1000
+C2,"F3 method - F3 naive sample 0 (same renderer), +2, CI below 0",+2,0.3080,-0.0518,-0.0829,-0.0208,-0.1138,0.0082,-0.0526,2000,80,1000
+C3,"F3 method - F3 VACE-14B seed 0, +0, CI below 0",+0,1.0000,-0.4987,-0.5387,-0.4532,-0.5814,-0.4121,-0.4984,2000,80,1000
+C4,"F3 method - (F3 real-frame read-out + .03) <= 0, +0 (point estimate, old main-rule limit)",+0,0.0000,0.1569,0.1321,0.1821,0.1111,0.2083,0.1562,2000,80,1000
+D1,"state 'fell' d' method - naive sample 0, +0, CI above 0",+0,0.9095,0.3985,0.2549,0.5420,0.1161,0.6815,0.4008,2000,80,1000
+E1,"EXPECTATION: d' frozen video - d' method, +2 (pass = CI above 0)",+2,1.0000,1.1120,0.9750,1.2360,0.8449,1.3556,1.2438,2000,80,1000
+E2,"EXPECTATION: coverage@1 state rule gate - method, +0 (pass = CI above 0)",+0,0.0100,0.0250,-0.0250,0.0625,-0.0625,0.1125,0.0238,2000,80,1000
+E3,"EXPECTATION: coverage@1 state rule gate - method, +2 (pass = CI above 0)",+2,0.0035,0.0125,-0.0375,0.0500,-0.0753,0.1000,0.0079,2000,80,1000
+E4,"EXPECTATION: coverage@1 state rule gate same filter as ours (A0) - method, +0 (pass = CI above 0)",+0,0.0015,0.0000,-0.0375,0.0375,-0.0625,0.0625,0.0000,2000,80,1000
+E5,"EXPECTATION: coverage@1 state rule gate same filter as ours (A0) - method, +2 (pass = CI above 0)",+2,0.0000,-0.0250,-0.0625,0.0125,-0.1000,0.0625,-0.0238,2000,80,1000

@@ -1,0 +1,21 @@
+point,quantity,subset,n,value,lo,hi,note
++0,AUROC of u for c = 0,all,126,0.6466,0.4649,0.8219,0 resamples dropped (one class)
++0,accuracy of future 1 (c),all,126,0.1270,0.0714,0.1905,
++0,coverage@4,all,126,0.3651,0.2778,0.4524,
++0,u,all,126,0.6931,0.6527,0.7314,
++0,accuracy of future 1 (c),most confident 25%,32,0.2812,,,lowest u first; max u in subset 0.6281
++0,coverage@4,most confident 25%,32,0.6875,,,lowest u first; max u in subset 0.6281
++0,accuracy of future 1 (c),most confident 50%,63,0.1587,,,lowest u first; max u in subset 0.7714
++0,coverage@4,most confident 50%,63,0.4921,,,lowest u first; max u in subset 0.7714
++0,accuracy of future 1 (c),most confident 75%,94,0.1277,,,lowest u first; max u in subset 0.8368
++0,coverage@4,most confident 75%,94,0.4149,,,lowest u first; max u in subset 0.8368
++2,AUROC of u for c = 0,all,126,0.7628,0.6633,0.8509,0 resamples dropped (one class)
++2,accuracy of future 1 (c),all,126,0.2222,0.1508,0.2937,
++2,coverage@4,all,126,0.5635,0.4762,0.6508,
++2,u,all,126,0.4254,0.3874,0.4629,
++2,accuracy of future 1 (c),most confident 25%,32,0.4062,,,lowest u first; max u in subset 0.2586
++2,coverage@4,most confident 25%,32,0.7188,,,lowest u first; max u in subset 0.2586
++2,accuracy of future 1 (c),most confident 50%,63,0.3492,,,lowest u first; max u in subset 0.4155
++2,coverage@4,most confident 50%,63,0.6984,,,lowest u first; max u in subset 0.4155
++2,accuracy of future 1 (c),most confident 75%,94,0.2872,,,lowest u first; max u in subset 0.5905
++2,coverage@4,most confident 75%,94,0.6277,,,lowest u first; max u in subset 0.5905

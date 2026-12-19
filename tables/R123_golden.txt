@@ -1,0 +1,32 @@
+# golden checks of code/results_r123.py, 2026-12-12 12:13:41
+pass,readout4.py sha256,5e8782b545cff02a
+pass,video_rows_r4 ALL126 +0 (11 rows x 2 subsets),identical lines
+pass,video_rows_r4 ALL126 +2 (10 rows x 2 subsets),identical lines
+pass,video_rows_r4 SUB_COGVX5BI2V +0 (3 rows x 2 subsets),identical lines
+pass,video_rows_r4 SUB_COGVX5BI2V +2 (3 rows x 2 subsets),identical lines
+pass,video_rows_r4 SUB_WANI2V14B +0 (3 rows x 2 subsets),identical lines
+pass,video_rows_r4 SUB_WANI2V14B +2 (3 rows x 2 subsets),identical lines
+pass,C44 +0 system samples 0-2 H3/F3,(0.564, 0.185) target (0.564, 0.185)
+pass,C44 / V19 +0 Gate dF3 vs naive samples 0-2,-0.0669 [-0.1095, -0.0238] target (-0.067, -0.11, -0.024)
+pass,C44 / V19 +0 Gate dH3 vs naive samples 0-2,0.1011 [0.0531, 0.1488] target (0.101, 0.053, 0.149)
+pass,C44 / V19 +0 Gate dF3 vs naive sample 0,-0.0652 [-0.1183, -0.0124] target (-0.065, -0.118, -0.012)
+pass,C44 / V19 +0 Gate dH3 vs naive sample 0,0.0877 [0.0218, 0.1505] target (0.088, 0.022, 0.15)
+pass,C44 +2 system samples 0-2 H3/F3,(0.724, 0.175) target (0.724, 0.175)
+pass,C44 / V19 +2 Gate dF3 vs naive samples 0-2,-0.0450 [-0.0787, -0.0115] target (-0.045, -0.079, -0.012)
+pass,C44 / V19 +2 Gate dH3 vs naive samples 0-2,-0.0042 [-0.0391, 0.0285] target (-0.004, -0.039, 0.028)
+pass,C44 / V19 +2 Gate dF3 vs naive sample 0,-0.0488 [-0.0977, -0.0006] target (-0.049, -0.098, -0.001)
+pass,C44 / V19 +2 Gate dH3 vs naive sample 0,0.0067 [-0.0416, 0.0521] target (0.007, -0.042, 0.052)
+pass,sys_futures.csv +0 (56 lines),identical
+pass,+0 SYS-M / SYSMW K = 1, 2 draws are prefixes of the stored four,126 recordings
+pass,sys_futures.csv +2 (56 lines),identical
+pass,+2 SYS-M / SYSMW K = 1, 2 draws are prefixes of the stored four,126 recordings
+pass,sys_futures.csv +8 (56 lines),identical
+pass,+8 SYS-M / SYSMW K = 1, 2 draws are prefixes of the stored four,126 recordings
+pass,+0 state scored set = video 1,007 set; state truth = pins outcome,1007 vs 1007 objects, truth equal True
+pass,+0 harness state vectors = ensemble moved matrix (SYS-M, SYSMW, NAIVE; 126 x 3),0 recordings differ
+pass,+0 RULEGATE samples 0-2 H/F/d' = sys_rulegate.csv,0.5547/0.2752/0.7332 vs 0.5547/0.2752/0.7332
+pass,+2 state scored set = video 1,007 set; state truth = pins outcome,1007 vs 1007 objects, truth equal True
+pass,+2 harness state vectors = ensemble moved matrix (SYS-M, SYSMW, NAIVE; 126 x 3),0 recordings differ
+pass,+2 RULEGATE samples 0-2 H/F/d' = sys_rulegate.csv,0.7970/0.2286/1.5702 vs 0.7970/0.2286/1.5702
+pass,+0 ensemble upper bound (scored set),0.8968 target 0.897
+pass,+2 ensemble upper bound (scored set),0.8492 target 0.849

@@ -1,0 +1,122 @@
+point,row,name,level,K,K_available,n_rec,coverage,lo,hi,method_state_same_recs,M_state_minus_row,diff_lo,diff_hi,method_picture_same_recs,M_picture_minus_row,pdiff_lo,pdiff_hi,note
++0,SYS-M,our method (state level),state,1,4,126,0.0873,0.0397,0.1349,0.0873,,,,0.0714,-0.0159,-0.0397,0.0000,
++0,SYS-M,our method (state level),state,2,4,126,0.2460,0.1746,0.3175,0.2460,,,,0.2222,-0.0238,-0.0556,0.0000,
++0,SYS-M,our method (state level),state,3,4,126,0.2937,0.2143,0.3730,0.2937,,,,0.2698,-0.0238,-0.0556,0.0000,
++0,SYS-M,our method (state level),state,4,4,126,0.3333,0.2540,0.4206,0.3333,,,,0.3016,-0.0317,-0.0635,-0.0079,
++0,SYSMW,"without the gate (top-4 physics, state level)",state,1,4,126,0.0873,0.0397,0.1349,0.0873,0.0000,0.0000,0.0000,0.0714,-0.0159,-0.0397,0.0000,
++0,SYSMW,"without the gate (top-4 physics, state level)",state,2,4,126,0.1825,0.1190,0.2540,0.2460,0.0635,0.0238,0.1111,0.2222,0.0397,-0.0079,0.0873,
++0,SYSMW,"without the gate (top-4 physics, state level)",state,3,4,126,0.2381,0.1667,0.3095,0.2937,0.0556,0.0238,0.0952,0.2698,0.0317,-0.0159,0.0794,
++0,SYSMW,"without the gate (top-4 physics, state level)",state,4,4,126,0.2698,0.1905,0.3492,0.3333,0.0635,0.0238,0.1111,0.3016,0.0317,-0.0159,0.0794,
++0,NAIVE_STATE,"naive physics (state level, first K of the 4 rendered draws)",state,1,4,126,0.0952,0.0476,0.1508,0.0873,-0.0079,-0.0714,0.0556,0.0714,-0.0238,-0.0873,0.0397,
++0,NAIVE_STATE,"naive physics (state level, first K of the 4 rendered draws)",state,2,4,126,0.1429,0.0873,0.2063,0.2460,0.1032,0.0317,0.1825,0.2222,0.0794,0.0079,0.1587,
++0,NAIVE_STATE,"naive physics (state level, first K of the 4 rendered draws)",state,3,4,126,0.1746,0.1111,0.2460,0.2937,0.1190,0.0397,0.1984,0.2698,0.0952,0.0159,0.1746,
++0,NAIVE_STATE,"naive physics (state level, first K of the 4 rendered draws)",state,4,4,126,0.1984,0.1270,0.2698,0.3333,0.1349,0.0556,0.2143,0.3016,0.1032,0.0317,0.1825,
++0,RULEGATE,"rule gate on the corrected-pin filter (fixed threshold), state level",state,1,4,126,0.1111,0.0635,0.1667,0.0873,-0.0238,-0.0952,0.0397,0.0714,-0.0397,-0.1032,0.0238,its 4 samples are min-mismatch draws for one decision (mean 1.01 distinct moved-vectors of 4): K > 1 adds little by construction
++0,RULEGATE,"rule gate on the corrected-pin filter (fixed threshold), state level",state,2,4,126,0.1111,0.0635,0.1667,0.2460,0.1349,0.0556,0.2143,0.2222,0.1111,0.0397,0.1905,its 4 samples are min-mismatch draws for one decision (mean 1.01 distinct moved-vectors of 4): K > 1 adds little by construction
++0,RULEGATE,"rule gate on the corrected-pin filter (fixed threshold), state level",state,3,4,126,0.1111,0.0635,0.1667,0.2937,0.1825,0.1032,0.2698,0.2698,0.1587,0.0794,0.2381,its 4 samples are min-mismatch draws for one decision (mean 1.01 distinct moved-vectors of 4): K > 1 adds little by construction
++0,RULEGATE,"rule gate on the corrected-pin filter (fixed threshold), state level",state,4,4,126,0.1111,0.0635,0.1667,0.3333,0.2222,0.1349,0.3095,0.3016,0.1905,0.1111,0.2698,its 4 samples are min-mismatch draws for one decision (mean 1.01 distinct moved-vectors of 4): K > 1 adds little by construction
++0,RULEGATE_A0,"rule gate (fixed threshold, same filter as ours), state level",state,1,4,126,0.0873,0.0397,0.1429,0.0873,0.0000,-0.0556,0.0556,0.0714,-0.0159,-0.0714,0.0397,its 4 samples are min-mismatch draws for one decision (mean 1.01 distinct moved-vectors of 4): K > 1 adds little by construction
++0,RULEGATE_A0,"rule gate (fixed threshold, same filter as ours), state level",state,2,4,126,0.0873,0.0397,0.1429,0.2460,0.1587,0.0952,0.2302,0.2222,0.1349,0.0714,0.2063,its 4 samples are min-mismatch draws for one decision (mean 1.01 distinct moved-vectors of 4): K > 1 adds little by construction
++0,RULEGATE_A0,"rule gate (fixed threshold, same filter as ours), state level",state,3,4,126,0.0873,0.0397,0.1429,0.2937,0.2063,0.1349,0.2778,0.2698,0.1825,0.1111,0.2540,its 4 samples are min-mismatch draws for one decision (mean 1.01 distinct moved-vectors of 4): K > 1 adds little by construction
++0,RULEGATE_A0,"rule gate (fixed threshold, same filter as ours), state level",state,4,4,126,0.0873,0.0397,0.1429,0.3333,0.2460,0.1746,0.3254,0.3016,0.2143,0.1429,0.2937,its 4 samples are min-mismatch draws for one decision (mean 1.01 distinct moved-vectors of 4): K > 1 adds little by construction
++0,NAIVE_STATE_CSV,"naive physics (state level, independent draw per K as in sys_futures.csv)",state,1,4,126,0.0714,0.0317,0.1190,0.0873,0.0159,-0.0476,0.0794,0.0714,0.0000,-0.0556,0.0556,reproduced from sys_futures.csv (golden 3); not nested in K
++0,NAIVE_STATE_CSV,"naive physics (state level, independent draw per K as in sys_futures.csv)",state,2,4,126,0.1508,0.0873,0.2143,0.2460,0.0952,0.0238,0.1667,0.2222,0.0714,0.0000,0.1429,reproduced from sys_futures.csv (golden 3); not nested in K
++0,NAIVE_STATE_CSV,"naive physics (state level, independent draw per K as in sys_futures.csv)",state,4,4,126,0.1984,0.1270,0.2698,0.3333,0.1349,0.0556,0.2143,0.3016,0.1032,0.0317,0.1825,reproduced from sys_futures.csv (golden 3); not nested in K
++0,UPPER_BOUND,full physics ensemble contains a matching member (scored set),state,1000,1000,126,0.8968,0.8413,0.9444,0.3333,-0.5635,-0.6508,-0.4762,,,,,C27 (a) / C48 definition
++0,UPPER_BOUND_ALLOBJ,"same, on every object of the recording (not only the scored set)",state,1000,1000,126,0.8968,0.8413,0.9444,0.3333,-0.5635,-0.6508,-0.4762,,,,,"variant: objects outside the 1,007 set included"
++0,REAL,real return frame (ceiling of the read-out),real frame + v4,1,1,126,0.8413,0.7778,0.8968,0.0873,-0.7540,-0.8333,-0.6667,0.0714,-0.7698,-0.8413,-0.6905,
++0,METHOD,our method (pictures of futures 1..K),picture + v4,1,4,126,0.0714,0.0317,0.1190,0.0873,0.0159,0.0000,0.0397,,,,,"futures 2-4 from sys/t0/SYSM pictures: 124 recordings complete, 2 with absent futures (repeat an earlier future, ABSENT.json), 0 recordings future 1 only"
++0,METHOD,our method (pictures of futures 1..K),picture + v4,2,4,126,0.2222,0.1508,0.2937,0.2460,0.0238,0.0000,0.0556,,,,,"futures 2-4 from sys/t0/SYSM pictures: 124 recordings complete, 2 with absent futures (repeat an earlier future, ABSENT.json), 0 recordings future 1 only"
++0,METHOD,our method (pictures of futures 1..K),picture + v4,3,4,126,0.2698,0.1905,0.3492,0.2937,0.0238,0.0000,0.0556,,,,,"futures 2-4 from sys/t0/SYSM pictures: 124 recordings complete, 2 with absent futures (repeat an earlier future, ABSENT.json), 0 recordings future 1 only"
++0,METHOD,our method (pictures of futures 1..K),picture + v4,4,4,126,0.3016,0.2222,0.3810,0.3333,0.0317,0.0079,0.0635,,,,,"futures 2-4 from sys/t0/SYSM pictures: 124 recordings complete, 2 with absent futures (repeat an earlier future, ABSENT.json), 0 recordings future 1 only"
++0,NAIVE,"naive physics (first K of 4 samples, same renderer)",picture + v4,1,4,126,0.0952,0.0476,0.1508,0.0873,-0.0079,-0.0714,0.0556,0.0714,-0.0238,-0.0873,0.0397,
++0,NAIVE,"naive physics (first K of 4 samples, same renderer)",picture + v4,2,4,126,0.1429,0.0873,0.2063,0.2460,0.1032,0.0317,0.1825,0.2222,0.0794,0.0079,0.1587,
++0,NAIVE,"naive physics (first K of 4 samples, same renderer)",picture + v4,3,4,126,0.1746,0.1111,0.2460,0.2937,0.1190,0.0397,0.1984,0.2698,0.0952,0.0159,0.1746,
++0,NAIVE,"naive physics (first K of 4 samples, same renderer)",picture + v4,4,4,126,0.1905,0.1190,0.2619,0.3333,0.1429,0.0714,0.2222,0.3016,0.1111,0.0397,0.1905,
++0,BASE,base video model (VACE-1.3B),picture + v4,1,4,126,0.0159,0.0000,0.0397,0.0873,0.0714,0.0238,0.1190,0.0714,0.0556,0.0159,0.1032,
++0,BASE,base video model (VACE-1.3B),picture + v4,2,4,126,0.0317,0.0079,0.0635,0.2460,0.2143,0.1429,0.2937,0.2222,0.1905,0.1190,0.2619,
++0,BASE,base video model (VACE-1.3B),picture + v4,3,4,126,0.0317,0.0079,0.0635,0.2937,0.2619,0.1825,0.3413,0.2698,0.2381,0.1587,0.3175,
++0,BASE,base video model (VACE-1.3B),picture + v4,4,4,126,0.0397,0.0079,0.0794,0.3333,0.2937,0.2063,0.3810,0.3016,0.2619,0.1825,0.3492,
++0,LORA_D,video LoRA without state,picture + v4,1,3,126,0.0079,0.0000,0.0238,0.0873,0.0794,0.0317,0.1349,0.0714,0.0635,0.0159,0.1111,
++0,LORA_D,video LoRA without state,picture + v4,2,3,126,0.0159,0.0000,0.0397,0.2460,0.2302,0.1587,0.3095,0.2222,0.2063,0.1349,0.2778,
++0,LORA_D,video LoRA without state,picture + v4,3,3,126,0.0317,0.0079,0.0635,0.2937,0.2619,0.1746,0.3492,0.2698,0.2381,0.1508,0.3254,
++0,P1,prompt-pushed P1,picture + v4,1,2,126,0.0238,0.0000,0.0556,0.0873,0.0635,0.0159,0.1190,0.0714,0.0476,0.0000,0.0952,
++0,P1,prompt-pushed P1,picture + v4,2,2,126,0.0238,0.0000,0.0556,0.2460,0.2222,0.1508,0.3016,0.2222,0.1984,0.1270,0.2698,
++0,P2,prompt-pushed P2,picture + v4,1,2,126,0.0000,0.0000,0.0000,0.0873,0.0873,0.0397,0.1349,0.0714,0.0714,0.0317,0.1190,
++0,P2,prompt-pushed P2,picture + v4,2,2,126,0.0159,0.0000,0.0397,0.2460,0.2302,0.1508,0.3095,0.2222,0.2063,0.1270,0.2857,
++0,P3,prompt-pushed P3,picture + v4,1,2,126,0.0238,0.0000,0.0556,0.0873,0.0635,0.0079,0.1190,0.0714,0.0476,-0.0079,0.1032,
++0,P3,prompt-pushed P3,picture + v4,2,2,126,0.0317,0.0079,0.0635,0.2460,0.2143,0.1349,0.3016,0.2222,0.1905,0.1111,0.2698,
++0,VACE14B,VACE-14B,picture + v4,1,2,126,0.0079,0.0000,0.0238,0.0873,0.0794,0.0317,0.1349,0.0714,0.0635,0.0159,0.1111,
++0,VACE14B,VACE-14B,picture + v4,2,2,126,0.0159,0.0000,0.0397,0.2460,0.2302,0.1508,0.3095,0.2222,0.2063,0.1270,0.2857,
++0,COGVX5BI2V,CogVideoX-5B-I2V,picture + v4,1,2,63,0.0317,0.0000,0.0794,0.0794,0.0476,-0.0159,0.1111,0.0635,0.0317,-0.0317,0.0952,
++0,COGVX5BI2V,CogVideoX-5B-I2V,picture + v4,2,2,63,0.0317,0.0000,0.0794,0.2381,0.2063,0.1111,0.3016,0.2222,0.1905,0.0952,0.2857,
++0,WANI2V14B,Wan2.1-I2V-14B,picture + v4,1,2,32,0.0312,0.0000,0.0938,0.1250,0.0938,0.0000,0.1875,0.1250,0.0938,0.0000,0.1875,
++0,WANI2V14B,Wan2.1-I2V-14B,picture + v4,2,2,32,0.0312,0.0000,0.0938,0.2500,0.2188,0.0938,0.3750,0.2500,0.2188,0.0938,0.3750,
++0,FROZEN_VIDEO,frozen memory (video),picture + v4,1,1,126,0.0238,0.0000,0.0556,0.0873,0.0635,0.0159,0.1111,0.0714,0.0476,0.0079,0.0952,
++0,LTXV4,LTX-Video (4 seeds),picture + v4,1,4,126,0.0238,0.0000,0.0556,0.0873,0.0635,0.0159,0.1111,0.0714,0.0476,0.0079,0.0952,
++0,LTXV4,LTX-Video (4 seeds),picture + v4,2,4,126,0.0238,0.0000,0.0556,0.2460,0.2222,0.1508,0.2937,0.2222,0.1984,0.1349,0.2698,
++0,LTXV4,LTX-Video (4 seeds),picture + v4,3,4,126,0.0317,0.0079,0.0635,0.2937,0.2619,0.1825,0.3413,0.2698,0.2381,0.1667,0.3175,
++0,LTXV4,LTX-Video (4 seeds),picture + v4,4,4,126,0.0317,0.0079,0.0635,0.3333,0.3016,0.2222,0.3810,0.3016,0.2698,0.1905,0.3492,
++0,LTXV,LTX-Video,picture + v4,1,2,126,0.0238,0.0000,0.0556,0.0873,0.0635,0.0159,0.1111,0.0714,0.0476,0.0079,0.0952,
++0,LTXV,LTX-Video,picture + v4,2,2,126,0.0238,0.0000,0.0556,0.2460,0.2222,0.1508,0.2937,0.2222,0.1984,0.1349,0.2698,
++0,COSMOS2B,Cosmos-Predict2-2B,picture + v4,,,,,,,,,,,,,,,pending: no clips read
++2,SYS-M,our method (state level),state,1,4,126,0.1825,0.1190,0.2540,0.1825,,,,0.1984,0.0159,-0.0159,0.0476,
++2,SYS-M,our method (state level),state,2,4,126,0.3571,0.2778,0.4444,0.3571,,,,0.3492,-0.0079,-0.0317,0.0159,
++2,SYS-M,our method (state level),state,3,4,126,0.4921,0.4048,0.5794,0.4921,,,,0.4762,-0.0159,-0.0556,0.0238,
++2,SYS-M,our method (state level),state,4,4,126,0.5317,0.4444,0.6190,0.5317,,,,0.5159,-0.0159,-0.0556,0.0238,
++2,SYSMW,"without the gate (top-4 physics, state level)",state,1,4,126,0.1825,0.1190,0.2540,0.1825,0.0000,0.0000,0.0000,0.1984,0.0159,-0.0159,0.0476,
++2,SYSMW,"without the gate (top-4 physics, state level)",state,2,4,126,0.3492,0.2698,0.4365,0.3571,0.0079,-0.0476,0.0635,0.3492,0.0000,-0.0556,0.0556,
++2,SYSMW,"without the gate (top-4 physics, state level)",state,3,4,126,0.4444,0.3649,0.5317,0.4921,0.0476,0.0079,0.0952,0.4762,0.0317,-0.0159,0.0794,
++2,SYSMW,"without the gate (top-4 physics, state level)",state,4,4,126,0.5079,0.4206,0.5952,0.5317,0.0238,-0.0159,0.0635,0.5159,0.0079,-0.0397,0.0556,
++2,NAIVE_STATE,"naive physics (state level, first K of the 4 rendered draws)",state,1,4,126,0.1984,0.1270,0.2698,0.1825,-0.0159,-0.0794,0.0476,0.1984,0.0000,-0.0714,0.0714,
++2,NAIVE_STATE,"naive physics (state level, first K of the 4 rendered draws)",state,2,4,126,0.2778,0.2063,0.3571,0.3571,0.0794,0.0079,0.1587,0.3492,0.0714,0.0000,0.1429,
++2,NAIVE_STATE,"naive physics (state level, first K of the 4 rendered draws)",state,3,4,126,0.3095,0.2302,0.3889,0.4921,0.1825,0.1111,0.2619,0.4762,0.1667,0.0952,0.2381,
++2,NAIVE_STATE,"naive physics (state level, first K of the 4 rendered draws)",state,4,4,126,0.3889,0.3095,0.4762,0.5317,0.1429,0.0714,0.2222,0.5159,0.1270,0.0556,0.1984,
++2,RULEGATE,"rule gate on the corrected-pin filter (fixed threshold), state level",state,1,4,126,0.1905,0.1270,0.2619,0.1825,-0.0079,-0.0794,0.0635,0.1984,0.0079,-0.0714,0.0873,its 4 samples are min-mismatch draws for one decision (mean 1.01 distinct moved-vectors of 4): K > 1 adds little by construction
++2,RULEGATE,"rule gate on the corrected-pin filter (fixed threshold), state level",state,2,4,126,0.1905,0.1270,0.2619,0.3571,0.1667,0.0873,0.2460,0.3492,0.1587,0.0794,0.2460,its 4 samples are min-mismatch draws for one decision (mean 1.01 distinct moved-vectors of 4): K > 1 adds little by construction
++2,RULEGATE,"rule gate on the corrected-pin filter (fixed threshold), state level",state,3,4,126,0.1905,0.1270,0.2619,0.4921,0.3016,0.2222,0.3889,0.4762,0.2857,0.2063,0.3730,its 4 samples are min-mismatch draws for one decision (mean 1.01 distinct moved-vectors of 4): K > 1 adds little by construction
++2,RULEGATE,"rule gate on the corrected-pin filter (fixed threshold), state level",state,4,4,126,0.1905,0.1270,0.2619,0.5317,0.3413,0.2619,0.4286,0.5159,0.3254,0.2381,0.4127,its 4 samples are min-mismatch draws for one decision (mean 1.01 distinct moved-vectors of 4): K > 1 adds little by construction
++2,RULEGATE_A0,"rule gate (fixed threshold, same filter as ours), state level",state,1,4,126,0.1587,0.0952,0.2222,0.1825,0.0238,-0.0397,0.0873,0.1984,0.0397,-0.0317,0.1111,its 4 samples are min-mismatch draws for one decision (mean 1.03 distinct moved-vectors of 4): K > 1 adds little by construction
++2,RULEGATE_A0,"rule gate (fixed threshold, same filter as ours), state level",state,2,4,126,0.1587,0.0952,0.2222,0.3571,0.1984,0.1190,0.2778,0.3492,0.1905,0.1111,0.2698,its 4 samples are min-mismatch draws for one decision (mean 1.03 distinct moved-vectors of 4): K > 1 adds little by construction
++2,RULEGATE_A0,"rule gate (fixed threshold, same filter as ours), state level",state,3,4,126,0.1587,0.0952,0.2222,0.4921,0.3333,0.2460,0.4206,0.4762,0.3175,0.2302,0.4048,its 4 samples are min-mismatch draws for one decision (mean 1.03 distinct moved-vectors of 4): K > 1 adds little by construction
++2,RULEGATE_A0,"rule gate (fixed threshold, same filter as ours), state level",state,4,4,126,0.1587,0.0952,0.2222,0.5317,0.3730,0.2857,0.4683,0.5159,0.3571,0.2698,0.4524,its 4 samples are min-mismatch draws for one decision (mean 1.03 distinct moved-vectors of 4): K > 1 adds little by construction
++2,NAIVE_STATE_CSV,"naive physics (state level, independent draw per K as in sys_futures.csv)",state,1,4,126,0.1508,0.0952,0.2143,0.1825,0.0317,-0.0476,0.1111,0.1984,0.0476,-0.0317,0.1190,reproduced from sys_futures.csv (golden 3); not nested in K
++2,NAIVE_STATE_CSV,"naive physics (state level, independent draw per K as in sys_futures.csv)",state,2,4,126,0.3016,0.2222,0.3810,0.3571,0.0556,-0.0159,0.1270,0.3492,0.0476,-0.0317,0.1190,reproduced from sys_futures.csv (golden 3); not nested in K
++2,NAIVE_STATE_CSV,"naive physics (state level, independent draw per K as in sys_futures.csv)",state,4,4,126,0.3889,0.3095,0.4762,0.5317,0.1429,0.0714,0.2222,0.5159,0.1270,0.0556,0.1984,reproduced from sys_futures.csv (golden 3); not nested in K
++2,UPPER_BOUND,full physics ensemble contains a matching member (scored set),state,1000,1000,126,0.8492,0.7857,0.9127,0.5317,-0.3175,-0.3968,-0.2381,,,,,C27 (a) / C48 definition
++2,UPPER_BOUND_ALLOBJ,"same, on every object of the recording (not only the scored set)",state,1000,1000,126,0.8492,0.7857,0.9127,0.5317,-0.3175,-0.3968,-0.2381,,,,,"variant: objects outside the 1,007 set included"
++2,REAL,real return frame (ceiling of the read-out),real frame + v4,1,1,126,0.8413,0.7778,0.8968,0.1825,-0.6587,-0.7460,-0.5714,0.1984,-0.6429,-0.7302,-0.5556,
++2,METHOD,our method (pictures of futures 1..K),picture + v4,1,4,126,0.1984,0.1349,0.2698,0.1825,-0.0159,-0.0476,0.0159,,,,,"futures 2-4 from sys/t0/SYSM pictures: 120 recordings complete, 6 with absent futures (repeat an earlier future, ABSENT.json), 0 recordings future 1 only"
++2,METHOD,our method (pictures of futures 1..K),picture + v4,2,4,126,0.3492,0.2698,0.4365,0.3571,0.0079,-0.0159,0.0317,,,,,"futures 2-4 from sys/t0/SYSM pictures: 120 recordings complete, 6 with absent futures (repeat an earlier future, ABSENT.json), 0 recordings future 1 only"
++2,METHOD,our method (pictures of futures 1..K),picture + v4,3,4,126,0.4762,0.3889,0.5635,0.4921,0.0159,-0.0238,0.0556,,,,,"futures 2-4 from sys/t0/SYSM pictures: 120 recordings complete, 6 with absent futures (repeat an earlier future, ABSENT.json), 0 recordings future 1 only"
++2,METHOD,our method (pictures of futures 1..K),picture + v4,4,4,126,0.5159,0.4286,0.6032,0.5317,0.0159,-0.0238,0.0556,,,,,"futures 2-4 from sys/t0/SYSM pictures: 120 recordings complete, 6 with absent futures (repeat an earlier future, ABSENT.json), 0 recordings future 1 only"
++2,NAIVE,"naive physics (first K of 4 samples, same renderer)",picture + v4,1,4,126,0.1984,0.1349,0.2698,0.1825,-0.0159,-0.0873,0.0556,0.1984,0.0000,-0.0714,0.0714,
++2,NAIVE,"naive physics (first K of 4 samples, same renderer)",picture + v4,2,4,126,0.2857,0.2143,0.3651,0.3571,0.0714,-0.0079,0.1508,0.3492,0.0635,-0.0079,0.1429,
++2,NAIVE,"naive physics (first K of 4 samples, same renderer)",picture + v4,3,4,126,0.3333,0.2540,0.4206,0.4921,0.1587,0.0794,0.2381,0.4762,0.1429,0.0714,0.2143,
++2,NAIVE,"naive physics (first K of 4 samples, same renderer)",picture + v4,4,4,126,0.4048,0.3254,0.4921,0.5317,0.1270,0.0556,0.2063,0.5159,0.1111,0.0397,0.1825,
++2,BASE,base video model (VACE-1.3B),picture + v4,1,4,126,0.0238,0.0000,0.0556,0.1825,0.1587,0.0952,0.2222,0.1984,0.1746,0.1111,0.2460,
++2,BASE,base video model (VACE-1.3B),picture + v4,2,4,126,0.0556,0.0238,0.0952,0.3571,0.3016,0.2222,0.3810,0.3492,0.2937,0.2143,0.3730,
++2,BASE,base video model (VACE-1.3B),picture + v4,3,4,126,0.0873,0.0397,0.1349,0.4921,0.4048,0.3175,0.4921,0.4762,0.3889,0.3016,0.4762,
++2,BASE,base video model (VACE-1.3B),picture + v4,4,4,126,0.1032,0.0556,0.1587,0.5317,0.4286,0.3413,0.5159,0.5159,0.4127,0.3254,0.5000,
++2,LORA_D,video LoRA without state,picture + v4,1,3,126,0.0397,0.0079,0.0794,0.1825,0.1429,0.0794,0.2143,0.1984,0.1587,0.0873,0.2302,
++2,LORA_D,video LoRA without state,picture + v4,2,3,126,0.0714,0.0317,0.1190,0.3571,0.2857,0.1905,0.3810,0.3492,0.2778,0.1825,0.3730,
++2,LORA_D,video LoRA without state,picture + v4,3,3,126,0.1032,0.0556,0.1587,0.4921,0.3889,0.3016,0.4762,0.4762,0.3730,0.2778,0.4603,
++2,P1,prompt-pushed P1,picture + v4,1,2,126,0.0079,0.0000,0.0238,0.1825,0.1746,0.1111,0.2460,0.1984,0.1905,0.1190,0.2619,
++2,P1,prompt-pushed P1,picture + v4,2,2,126,0.0317,0.0079,0.0635,0.3571,0.3254,0.2381,0.4127,0.3492,0.3175,0.2302,0.4048,
++2,P2,prompt-pushed P2,picture + v4,1,2,126,0.0079,0.0000,0.0238,0.1825,0.1746,0.1111,0.2460,0.1984,0.1905,0.1190,0.2619,
++2,P2,prompt-pushed P2,picture + v4,2,2,126,0.0159,0.0000,0.0397,0.3571,0.3413,0.2619,0.4286,0.3492,0.3333,0.2460,0.4206,
++2,P3,prompt-pushed P3,picture + v4,1,2,126,0.0159,0.0000,0.0397,0.1825,0.1667,0.1032,0.2381,0.1984,0.1825,0.1111,0.2540,
++2,P3,prompt-pushed P3,picture + v4,2,2,126,0.0397,0.0079,0.0794,0.3571,0.3175,0.2381,0.4048,0.3492,0.3095,0.2222,0.3968,
++2,VACE14B,VACE-14B,picture + v4,1,1,126,0.0238,0.0000,0.0556,0.1825,0.1587,0.0873,0.2302,0.1984,0.1746,0.1032,0.2460,
++2,COGVX5BI2V,CogVideoX-5B-I2V,picture + v4,1,2,63,0.0952,0.0317,0.1746,0.1905,0.0952,0.0000,0.1905,0.2222,0.1270,0.0317,0.2381,
++2,COGVX5BI2V,CogVideoX-5B-I2V,picture + v4,2,2,63,0.1111,0.0476,0.1905,0.3333,0.2222,0.0952,0.3492,0.3333,0.2222,0.1111,0.3492,
++2,WANI2V14B,Wan2.1-I2V-14B,picture + v4,1,2,39,0.0769,0.0000,0.1795,0.1795,0.1026,-0.0256,0.2564,0.2308,0.1538,0.0256,0.2821,"DESCRIPTIVE ONLY (irregular recording set, C49)"
++2,WANI2V14B,Wan2.1-I2V-14B,picture + v4,2,2,39,0.1026,0.0256,0.2051,0.3333,0.2308,0.1026,0.3590,0.3333,0.2308,0.1026,0.3590,"DESCRIPTIVE ONLY (irregular recording set, C49)"
++2,FROZEN_VIDEO,frozen memory (video),picture + v4,1,1,126,0.0952,0.0476,0.1508,0.1825,0.0873,0.0159,0.1587,0.1984,0.1032,0.0317,0.1746,
++2,LTXV4,LTX-Video (4 seeds),picture + v4,1,4,126,0.0873,0.0397,0.1429,0.1825,0.0952,0.0317,0.1587,0.1984,0.1111,0.0476,0.1746,
++2,LTXV4,LTX-Video (4 seeds),picture + v4,2,4,126,0.1190,0.0635,0.1746,0.3571,0.2381,0.1587,0.3254,0.3492,0.2302,0.1508,0.3175,
++2,LTXV4,LTX-Video (4 seeds),picture + v4,3,4,126,0.1429,0.0873,0.2063,0.4921,0.3492,0.2540,0.4444,0.4762,0.3333,0.2381,0.4286,
++2,LTXV4,LTX-Video (4 seeds),picture + v4,4,4,126,0.1825,0.1190,0.2540,0.5317,0.3492,0.2619,0.4444,0.5159,0.3333,0.2381,0.4286,
++2,LTXV,LTX-Video,picture + v4,1,2,126,0.0873,0.0397,0.1429,0.1825,0.0952,0.0317,0.1587,0.1984,0.1111,0.0476,0.1746,
++2,LTXV,LTX-Video,picture + v4,2,2,126,0.1190,0.0635,0.1746,0.3571,0.2381,0.1587,0.3254,0.3492,0.2302,0.1508,0.3175,
++2,COSMOS2B,Cosmos-Predict2-2B,picture + v4,,,,,,,,,,,,,,,pending: no clips read

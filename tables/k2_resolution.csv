@@ -1,0 +1,117 @@
+point,arm,model,metric,value,lo,hi,n_pins,n_pos,n_recs
+0,SHARE,-,AUC,0.7805,0.7408,0.8174,1008,400,126
+0,SHARE,-,brier_resolution,0.0574,0.0458,0.0717,1008,400,126
+0,GATE,-,AUC,0.7750,0.7370,0.8111,1008,400,126
+0,GATE,-,brier_resolution,0.0581,0.0475,0.0716,1008,400,126
+0,GEO-TRUE,logit,AUC,0.7499,0.7120,0.7856,1008,400,126
+0,GEO-TRUE,logit,brier_resolution,0.0456,0.0349,0.0596,1008,400,126
+0,GEO-TRUE,trees,AUC,0.7963,0.7592,0.8293,1008,400,126
+0,GEO-TRUE,trees,brier_resolution,0.0666,0.0559,0.0797,1008,400,126
+0,GEO-EST,logit,AUC,0.7511,0.7128,0.7873,1008,400,126
+0,GEO-EST,logit,brier_resolution,0.0443,0.0333,0.0590,1008,400,126
+0,GEO-EST,trees,AUC,0.7958,0.7598,0.8288,1008,400,126
+0,GEO-EST,trees,brier_resolution,0.0663,0.0561,0.0795,1008,400,126
+0,GEO-TRUE+q,logit,AUC,0.7692,0.7322,0.8045,1008,400,126
+0,GEO-TRUE+q,logit,brier_resolution,0.0518,0.0416,0.0656,1008,400,126
+0,GEO-TRUE+q,trees,AUC,0.8032,0.7709,0.8337,1008,400,126
+0,GEO-TRUE+q,trees,brier_resolution,0.0668,0.0573,0.0799,1008,400,126
+0,GEO-EST+q,logit,AUC,0.7629,0.7242,0.8002,1008,400,126
+0,GEO-EST+q,logit,brier_resolution,0.0484,0.0375,0.0637,1008,400,126
+0,GEO-EST+q,trees,AUC,0.7950,0.7622,0.8258,1008,400,126
+0,GEO-EST+q,trees,brier_resolution,0.0650,0.0552,0.0781,1008,400,126
+0,GEO-TRUE - SHARE,logit,dAUC,-0.0306,-0.0622,-0.0006,1008,400,126
+0,GEO-TRUE - GATE,logit,dAUC,-0.0251,-0.0521,0.0018,1008,400,126
+0,GEO-EST - SHARE,logit,dAUC,-0.0294,-0.0621,0.0014,1008,400,126
+0,GEO-EST - GATE,logit,dAUC,-0.0239,-0.0523,0.0039,1008,400,126
+0,GEO-TRUE+q - SHARE,logit,dAUC,-0.0113,-0.0309,0.0054,1008,400,126
+0,GEO-TRUE+q - GATE,logit,dAUC,-0.0058,-0.0202,0.0071,1008,400,126
+0,GEO-EST+q - SHARE,logit,dAUC,-0.0176,-0.0434,0.0040,1008,400,126
+0,GEO-EST+q - GATE,logit,dAUC,-0.0121,-0.0343,0.0066,1008,400,126
+0,GEO-TRUE+q - GEO-EST+q,logit,dAUC,0.0062,-0.0039,0.0225,1008,400,126
+0,GEO-TRUE - SHARE,trees,dAUC,0.0158,-0.0146,0.0464,1008,400,126
+0,GEO-TRUE - GATE,trees,dAUC,0.0213,-0.0081,0.0506,1008,400,126
+0,GEO-EST - SHARE,trees,dAUC,0.0153,-0.0108,0.0425,1008,400,126
+0,GEO-EST - GATE,trees,dAUC,0.0208,-0.0044,0.0472,1008,400,126
+0,GEO-TRUE+q - SHARE,trees,dAUC,0.0228,0.0011,0.0443,1008,400,126
+0,GEO-TRUE+q - GATE,trees,dAUC,0.0282,0.0054,0.0516,1008,400,126
+0,GEO-EST+q - SHARE,trees,dAUC,0.0145,-0.0035,0.0335,1008,400,126
+0,GEO-EST+q - GATE,trees,dAUC,0.0200,0.0008,0.0405,1008,400,126
+0,GEO-TRUE+q - GEO-EST+q,trees,dAUC,0.0082,-0.0030,0.0192,1008,400,126
+0,GATE - SHARE,-,dAUC,-0.0055,-0.0209,0.0098,1008,400,126
+0,GEO-TRUE,logit,leak_max_abs_change_fold0,0,,,,,
+0,GEO-TRUE,trees,leak_max_abs_change_fold0,0,,,,,
+0,GEO-EST,logit,leak_max_abs_change_fold0,0,,,,,
+0,GEO-EST,trees,leak_max_abs_change_fold0,0,,,,,
+0,GEO-TRUE+q,logit,leak_max_abs_change_fold0,0,,,,,
+0,GEO-TRUE+q,trees,leak_max_abs_change_fold0,0,,,,,
+0,GEO-EST+q,logit,leak_max_abs_change_fold0,0,,,,,
+0,GEO-EST+q,trees,leak_max_abs_change_fold0,0,,,,,
+0,GEO-TRUE,trees,depth_per_fold,1/2/2/3/2,,,,,
+0,GEO-EST,trees,depth_per_fold,1/2/2/2/2,,,,,
+0,GEO-TRUE+q,trees,depth_per_fold,1/2/2/2/1,,,,,
+0,GEO-EST+q,trees,depth_per_fold,1/1/2/2/1,,,,,
+0,-,-,recordings_dropped_by_gt_state,0,,,,,
+0,-,-,recs_with_post_turn_ball_frame,86,,,,,
+0,-,-,pins_geo_missing_true_est,0/0,,,,,
+0,-,-,p_platt_recompute_maxdiff,0,,,,,
+0,-,-,median_abs_heading_true_minus_est_deg,0.351,,,,,
+0,-,-,median_ball_pos_true_minus_est_m,0.0053,,,,,
+0,-,-,max_pin_xy_true_minus_est_m,0,,,,,
+2,SHARE,-,AUC,0.8606,0.7807,0.9327,283,56,33
+2,SHARE,-,brier_resolution,0.0528,0.0347,0.0774,283,56,33
+2,GATE,-,AUC,0.8467,0.7760,0.9147,283,56,33
+2,GATE,-,brier_resolution,0.0527,0.0378,0.0803,283,56,33
+2,GEO-TRUE,logit,AUC,0.8549,0.7840,0.9175,283,56,33
+2,GEO-TRUE,logit,brier_resolution,0.0556,0.0448,0.0779,283,56,33
+2,GEO-TRUE,trees,AUC,0.9025,0.8581,0.9423,283,56,33
+2,GEO-TRUE,trees,brier_resolution,0.0679,0.0551,0.0936,283,56,33
+2,GEO-EST,logit,AUC,0.9102,0.8679,0.9464,283,56,33
+2,GEO-EST,logit,brier_resolution,0.0684,0.0577,0.0922,283,56,33
+2,GEO-EST,trees,AUC,0.8975,0.8531,0.9379,283,56,33
+2,GEO-EST,trees,brier_resolution,0.0736,0.0646,0.0940,283,56,33
+2,GEO-TRUE+q,logit,AUC,0.8680,0.8007,0.9274,283,56,33
+2,GEO-TRUE+q,logit,brier_resolution,0.0568,0.0450,0.0813,283,56,33
+2,GEO-TRUE+q,trees,AUC,0.8847,0.8203,0.9416,283,56,33
+2,GEO-TRUE+q,trees,brier_resolution,0.0659,0.0524,0.0913,283,56,33
+2,GEO-EST+q,logit,AUC,0.8944,0.8428,0.9410,283,56,33
+2,GEO-EST+q,logit,brier_resolution,0.0649,0.0529,0.0917,283,56,33
+2,GEO-EST+q,trees,AUC,0.8877,0.8293,0.9407,283,56,33
+2,GEO-EST+q,trees,brier_resolution,0.0672,0.0491,0.0950,283,56,33
+2,GEO-TRUE - SHARE,logit,dAUC,-0.0057,-0.0683,0.0459,283,56,33
+2,GEO-TRUE - GATE,logit,dAUC,0.0082,-0.0555,0.0589,283,56,33
+2,GEO-EST - SHARE,logit,dAUC,0.0497,-0.0080,0.1157,283,56,33
+2,GEO-EST - GATE,logit,dAUC,0.0636,0.0099,0.1215,283,56,33
+2,GEO-TRUE+q - SHARE,logit,dAUC,0.0074,-0.0279,0.0410,283,56,33
+2,GEO-TRUE+q - GATE,logit,dAUC,0.0213,-0.0158,0.0542,283,56,33
+2,GEO-EST+q - SHARE,logit,dAUC,0.0339,-0.0074,0.0773,283,56,33
+2,GEO-EST+q - GATE,logit,dAUC,0.0478,0.0090,0.0852,283,56,33
+2,GEO-TRUE+q - GEO-EST+q,logit,dAUC,-0.0264,-0.0556,-0.0042,283,56,33
+2,GEO-TRUE - SHARE,trees,dAUC,0.0420,-0.0071,0.0969,283,56,33
+2,GEO-TRUE - GATE,trees,dAUC,0.0559,0.0087,0.1052,283,56,33
+2,GEO-EST - SHARE,trees,dAUC,0.0370,-0.0193,0.1041,283,56,33
+2,GEO-EST - GATE,trees,dAUC,0.0509,-0.0030,0.1101,283,56,33
+2,GEO-TRUE+q - SHARE,trees,dAUC,0.0242,-0.0098,0.0597,283,56,33
+2,GEO-TRUE+q - GATE,trees,dAUC,0.0380,0.0009,0.0726,283,56,33
+2,GEO-EST+q - SHARE,trees,dAUC,0.0271,-0.0077,0.0682,283,56,33
+2,GEO-EST+q - GATE,trees,dAUC,0.0410,0.0045,0.0787,283,56,33
+2,GEO-TRUE+q - GEO-EST+q,trees,dAUC,-0.0030,-0.0204,0.0120,283,56,33
+2,GATE - SHARE,-,dAUC,-0.0139,-0.0381,0.0105,283,56,33
+2,GEO-TRUE,logit,leak_max_abs_change_fold0,0,,,,,
+2,GEO-TRUE,trees,leak_max_abs_change_fold0,0,,,,,
+2,GEO-EST,logit,leak_max_abs_change_fold0,0,,,,,
+2,GEO-EST,trees,leak_max_abs_change_fold0,0,,,,,
+2,GEO-TRUE+q,logit,leak_max_abs_change_fold0,0,,,,,
+2,GEO-TRUE+q,trees,leak_max_abs_change_fold0,0,,,,,
+2,GEO-EST+q,logit,leak_max_abs_change_fold0,0,,,,,
+2,GEO-EST+q,trees,leak_max_abs_change_fold0,0,,,,,
+2,GEO-TRUE,trees,depth_per_fold,1/1/1/1/2,,,,,
+2,GEO-EST,trees,depth_per_fold,1/1/1/1/2,,,,,
+2,GEO-TRUE+q,trees,depth_per_fold,1/1/1/1/1,,,,,
+2,GEO-EST+q,trees,depth_per_fold,1/1/1/1/1,,,,,
+2,-,-,recordings_dropped_by_gt_state,93,,,,,
+2,-,-,recs_with_post_turn_ball_frame,12,,,,,
+2,-,-,pins_geo_missing_true_est,0/0,,,,,
+2,-,-,p_platt_recompute_maxdiff,0,,,,,
+2,-,-,median_abs_heading_true_minus_est_deg,1.782,,,,,
+2,-,-,median_ball_pos_true_minus_est_m,0.0061,,,,,
+2,-,-,max_pin_xy_true_minus_est_m,0,,,,,

@@ -1,0 +1,6 @@
+# What the gate likelihood adds to K = 4 joint coverage (card W3 item 2): mode sampler with the gate likelihood in the group mass (S3, MODES-G) minus the same without it (S2, MODES-W), paired, same 10,000 resamples. Not in tables/pr8_sampler_frontier.csv (it holds S3-S0 and S3-S1 only). Source: reports_w/V11_verify_sampler.md ("NEW (paired)"); decision.md C30 (c).
+point,metric,value,lo,hi,source_file,decision
+0,S3 - S2 cov_K4,0.119,0.063,0.175,reports_w/V11_verify_sampler.md,C30 (c)
+2,S3 - S2 cov_K4,0.032,-0.008,0.079,reports_w/V11_verify_sampler.md,C30 (c)
+0,recordings changed plain,15,,,reports_w/V15_verify_pr8b_pr3s.md,C36 (a)
+0,recordings changed f1,8,,,reports_w/V15_verify_pr8b_pr3s.md,C36 (a)

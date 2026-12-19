@@ -1,0 +1,287 @@
+point,row,block,metric,value,lo,hi
+0,CURRENT,a_not_seen_moving,AUC,0.7734,0.7334,0.8106
+0,CURRENT,a_not_seen_moving,dprime_youden,1.1457,0.9702,1.3294
+0,CURRENT,a_not_seen_moving,H_youden,0.6100,0.5532,0.6667
+0,CURRENT,a_not_seen_moving,F_youden,0.1924,0.1538,0.2349
+0,G1,a_not_seen_moving,AUC,0.7808,0.7480,0.8124
+0,G1,a_not_seen_moving,dprime_youden,1.0872,0.9191,1.2636
+0,G1,a_not_seen_moving,H_youden,0.6100,0.5533,0.6667
+0,G1,a_not_seen_moving,F_youden,0.2089,0.1685,0.2547
+0,G1 - CURRENT,a_not_seen_moving,dAUC,0.0074,-0.0099,0.0264
+0,G1 - CURRENT,a_not_seen_moving,d_dprime_youden,-0.0585,-0.1724,0.0560
+0,G2-logistic,a_not_seen_moving,AUC,0.7853,0.7517,0.8175
+0,G2-logistic,a_not_seen_moving,dprime_youden,1.1469,0.9777,1.3234
+0,G2-logistic,a_not_seen_moving,H_youden,0.6475,0.5908,0.7045
+0,G2-logistic,a_not_seen_moving,F_youden,0.2204,0.1777,0.2684
+0,G2-logistic - CURRENT,a_not_seen_moving,dAUC,0.0119,-0.0061,0.0325
+0,G2-logistic - CURRENT,a_not_seen_moving,d_dprime_youden,0.0012,-0.1229,0.1237
+0,G2-trees,a_not_seen_moving,AUC,0.7941,0.7633,0.8237
+0,G2-trees,a_not_seen_moving,dprime_youden,1.1190,0.9583,1.2894
+0,G2-trees,a_not_seen_moving,H_youden,0.6650,0.6125,0.7153
+0,G2-trees,a_not_seen_moving,F_youden,0.2434,0.2024,0.2889
+0,G2-trees - CURRENT,a_not_seen_moving,dAUC,0.0207,-0.0012,0.0446
+0,G2-trees - CURRENT,a_not_seen_moving,d_dprime_youden,-0.0267,-0.1676,0.1106
+0,G3,a_not_seen_moving,AUC,0.7883,0.7541,0.8205
+0,G3,a_not_seen_moving,dprime_youden,1.1963,1.0211,1.3773
+0,G3,a_not_seen_moving,H_youden,0.5750,0.5190,0.6301
+0,G3,a_not_seen_moving,F_youden,0.1562,0.1213,0.1966
+0,G3 - CURRENT,a_not_seen_moving,dAUC,0.0149,-0.0038,0.0350
+0,G3 - CURRENT,a_not_seen_moving,d_dprime_youden,0.0506,-0.1056,0.2086
+0,CURRENT,b_K4_all1008,H,0.6075,0.5507,0.6641
+0,CURRENT,b_K4_all1008,F,0.1916,0.1531,0.2338
+0,CURRENT,b_K4_all1008,dprime,1.1422,0.9676,1.3244
+0,G1,b_K4_all1008,H,0.6100,0.5533,0.6667
+0,G1,b_K4_all1008,F,0.2089,0.1685,0.2547
+0,G1,b_K4_all1008,dprime,1.0872,0.9191,1.2636
+0,G1 - CURRENT,b_K4_all1008,dH,0.0025,-0.0274,0.0336
+0,G1 - CURRENT,b_K4_all1008,dF,0.0173,-0.0104,0.0456
+0,G1 - CURRENT,b_K4_all1008,d_dprime,-0.0550,-0.1656,0.0567
+0,G2-logistic,b_K4_all1008,H,0.6425,0.5840,0.7002
+0,G2-logistic,b_K4_all1008,F,0.2188,0.1763,0.2669
+0,G2-logistic,b_K4_all1008,dprime,1.1391,0.9681,1.3182
+0,G2-logistic - CURRENT,b_K4_all1008,dH,0.0350,0.0000,0.0699
+0,G2-logistic - CURRENT,b_K4_all1008,dF,0.0271,0.0039,0.0516
+0,G2-logistic - CURRENT,b_K4_all1008,d_dprime,-0.0032,-0.1261,0.1167
+0,G2-trees,b_K4_all1008,H,0.6613,0.6075,0.7129
+0,G2-trees,b_K4_all1008,F,0.2418,0.2009,0.2872
+0,G2-trees,b_K4_all1008,dprime,1.1140,0.9531,1.2842
+0,G2-trees - CURRENT,b_K4_all1008,dH,0.0537,0.0195,0.0883
+0,G2-trees - CURRENT,b_K4_all1008,dF,0.0502,0.0183,0.0833
+0,G2-trees - CURRENT,b_K4_all1008,d_dprime,-0.0282,-0.1634,0.1054
+0,G3,b_K4_all1008,H,0.5731,0.5172,0.6278
+0,G3,b_K4_all1008,F,0.1567,0.1217,0.1969
+0,G3,b_K4_all1008,dprime,1.1898,1.0170,1.3688
+0,G3 - CURRENT,b_K4_all1008,dH,-0.0344,-0.0760,0.0066
+0,G3 - CURRENT,b_K4_all1008,dF,-0.0350,-0.0643,-0.0064
+0,G3 - CURRENT,b_K4_all1008,d_dprime,0.0476,-0.1024,0.1981
+0,CURRENT,b_K3_video1007,H,0.6065,0.5498,0.6627
+0,CURRENT,b_K3_video1007,F,0.1908,0.1526,0.2324
+0,CURRENT,b_K3_video1007,dprime,1.1427,0.9686,1.3245
+0,G1,b_K3_video1007,H,0.6115,0.5539,0.6683
+0,G1,b_K3_video1007,F,0.2089,0.1685,0.2547
+0,G1,b_K3_video1007,dprime,1.0912,0.9214,1.2683
+0,G1 - CURRENT,b_K3_video1007,dH,0.0050,-0.0251,0.0356
+0,G1 - CURRENT,b_K3_video1007,dF,0.0181,-0.0092,0.0461
+0,G1 - CURRENT,b_K3_video1007,d_dprime,-0.0515,-0.1621,0.0586
+0,G2-logistic,b_K3_video1007,H,0.6416,0.5831,0.6995
+0,G2-logistic,b_K3_video1007,F,0.2188,0.1763,0.2669
+0,G2-logistic,b_K3_video1007,dprime,1.1367,0.9664,1.3142
+0,G2-logistic - CURRENT,b_K3_video1007,dH,0.0351,0.0000,0.0701
+0,G2-logistic - CURRENT,b_K3_video1007,dF,0.0280,0.0050,0.0519
+0,G2-logistic - CURRENT,b_K3_video1007,d_dprime,-0.0060,-0.1286,0.1132
+0,G2-trees,b_K3_video1007,H,0.6591,0.6053,0.7110
+0,G2-trees,b_K3_video1007,F,0.2418,0.2009,0.2872
+0,G2-trees,b_K3_video1007,dprime,1.1083,0.9468,1.2778
+0,G2-trees - CURRENT,b_K3_video1007,dH,0.0526,0.0182,0.0871
+0,G2-trees - CURRENT,b_K3_video1007,dF,0.0510,0.0197,0.0839
+0,G2-trees - CURRENT,b_K3_video1007,d_dprime,-0.0344,-0.1694,0.0994
+0,G3,b_K3_video1007,H,0.5714,0.5157,0.6256
+0,G3,b_K3_video1007,F,0.1562,0.1213,0.1966
+0,G3,b_K3_video1007,dprime,1.1872,1.0146,1.3661
+0,G3 - CURRENT,b_K3_video1007,dH,-0.0351,-0.0767,0.0053
+0,G3 - CURRENT,b_K3_video1007,dF,-0.0345,-0.0632,-0.0064
+0,G3 - CURRENT,b_K3_video1007,d_dprime,0.0445,-0.1041,0.1943
+0,CURRENT,leak_fold0,max_abs_g_change,0,,
+0,CURRENT,leak_fold0,tau0_unchanged,1,,
+0,CURRENT,choice,tau_per_fold,0.45/0.50/0.45/0.50/0.45,,
+0,G1,leak_fold0,max_abs_g_change,0,,
+0,G1,leak_fold0,tau0_unchanged,1,,
+0,G1,choice,tau_per_fold,0.45/0.40/0.45/0.45/0.40,,
+0,G1,choice,n_trees_or_epochs_per_fold,23/21/19/27/23,,
+0,G2-logistic,leak_fold0,max_abs_g_change,0,,
+0,G2-logistic,leak_fold0,tau0_unchanged,1,,
+0,G2-logistic,choice,tau_per_fold,0.45/0.50/0.50/0.50/0.40,,
+0,G2-logistic,perm_importance_dAUC,logit_q,0.1823,,
+0,G2-logistic,perm_importance_dAUC,log_mean_disp,0.1705,,
+0,G2-logistic,perm_importance_dAUC,log_d,0.0783,,
+0,G2-logistic,perm_importance_dAUC,log_std_disp,0.0604,,
+0,G2-logistic,perm_importance_dAUC,ball_speed,0.0260,,
+0,G2-logistic,perm_importance_dAUC,log1p_f,0.0233,,
+0,G2-logistic,perm_importance_dAUC,along,0.0232,,
+0,G2-logistic,perm_importance_dAUC,perp,0.0070,,
+0,G2-logistic,perm_importance_dAUC,share_neighbour_moves,0.0012,,
+0,G2-logistic,perm_importance_dAUC,t_ca_minus_return,0.0008,,
+0,G2-logistic,perm_importance_dAUC,blocked,0.0004,,
+0,G2-logistic,perm_importance_dAUC,n_near,-0.0018,,
+0,G2-trees,leak_fold0,max_abs_g_change,0,,
+0,G2-trees,leak_fold0,tau0_unchanged,1,,
+0,G2-trees,choice,tau_per_fold,0.45/0.45/0.35/0.40/0.40,,
+0,G2-trees,choice,n_trees_or_epochs_per_fold,19/45/29/36/24,,
+0,G2-trees,perm_importance_dAUC,logit_q,0.1815,,
+0,G2-trees,perm_importance_dAUC,perp,0.0225,,
+0,G2-trees,perm_importance_dAUC,t_ca_minus_return,0.0104,,
+0,G2-trees,perm_importance_dAUC,ball_speed,0.0096,,
+0,G2-trees,perm_importance_dAUC,log_std_disp,0.0090,,
+0,G2-trees,perm_importance_dAUC,log_d,0.0061,,
+0,G2-trees,perm_importance_dAUC,along,0.0045,,
+0,G2-trees,perm_importance_dAUC,log_mean_disp,0.0024,,
+0,G2-trees,perm_importance_dAUC,blocked,0.0020,,
+0,G2-trees,perm_importance_dAUC,n_near,0.0004,,
+0,G2-trees,perm_importance_dAUC,share_neighbour_moves,-0.0018,,
+0,G2-trees,perm_importance_dAUC,log1p_f,-0.0021,,
+0,G3,leak_fold0,max_abs_g_change,0,,
+0,G3,leak_fold0,tau0_unchanged,1,,
+0,G3,choice,tau_per_fold,0.55/0.45/0.55/0.50/0.50,,
+0,G3,choice,n_trees_or_epochs_per_fold,180/168/157/175/127,,
+0,G3,perm_importance_dAUC,perp,0.0453,,
+0,G3,perm_importance_dAUC,logit_q,0.0339,,
+0,G3,perm_importance_dAUC,log_mean_disp,0.0274,,
+0,G3,perm_importance_dAUC,ball_speed,0.0119,,
+0,G3,perm_importance_dAUC,log_d,0.0092,,
+0,G3,perm_importance_dAUC,along,0.0085,,
+0,G3,perm_importance_dAUC,blocked,0.0079,,
+0,G3,perm_importance_dAUC,log_std_disp,0.0023,,
+0,G3,perm_importance_dAUC,log1p_f,0.0005,,
+0,G3,perm_importance_dAUC,n_near,0.0001,,
+0,G3,perm_importance_dAUC,t_ca_minus_return,-0.0013,,
+0,G3,perm_importance_dAUC,share_neighbour_moves,-0.0020,,
+0,CURRENT,reproduction,max_vs_features_json,0.0,,
+0,CURRENT,reproduction,max_mine_vs_egb_crossfit,0.0,,
+0,CURRENT,reproduction,max_nested_vs_features_json,0.0,,
+0,CURRENT,reproduction,tau_equal_stored,True,,
+0,CURRENT,reproduction,max_g_vs_stored_npz,0.0,,
+0,CURRENT,reproduction,d_mismatches,0,,
+0,CURRENT,reproduction,member_index_mismatches,0,,
+2,CURRENT,a_not_seen_moving,AUC,0.8361,0.8043,0.8670
+2,CURRENT,a_not_seen_moving,dprime_youden,1.3517,1.1678,1.5497
+2,CURRENT,a_not_seen_moving,H_youden,0.7422,0.6851,0.7975
+2,CURRENT,a_not_seen_moving,F_youden,0.2401,0.1987,0.2869
+2,G1,a_not_seen_moving,AUC,0.8352,0.8013,0.8681
+2,G1,a_not_seen_moving,dprime_youden,1.4777,1.2594,1.7234
+2,G1,a_not_seen_moving,H_youden,0.8320,0.7840,0.8806
+2,G1,a_not_seen_moving,F_youden,0.3010,0.2504,0.3588
+2,G1 - CURRENT,a_not_seen_moving,dAUC,-0.0009,-0.0135,0.0119
+2,G1 - CURRENT,a_not_seen_moving,d_dprime_youden,0.1260,-0.0330,0.3012
+2,G2-logistic,a_not_seen_moving,AUC,0.8371,0.8054,0.8675
+2,G2-logistic,a_not_seen_moving,dprime_youden,1.3539,1.1524,1.5754
+2,G2-logistic,a_not_seen_moving,H_youden,0.7578,0.6970,0.8158
+2,G2-logistic,a_not_seen_moving,F_youden,0.2549,0.2071,0.3084
+2,G2-logistic - CURRENT,a_not_seen_moving,dAUC,0.0010,-0.0111,0.0126
+2,G2-logistic - CURRENT,a_not_seen_moving,d_dprime_youden,0.0022,-0.1318,0.1316
+2,G2-trees,a_not_seen_moving,AUC,0.8451,0.8135,0.8766
+2,G2-trees,a_not_seen_moving,dprime_youden,1.3972,1.2158,1.5979
+2,G2-trees,a_not_seen_moving,H_youden,0.7500,0.6944,0.8053
+2,G2-trees,a_not_seen_moving,F_youden,0.2336,0.1882,0.2847
+2,G2-trees - CURRENT,a_not_seen_moving,dAUC,0.0090,-0.0072,0.0256
+2,G2-trees - CURRENT,a_not_seen_moving,d_dprime_youden,0.0455,-0.1054,0.2021
+2,G3,a_not_seen_moving,AUC,0.8753,0.8490,0.9010
+2,G3,a_not_seen_moving,dprime_youden,1.6729,1.4774,1.8986
+2,G3,a_not_seen_moving,H_youden,0.8281,0.7811,0.8745
+2,G3,a_not_seen_moving,F_youden,0.2319,0.1886,0.2798
+2,G3 - CURRENT,a_not_seen_moving,dAUC,0.0392,0.0240,0.0548
+2,G3 - CURRENT,a_not_seen_moving,d_dprime_youden,0.3212,0.1503,0.5030
+2,CURRENT,b_K4_all1008,H,0.7650,0.7122,0.8140
+2,CURRENT,b_K4_all1008,F,0.1793,0.1408,0.2222
+2,CURRENT,b_K4_all1008,dprime,1.6364,1.4593,1.8286
+2,G1,b_K4_all1008,H,0.7700,0.7168,0.8193
+2,G1,b_K4_all1008,F,0.1842,0.1446,0.2282
+2,G1,b_K4_all1008,dprime,1.6341,1.4526,1.8293
+2,G1 - CURRENT,b_K4_all1008,dH,0.0050,-0.0145,0.0249
+2,G1 - CURRENT,b_K4_all1008,dF,0.0049,-0.0119,0.0214
+2,G1 - CURRENT,b_K4_all1008,d_dprime,-0.0023,-0.0893,0.0858
+2,G2-logistic,b_K4_all1008,H,0.7738,0.7182,0.8242
+2,G2-logistic,b_K4_all1008,F,0.1949,0.1516,0.2444
+2,G2-logistic,b_K4_all1008,dprime,1.6071,1.4262,1.8027
+2,G2-logistic - CURRENT,b_K4_all1008,dH,0.0088,-0.0235,0.0397
+2,G2-logistic - CURRENT,b_K4_all1008,dF,0.0156,-0.0066,0.0394
+2,G2-logistic - CURRENT,b_K4_all1008,d_dprime,-0.0293,-0.1501,0.0899
+2,G2-trees,b_K4_all1008,H,0.8075,0.7558,0.8561
+2,G2-trees,b_K4_all1008,F,0.2007,0.1573,0.2483
+2,G2-trees,b_K4_all1008,dprime,1.7034,1.5115,1.9143
+2,G2-trees - CURRENT,b_K4_all1008,dH,0.0425,0.0129,0.0724
+2,G2-trees - CURRENT,b_K4_all1008,dF,0.0214,0.0000,0.0440
+2,G2-trees - CURRENT,b_K4_all1008,d_dprime,0.0670,-0.0656,0.2052
+2,G3,b_K4_all1008,H,0.7950,0.7449,0.8418
+2,G3,b_K4_all1008,F,0.1530,0.1183,0.1912
+2,G3,b_K4_all1008,dprime,1.8427,1.6490,2.0621
+2,G3 - CURRENT,b_K4_all1008,dH,0.0300,-0.0023,0.0632
+2,G3 - CURRENT,b_K4_all1008,dF,-0.0263,-0.0521,-0.0030
+2,G3 - CURRENT,b_K4_all1008,d_dprime,0.2063,0.0746,0.3463
+2,CURRENT,b_K3_video1007,H,0.7644,0.7114,0.8136
+2,CURRENT,b_K3_video1007,F,0.1793,0.1408,0.2222
+2,CURRENT,b_K3_video1007,dprime,1.6345,1.4567,1.8261
+2,G1,b_K3_video1007,H,0.7694,0.7158,0.8188
+2,G1,b_K3_video1007,F,0.1842,0.1446,0.2282
+2,G1,b_K3_video1007,dprime,1.6322,1.4515,1.8276
+2,G1 - CURRENT,b_K3_video1007,dH,0.0050,-0.0146,0.0250
+2,G1 - CURRENT,b_K3_video1007,dF,0.0049,-0.0119,0.0214
+2,G1 - CURRENT,b_K3_video1007,d_dprime,-0.0023,-0.0893,0.0859
+2,G2-logistic,b_K3_video1007,H,0.7736,0.7184,0.8242
+2,G2-logistic,b_K3_video1007,F,0.1946,0.1513,0.2442
+2,G2-logistic,b_K3_video1007,dprime,1.6076,1.4267,1.8026
+2,G2-logistic - CURRENT,b_K3_video1007,dH,0.0092,-0.0232,0.0403
+2,G2-logistic - CURRENT,b_K3_video1007,dF,0.0154,-0.0067,0.0391
+2,G2-logistic - CURRENT,b_K3_video1007,d_dprime,-0.0269,-0.1479,0.0927
+2,G2-trees,b_K3_video1007,H,0.8070,0.7552,0.8557
+2,G2-trees,b_K3_video1007,F,0.2007,0.1573,0.2483
+2,G2-trees,b_K3_video1007,dprime,1.7017,1.5098,1.9135
+2,G2-trees - CURRENT,b_K3_video1007,dH,0.0426,0.0130,0.0726
+2,G2-trees - CURRENT,b_K3_video1007,dF,0.0214,0.0000,0.0440
+2,G2-trees - CURRENT,b_K3_video1007,d_dprime,0.0671,-0.0656,0.2054
+2,G3,b_K3_video1007,H,0.7945,0.7444,0.8414
+2,G3,b_K3_video1007,F,0.1530,0.1183,0.1912
+2,G3,b_K3_video1007,dprime,1.8409,1.6473,2.0596
+2,G3 - CURRENT,b_K3_video1007,dH,0.0301,-0.0024,0.0633
+2,G3 - CURRENT,b_K3_video1007,dF,-0.0263,-0.0521,-0.0030
+2,G3 - CURRENT,b_K3_video1007,d_dprime,0.2064,0.0747,0.3466
+2,CURRENT,leak_fold0,max_abs_g_change,0,,
+2,CURRENT,leak_fold0,tau0_unchanged,1,,
+2,CURRENT,choice,tau_per_fold,0.45/0.35/0.30/0.40/0.35,,
+2,G1,leak_fold0,max_abs_g_change,0,,
+2,G1,leak_fold0,tau0_unchanged,1,,
+2,G1,choice,tau_per_fold,0.45/0.35/0.35/0.45/0.40,,
+2,G1,choice,n_trees_or_epochs_per_fold,45/38/38/34/36,,
+2,G2-logistic,leak_fold0,max_abs_g_change,0,,
+2,G2-logistic,leak_fold0,tau0_unchanged,1,,
+2,G2-logistic,choice,tau_per_fold,0.30/0.35/0.30/0.55/0.30,,
+2,G2-logistic,perm_importance_dAUC,log_d,0.1136,,
+2,G2-logistic,perm_importance_dAUC,logit_q,0.1047,,
+2,G2-logistic,perm_importance_dAUC,log_mean_disp,0.0879,,
+2,G2-logistic,perm_importance_dAUC,t_ca_minus_return,0.0310,,
+2,G2-logistic,perm_importance_dAUC,along,0.0115,,
+2,G2-logistic,perm_importance_dAUC,blocked,0.0104,,
+2,G2-logistic,perm_importance_dAUC,log1p_f,0.0079,,
+2,G2-logistic,perm_importance_dAUC,log_std_disp,0.0057,,
+2,G2-logistic,perm_importance_dAUC,n_near,0.0036,,
+2,G2-logistic,perm_importance_dAUC,share_neighbour_moves,0.0026,,
+2,G2-logistic,perm_importance_dAUC,ball_speed,0.0017,,
+2,G2-logistic,perm_importance_dAUC,perp,-0.0011,,
+2,G2-trees,leak_fold0,max_abs_g_change,0,,
+2,G2-trees,leak_fold0,tau0_unchanged,1,,
+2,G2-trees,choice,tau_per_fold,0.40/0.35/0.30/0.35/0.35,,
+2,G2-trees,choice,n_trees_or_epochs_per_fold,45/54/55/45/55,,
+2,G2-trees,perm_importance_dAUC,logit_q,0.1063,,
+2,G2-trees,perm_importance_dAUC,log_d,0.0370,,
+2,G2-trees,perm_importance_dAUC,log_mean_disp,0.0193,,
+2,G2-trees,perm_importance_dAUC,along,0.0169,,
+2,G2-trees,perm_importance_dAUC,perp,0.0072,,
+2,G2-trees,perm_importance_dAUC,log_std_disp,0.0065,,
+2,G2-trees,perm_importance_dAUC,ball_speed,0.0059,,
+2,G2-trees,perm_importance_dAUC,blocked,0.0029,,
+2,G2-trees,perm_importance_dAUC,t_ca_minus_return,0.0026,,
+2,G2-trees,perm_importance_dAUC,log1p_f,0.0021,,
+2,G2-trees,perm_importance_dAUC,n_near,0.0020,,
+2,G2-trees,perm_importance_dAUC,share_neighbour_moves,0.0014,,
+2,G3,leak_fold0,max_abs_g_change,0,,
+2,G3,leak_fold0,tau0_unchanged,1,,
+2,G3,choice,tau_per_fold,0.45/0.35/0.30/0.40/0.35,,
+2,G3,choice,n_trees_or_epochs_per_fold,200/200/200/200/200,,
+2,G3,perm_importance_dAUC,logit_q,0.0710,,
+2,G3,perm_importance_dAUC,log_d,0.0518,,
+2,G3,perm_importance_dAUC,log_mean_disp,0.0476,,
+2,G3,perm_importance_dAUC,perp,0.0154,,
+2,G3,perm_importance_dAUC,blocked,0.0131,,
+2,G3,perm_importance_dAUC,ball_speed,0.0093,,
+2,G3,perm_importance_dAUC,n_near,0.0079,,
+2,G3,perm_importance_dAUC,along,0.0073,,
+2,G3,perm_importance_dAUC,t_ca_minus_return,0.0066,,
+2,G3,perm_importance_dAUC,log1p_f,0.0043,,
+2,G3,perm_importance_dAUC,share_neighbour_moves,0.0039,,
+2,G3,perm_importance_dAUC,log_std_disp,0.0019,,
+2,CURRENT,reproduction,max_vs_features_json,0.0,,
+2,CURRENT,reproduction,max_mine_vs_egb_crossfit,0.0,,
+2,CURRENT,reproduction,max_nested_vs_features_json,0.0,,
+2,CURRENT,reproduction,tau_equal_stored,True,,
+2,CURRENT,reproduction,max_g_vs_stored_npz,0.0,,
+2,CURRENT,reproduction,d_mismatches,0,,
+2,CURRENT,reproduction,member_index_mismatches,0,,

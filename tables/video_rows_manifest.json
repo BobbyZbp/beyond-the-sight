@@ -1,0 +1,115 @@
+{
+ "_how_to_add_a_row": "Append {name, readout ('v1'|'v2'), kind ('video' = json with p/K_per_pin like T3/video_s012_p{k}.json; 'real' = readout_real.json format), K (samples per object required; pins with fewer are dropped), files (list, '{k}' = point; several files are merged, e.g. one per fold), optional points (list)}. A row joins the common pin set of its read-out at every point where its files exist; this can shrink the set for all rows. Then run code/score_video.py (new table paths in 'tables' or --manifest of a copy; it never overwrites).",
+ "reference": "BASE",
+ "points": [
+  0,
+  2,
+  8
+ ],
+ "tables": {
+  "v1": "tables/video_rows_r1.csv",
+  "v2": "tables/video_rows_r2.csv"
+ },
+ "rows": [
+  {
+   "name": "REAL",
+   "readout": "v1",
+   "kind": "real",
+   "K": 1,
+   "files": [
+    "T3/readout_real.json"
+   ]
+  },
+  {
+   "name": "BASE",
+   "readout": "v1",
+   "kind": "video",
+   "K": 3,
+   "files": [
+    "T3/video_s012_p{k}.json"
+   ]
+  },
+  {
+   "name": "LORA_D",
+   "readout": "v1",
+   "kind": "video",
+   "K": 3,
+   "files": [
+    "T3/lora_full_f0_p{k}.json",
+    "T3/lora_full_f1_p{k}.json",
+    "T3/lora_full_f2_p{k}.json",
+    "T3/lora_full_f3_p{k}.json",
+    "T3/lora_full_f4_p{k}.json"
+   ]
+  },
+  {
+   "name": "FROZEN_VIDEO",
+   "readout": "v1",
+   "kind": "video",
+   "K": 1,
+   "files": [
+    "T3/base2_FROZEN_p{k}.json"
+   ]
+  },
+  {
+   "name": "REAL",
+   "readout": "v2",
+   "kind": "real",
+   "K": 1,
+   "files": [
+    "T3/readout2_real.json"
+   ]
+  },
+  {
+   "name": "BASE",
+   "readout": "v2",
+   "kind": "video",
+   "K": 3,
+   "files": [
+    "T3r2/video_s012_p{k}.json"
+   ]
+  },
+  {
+   "name": "LORA_D",
+   "readout": "v2",
+   "kind": "video",
+   "K": 3,
+   "files": [
+    "T3r2/lora_full_f0_p{k}.json",
+    "T3r2/lora_full_f1_p{k}.json",
+    "T3r2/lora_full_f2_p{k}.json",
+    "T3r2/lora_full_f3_p{k}.json",
+    "T3r2/lora_full_f4_p{k}.json"
+   ]
+  },
+  {
+   "name": "FROZEN_VIDEO",
+   "readout": "v2",
+   "kind": "video",
+   "K": 1,
+   "files": [
+    "T3r2/base2_FROZEN_p{k}.json"
+   ]
+  },
+  {"name": "P1", "readout": "v1", "kind": "video", "K": 1, "files": ["T3/base2_P1_p{k}.json"], "points": [0, 2], "source": "card S3: prompt-pushed VACE-1.3B, seed 0, jobs/run_base2/clips_B2_P1"},
+  {"name": "P2", "readout": "v1", "kind": "video", "K": 1, "files": ["T3/base2_P2_p{k}.json"], "points": [0, 2], "source": "card S3: prompt-pushed VACE-1.3B, seed 0, jobs/run_base2/clips_B2_P2"},
+  {"name": "P3", "readout": "v1", "kind": "video", "K": 1, "files": ["T3/base2_P3_p{k}.json"], "points": [0, 2], "source": "card S3: prompt-pushed VACE-1.3B, seed 0, jobs/run_base2/clips_B2_P3"},
+  {"name": "T0_GT", "readout": "v1", "kind": "video", "K": 1, "files": ["T3/t0_GT_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/GT (ROWS.md)"},
+  {"name": "T0_SYS", "readout": "v1", "kind": "video", "K": 4, "files": ["T3/t0_SYS_A0_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/SYS_A0 (ROWS.md)"},
+  {"name": "T0_SYSC_A0", "readout": "v1", "kind": "video", "K": 4, "files": ["T3/t0_SYSC_A0_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/SYSC_A0 (ROWS.md)"},
+  {"name": "T0_NAIVE", "readout": "v1", "kind": "video", "K": 4, "files": ["T3/t0_NAIVE_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/NAIVE (ROWS.md)"},
+  {"name": "T0_SYSFIX", "readout": "v1", "kind": "video", "K": 4, "files": ["T3/t0_SYS_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/SYS (ROWS.md)"},
+  {"name": "T0_SYSFIX-C", "readout": "v1", "kind": "video", "K": 4, "files": ["T3/t0_SYS-C_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/SYS-C (ROWS.md)"},
+  {"name": "T0_NOGATEFIX", "readout": "v1", "kind": "video", "K": 4, "files": ["T3/t0_NOGATE_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/NOGATE (ROWS.md)"},
+  {"name": "P1", "readout": "v2", "kind": "video", "K": 1, "files": ["T3r2/base2_P1_p{k}.json"], "points": [0, 2], "source": "card S3: prompt-pushed VACE-1.3B, seed 0, jobs/run_base2/clips_B2_P1"},
+  {"name": "P2", "readout": "v2", "kind": "video", "K": 1, "files": ["T3r2/base2_P2_p{k}.json"], "points": [0, 2], "source": "card S3: prompt-pushed VACE-1.3B, seed 0, jobs/run_base2/clips_B2_P2"},
+  {"name": "P3", "readout": "v2", "kind": "video", "K": 1, "files": ["T3r2/base2_P3_p{k}.json"], "points": [0, 2], "source": "card S3: prompt-pushed VACE-1.3B, seed 0, jobs/run_base2/clips_B2_P3"},
+  {"name": "T0_GT", "readout": "v2", "kind": "video", "K": 1, "files": ["T3r2/t0_GT_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/GT (ROWS.md)"},
+  {"name": "T0_SYS", "readout": "v2", "kind": "video", "K": 4, "files": ["T3r2/t0_SYS_A0_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/SYS_A0 (ROWS.md)"},
+  {"name": "T0_SYSC_A0", "readout": "v2", "kind": "video", "K": 4, "files": ["T3r2/t0_SYSC_A0_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/SYSC_A0 (ROWS.md)"},
+  {"name": "T0_NAIVE", "readout": "v2", "kind": "video", "K": 4, "files": ["T3r2/t0_NAIVE_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/NAIVE (ROWS.md)"},
+  {"name": "T0_SYSFIX", "readout": "v2", "kind": "video", "K": 4, "files": ["T3r2/t0_SYS_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/SYS (ROWS.md)"},
+  {"name": "T0_SYSFIX-C", "readout": "v2", "kind": "video", "K": 4, "files": ["T3r2/t0_SYS-C_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/SYS-C (ROWS.md)"},
+  {"name": "T0_NOGATEFIX", "readout": "v2", "kind": "video", "K": 4, "files": ["T3r2/t0_NOGATE_p{k}.json"], "points": [0, 2], "source": "card S3: Tier 0 scene-memory renders, folder sys/t0/NOGATE (ROWS.md)"}
+ ]
+}

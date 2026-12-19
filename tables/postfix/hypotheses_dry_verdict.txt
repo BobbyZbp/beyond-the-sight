@@ -1,0 +1,31 @@
+C60 / C61 verdicts (dry; /pscratch/sd/b/bobby/rfr_b/oov2/devfix/s7/hyp/all; written 2026-12-13 07:16:18)
+R1: GO
+R2: GO
+R3: GO
+instrument (real-frame read-out H3 >= .90, F3 <= .10): +0 H3 0.9925 F3 0.0280 ok=True; +2 H3 0.9925 F3 0.0280 ok=True
+A1 +0 hypothesis: 1.0573 [0.6817, 1.4320] n_rec 126 -> passed=True
+A3 +0 hypothesis: 1.2993 [1.0564, 1.5470] n_rec 126 -> passed=True
+A4 +0 hypothesis: 0.5489 [0.4918, 0.6057] n_rec 126 -> passed=True
+A2 +0 secondary: 0.9352 [0.3172, 1.2333] n_rec 126 -> passed=True
+A5 +2 secondary: 1.1461 [0.8848, 1.4161] n_rec 126 -> passed=True
+D1 +0 secondary: 0.4862 [0.2583, 0.7218] n_rec 126 -> passed=True
+B1 +0 hypothesis: 0.2937 [0.2063, 0.3810] n_rec 126 -> passed=True
+B2 +2 hypothesis: 0.4365 [0.3492, 0.5238] n_rec 126 -> passed=True
+B3 +0 secondary: 0.3016 [0.2222, 0.3810] n_rec 126 -> passed=True
+B4 +2 secondary: 0.3571 [0.2619, 0.4524] n_rec 126 -> passed=True
+B5 +0 secondary: 0.0794 [0.0317, 0.1270] n_rec 126 -> passed=True
+C3 +0 hypothesis: -0.5000 [-0.5684, -0.4295] n_rec 126 -> passed=True
+C5 +0 hypothesis: -0.6398 [-0.6970, -0.5771] n_rec 126 -> passed=True
+C1 +0 secondary: -0.0822 [-0.1356, -0.0318] n_rec 126 -> passed=True
+C2 +2 secondary: -0.0658 [-0.1140, -0.0187] n_rec 126 -> passed=True
+EX1 +2 expectation: 1.0590 [0.8669, 1.2302] n_rec 126 -> observed_as_expected=True
+EX2 +0 expectation: -0.0397 [-0.1032, 0.0238] n_rec 126 -> observed_as_expected=True
+EX3 +2 expectation: -0.0476 [-0.1190, 0.0238] n_rec 126 -> observed_as_expected=True
+EX4 +0 expectation: -0.0397 [-0.1032, 0.0238] n_rec 126 -> observed_as_expected=True
+EX5 +2 expectation: -0.0238 [-0.0952, 0.0397] n_rec 126 -> observed_as_expected=True
+EX6 +0 expectation: 0.1414 [0.1015, 0.1851] n_rec 126 -> observed_as_expected=True
+EX7 +0 expectation: 0.1711 [0.1321, 0.2129] n_rec 126 -> observed_as_expected=True
+EX8 +0 expectation: 0.1826 [0.1483, 0.2216] n_rec 126 -> observed_as_expected=True
+EX9 +0 expectation: 0.1546 [0.1209, 0.1922] n_rec 126 -> observed_as_expected=True
+EX10 +0 expectation: 0.2783 [0.2091, 0.3534] n_rec 126 -> observed_as_expected=True
+EX11 +2 expectation: 0.1646 [0.1106, 0.2220] n_rec 126 -> observed_as_expected=True

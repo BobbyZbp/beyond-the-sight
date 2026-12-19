@@ -1,0 +1,27 @@
+point,row,n_rec,es_control,es_shuffled,diff_shuffled_minus_control,ci_lo,ci_hi,source
+0,A0,126,0.2346,0.2374,0.0028,-0.0015,0.0078,forecast npz (score.runs_items / extra_sample_rows)
+0,STEPB2M,126,0.3564,0.3874,0.0310,0.0212,0.0422,forecast npz (score.runs_items / extra_sample_rows)
+0,EGB-T_s0,126,0.2387,0.2465,0.0078,0.0039,0.0126,forecast npz (score.runs_items / extra_sample_rows)
+0,EGB-L_s0,126,0.4221,0.4456,0.0235,0.0173,0.0302,forecast npz (score.runs_items / extra_sample_rows)
+2,A0,126,0.2501,0.2522,0.0020,-0.0026,0.0073,forecast npz (score.runs_items / extra_sample_rows)
+2,STEPB2M,126,0.4642,0.4714,0.0072,0.0024,0.0123,forecast npz (score.runs_items / extra_sample_rows)
+2,EGB-T_s0,126,0.2465,0.2519,0.0054,0.0011,0.0107,forecast npz (score.runs_items / extra_sample_rows)
+2,EGB-L_s0,126,0.4737,0.4805,0.0068,0.0020,0.0120,forecast npz (score.runs_items / extra_sample_rows)
+8,A0,126,0.1648,0.1653,0.0004,-0.0019,0.0033,forecast npz (score.runs_items / extra_sample_rows)
+8,STEPB2M,126,0.4550,0.4581,0.0031,-0.0029,0.0101,forecast npz (score.runs_items / extra_sample_rows)
+8,EGB-T_s0,126,0.1529,0.1545,0.0016,-0.0006,0.0045,forecast npz (score.runs_items / extra_sample_rows)
+8,EGB-L_s0,126,0.4233,0.4246,0.0013,-0.0023,0.0054,forecast npz (score.runs_items / extra_sample_rows)
+
+point,comparison,ensemble,n_rec,mean_diff,ci_lo,ci_hi
+0,EGB-L_s0 - STEPB2M,control,126,0.0657,0.0439,0.0910
+0,EGB-L_s0 - STEPB2M,shuffled,126,0.0582,0.0406,0.0783
+0,EGB-T_s0 - A0,control,126,0.0040,-0.0034,0.0116
+0,EGB-T_s0 - A0,shuffled,126,0.0091,0.0016,0.0168
+2,EGB-L_s0 - STEPB2M,control,126,0.0095,0.0046,0.0156
+2,EGB-L_s0 - STEPB2M,shuffled,126,0.0091,0.0048,0.0143
+2,EGB-T_s0 - A0,control,126,-0.0037,-0.0090,0.0017
+2,EGB-T_s0 - A0,shuffled,126,-0.0003,-0.0058,0.0056
+8,EGB-L_s0 - STEPB2M,control,126,-0.0317,-0.0576,-0.0053
+8,EGB-L_s0 - STEPB2M,shuffled,126,-0.0335,-0.0567,-0.0100
+8,EGB-T_s0 - A0,control,126,-0.0120,-0.0170,-0.0078
+8,EGB-T_s0 - A0,shuffled,126,-0.0108,-0.0157,-0.0066

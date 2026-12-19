@@ -1,0 +1,43 @@
+part,sampler,K,quantity,value,lo,hi,n_recs,note
+B,S6,1,coverage,0.1270,0.0714,0.1905,126,state coverage on scored pins not seen moving
+B,S6,4,coverage,0.3651,0.2778,0.4524,126,state coverage on scored pins not seen moving
+B,S6,16,coverage,0.6746,0.5873,0.7540,126,state coverage on scored pins not seen moving
+B,INDEP-GATE,1,coverage,0.1270,0.0714,0.1905,126,state coverage on scored pins not seen moving
+B,INDEP-GATE,4,coverage,0.3651,0.2778,0.4524,126,state coverage on scored pins not seen moving
+B,INDEP-GATE,16,coverage,0.5714,0.4841,0.6587,126,state coverage on scored pins not seen moving
+B,INDEP-SHARE,1,coverage,0.1429,0.0873,0.2063,126,state coverage on scored pins not seen moving
+B,INDEP-SHARE,4,coverage,0.3492,0.2698,0.4365,126,state coverage on scored pins not seen moving
+B,INDEP-SHARE,16,coverage,0.5794,0.4921,0.6667,126,state coverage on scored pins not seen moving
+B,INDEP-GEO,1,coverage,0.0635,0.0238,0.1111,126,state coverage on scored pins not seen moving
+B,INDEP-GEO,4,coverage,0.3016,0.2222,0.3810,126,state coverage on scored pins not seen moving
+B,INDEP-GEO,16,coverage,0.6032,0.5159,0.6905,126,state coverage on scored pins not seen moving
+B,S6 - INDEP-GATE,1,coverage_diff,+0.0000,+0.0000,+0.0000,126,paired recording bootstrap 10000 default_rng(0)
+B,S6 - INDEP-GATE,4,coverage_diff,+0.0000,-0.0556,+0.0556,126,paired recording bootstrap 10000 default_rng(0)
+B,S6 - INDEP-GATE,4,rule_label,NO EVIDENCE,,,126,VERDICT
+B,S6 - INDEP-GATE,16,coverage_diff,+0.1032,+0.0556,+0.1587,126,paired recording bootstrap 10000 default_rng(0)
+B,S6 - INDEP-SHARE,1,coverage_diff,-0.0159,-0.0476,+0.0159,126,paired recording bootstrap 10000 default_rng(0)
+B,S6 - INDEP-SHARE,4,coverage_diff,+0.0159,-0.0397,+0.0714,126,paired recording bootstrap 10000 default_rng(0)
+B,S6 - INDEP-SHARE,4,rule_label,NO EVIDENCE,,,126,reported, not the verdict
+B,S6 - INDEP-SHARE,16,coverage_diff,+0.0952,+0.0397,+0.1508,126,paired recording bootstrap 10000 default_rng(0)
+B,S6 - INDEP-GEO,1,coverage_diff,+0.0635,+0.0079,+0.1190,126,paired recording bootstrap 10000 default_rng(0)
+B,S6 - INDEP-GEO,4,coverage_diff,+0.0635,-0.0159,+0.1429,126,paired recording bootstrap 10000 default_rng(0)
+B,S6 - INDEP-GEO,4,rule_label,NO EVIDENCE,,,126,reported, not the verdict
+B,S6 - INDEP-GEO,16,coverage_diff,+0.0714,+0.0000,+0.1429,126,paired recording bootstrap 10000 default_rng(0)
+B,S6,4,off_support_share_of_4_futures,0.0000,0.0000,0.0000,126,future moved-set produced by none of the 1000 particles
+B,S6,4,recs_with_any_off_support_future_K4,0.0000,0.0000,0.0000,126,future moved-set produced by none of the 1000 particles
+B,S6,16,off_support_share_of_16_futures,0.0000,0.0000,0.0000,126,future moved-set produced by none of the 1000 particles
+B,S6,4,covered_K4_and_truth_off_support,0/46,,,126,
+B,INDEP-GATE,4,off_support_share_of_4_futures,0.0060,0.0000,0.0139,126,future moved-set produced by none of the 1000 particles
+B,INDEP-GATE,4,recs_with_any_off_support_future_K4,0.0238,0.0000,0.0556,126,future moved-set produced by none of the 1000 particles
+B,INDEP-GATE,16,off_support_share_of_16_futures,0.1369,0.1171,0.1587,126,future moved-set produced by none of the 1000 particles
+B,INDEP-GATE,4,covered_K4_and_truth_off_support,0/46,,,126,
+B,INDEP-SHARE,4,off_support_share_of_4_futures,0.0099,0.0020,0.0198,126,future moved-set produced by none of the 1000 particles
+B,INDEP-SHARE,4,recs_with_any_off_support_future_K4,0.0397,0.0079,0.0794,126,future moved-set produced by none of the 1000 particles
+B,INDEP-SHARE,16,off_support_share_of_16_futures,0.1339,0.1121,0.1577,126,future moved-set produced by none of the 1000 particles
+B,INDEP-SHARE,4,covered_K4_and_truth_off_support,0/44,,,126,
+B,INDEP-GEO,4,off_support_share_of_4_futures,0.0476,0.0258,0.0734,126,future moved-set produced by none of the 1000 particles
+B,INDEP-GEO,4,recs_with_any_off_support_future_K4,0.1349,0.0794,0.1984,126,future moved-set produced by none of the 1000 particles
+B,INDEP-GEO,16,off_support_share_of_16_futures,0.1741,0.1503,0.1999,126,future moved-set produced by none of the 1000 particles
+B,INDEP-GEO,4,covered_K4_and_truth_off_support,0/38,,,126,
+B,-,-,nu_median_min_max,8/5/10,,,126,
+B,-,-,recs_with_2^nu_below_16,0,,,126,

@@ -1,0 +1,85 @@
+point,quantity,value,lo,hi,note
+0,middle_depth.middle_step.return AUC,0.5982,0.5593,0.6369,probe (pre-fixed headline: block 15, step 15, return)
+0,middle_depth.middle_step.return AUC_within_fold,0.6263,0.5846,0.6675,probe (pre-fixed headline: block 15, step 15, return)
+0,middle_depth.middle_step.return dprime,0.4453,0.2441,0.6533,probe (pre-fixed headline: block 15, step 15, return) (H 0.223 F 0.113; call at 0.5)
+0,C2_geometry_only AUC,0.6433,0.6009,0.6856,(a) geometry only
+0,C2_geometry_only AUC_within_fold,0.6485,0.6045,0.6925,(a) geometry only
+0,C2_geometry_only dprime,0.4263,0.2545,0.6085,(a) geometry only (H 0.318 F 0.184; call at 0.5)
+0,b_vae_look_latents AUC,0.5954,0.5567,0.6350,(b) VAE look latents
+0,b_vae_look_latents AUC_within_fold,0.6034,0.5617,0.6443,(b) VAE look latents
+0,b_vae_look_latents dprime,0.3389,0.1391,0.5379,(b) VAE look latents (H 0.216 F 0.130; call at 0.5)
+0,c_teacher_share_q AUC,0.7862,0.7452,0.8242,(c) physics teacher share q
+0,c_teacher_share_q AUC_within_fold,0.7837,0.7386,0.8236,(c) physics teacher share q
+0,c_teacher_share_q dprime,1.1743,1.0003,1.3524,(c) physics teacher share q (H 0.526 F 0.133; call at 0.5)
+0,c_SYS_gate_p_star AUC,0.7730,0.7329,0.8102,(c) SYS gate p_star
+0,c_SYS_gate_p_star AUC_within_fold,0.7785,0.7339,0.8177,(c) SYS gate p_star
+0,c_SYS_gate_p_star dprime,1.1804,1.0125,1.3529,(c) SYS gate p_star (H 0.571 F 0.158; call at 0.5)
+0,C1_shuffled_within_recording AUC,0.5074,0.4666,0.5477,C1 probe fitted on within-recording shuffled labels
+0,C1_shuffled_within_recording AUC_within_fold,0.5331,0.4871,0.5746,C1 probe fitted on within-recording shuffled labels
+0,C1_shuffled_within_recording dprime,0.0428,-0.3221,0.3525,C1 probe fitted on within-recording shuffled labels (H 0.013 F 0.012; call at 0.5)
+0,probe - C2_geometry_only auc,-0.0451,-0.0844,-0.0058,paired recording bootstrap
+0,probe - C2_geometry_only aucf,-0.0222,-0.0620,0.0161,paired recording bootstrap
+0,probe - C2_geometry_only d,0.0190,-0.2198,0.2600,paired recording bootstrap
+0,probe - b_vae_look_latents auc,0.0028,-0.0349,0.0409,paired recording bootstrap
+0,probe - b_vae_look_latents aucf,0.0230,-0.0179,0.0651,paired recording bootstrap
+0,probe - b_vae_look_latents d,0.1064,-0.1266,0.3497,paired recording bootstrap
+0,probe - c_teacher_share_q auc,-0.1880,-0.2384,-0.1362,paired recording bootstrap
+0,probe - c_teacher_share_q aucf,-0.1574,-0.2094,-0.1031,paired recording bootstrap
+0,probe - c_teacher_share_q d,-0.7290,-0.9849,-0.4714,paired recording bootstrap
+0,probe - c_SYS_gate_p_star auc,-0.1748,-0.2214,-0.1265,paired recording bootstrap
+0,probe - c_SYS_gate_p_star aucf,-0.1521,-0.1990,-0.1027,paired recording bootstrap
+0,probe - c_SYS_gate_p_star d,-0.7351,-0.9625,-0.5127,paired recording bootstrap
+0,perm null AUC (mean; 2.5/97.5 pct),0.5256,0.4915,0.5632,200 perms within recording; obs 0.5982; p = 0.0050
+0,perm null AUC_within_fold (mean; 2.5/97.5 pct),0.5516,0.5184,0.5870,obs 0.6263; p = 0.0050
+0,best cell by pooled AUC (best of 18; selection not nested): middle_depth.first_step.look AUC,0.6401,0.6022,0.6773,
+0,best cell by pooled AUC (best of 18; selection not nested): middle_depth.first_step.look AUC_within_fold,0.6433,0.6013,0.6831,
+0,middle_depth.first_step.look - C2_geometry_only AUC_within_fold,-0.0052,-0.0448,0.0300,best of 18 not nested
+0,middle_depth.first_step.look - b_vae_look_latents AUC_within_fold,0.0400,0.0064,0.0744,best of 18 not nested
+0,middle_depth.first_step.look - c_teacher_share_q AUC_within_fold,-0.1404,-0.1974,-0.0832,best of 18 not nested
+0,best cell by AUC_within_fold (best of 18; not nested): middle_depth.first_step.look AUC,0.6401,0.6022,0.6773,
+0,best cell by AUC_within_fold (best of 18; not nested): middle_depth.first_step.look AUC_within_fold,0.6433,0.6013,0.6831,
+0,middle_depth.first_step.look - C2_geometry_only AUC_within_fold,-0.0052,-0.0448,0.0300,best of 18 not nested
+0,middle_depth.first_step.look - b_vae_look_latents AUC_within_fold,0.0400,0.0064,0.0744,best of 18 not nested
+0,middle_depth.first_step.look - c_teacher_share_q AUC_within_fold,-0.1404,-0.1974,-0.0832,best of 18 not nested
+2,middle_depth.middle_step.return AUC,0.7118,0.6759,0.7449,probe (pre-fixed headline: block 15, step 15, return)
+2,middle_depth.middle_step.return AUC_within_fold,0.7189,0.6795,0.7517,probe (pre-fixed headline: block 15, step 15, return)
+2,middle_depth.middle_step.return dprime,0.8067,0.6233,0.9944,probe (pre-fixed headline: block 15, step 15, return) (H 0.439 F 0.168; call at 0.5)
+2,C2_geometry_only AUC,0.6062,0.5638,0.6477,(a) geometry only
+2,C2_geometry_only AUC_within_fold,0.6196,0.5744,0.6628,(a) geometry only
+2,C2_geometry_only dprime,0.4258,0.2082,0.6485,(a) geometry only (H 0.170 F 0.084; call at 0.5)
+2,b_vae_look_latents AUC,0.8023,0.7707,0.8328,(b) VAE look latents
+2,b_vae_look_latents AUC_within_fold,0.8021,0.7663,0.8338,(b) VAE look latents
+2,b_vae_look_latents dprime,1.4460,1.2781,1.6323,(b) VAE look latents (H 0.612 F 0.122; call at 0.5)
+2,c_teacher_share_q AUC,0.8696,0.8331,0.9014,(c) physics teacher share q
+2,c_teacher_share_q AUC_within_fold,0.8711,0.8328,0.9036,(c) physics teacher share q
+2,c_teacher_share_q dprime,1.6279,1.4581,1.8155,(c) physics teacher share q (H 0.742 F 0.163; call at 0.5)
+2,c_SYS_gate_p_star AUC,0.8948,0.8731,0.9163,(c) SYS gate p_star
+2,c_SYS_gate_p_star AUC_within_fold,0.8973,0.8720,0.9201,(c) SYS gate p_star
+2,c_SYS_gate_p_star dprime,1.8134,1.6317,2.0217,(c) SYS gate p_star (H 0.692 F 0.094; call at 0.5)
+2,C1_shuffled_within_recording AUC,0.6002,0.5582,0.6406,C1 probe fitted on within-recording shuffled labels
+2,C1_shuffled_within_recording AUC_within_fold,0.6223,0.5780,0.6615,C1 probe fitted on within-recording shuffled labels
+2,C1_shuffled_within_recording dprime,0.4271,0.1643,0.6663,C1 probe fitted on within-recording shuffled labels (H 0.123 F 0.056; call at 0.5)
+2,probe - C2_geometry_only auc,0.1056,0.0560,0.1542,paired recording bootstrap
+2,probe - C2_geometry_only aucf,0.0993,0.0479,0.1486,paired recording bootstrap
+2,probe - C2_geometry_only d,0.3810,0.1039,0.6592,paired recording bootstrap
+2,probe - b_vae_look_latents auc,-0.0905,-0.1303,-0.0545,paired recording bootstrap
+2,probe - b_vae_look_latents aucf,-0.0832,-0.1252,-0.0467,paired recording bootstrap
+2,probe - b_vae_look_latents d,-0.6393,-0.8666,-0.4276,paired recording bootstrap
+2,probe - c_teacher_share_q auc,-0.1578,-0.2076,-0.1078,paired recording bootstrap
+2,probe - c_teacher_share_q aucf,-0.1521,-0.2029,-0.1047,paired recording bootstrap
+2,probe - c_teacher_share_q d,-0.8211,-1.0936,-0.5559,paired recording bootstrap
+2,probe - c_SYS_gate_p_star auc,-0.1830,-0.2214,-0.1474,paired recording bootstrap
+2,probe - c_SYS_gate_p_star aucf,-0.1784,-0.2195,-0.1448,paired recording bootstrap
+2,probe - c_SYS_gate_p_star d,-1.0067,-1.2607,-0.7695,paired recording bootstrap
+2,perm null AUC (mean; 2.5/97.5 pct),0.5654,0.5269,0.6179,200 perms within recording; obs 0.7118; p = 0.0050
+2,perm null AUC_within_fold (mean; 2.5/97.5 pct),0.5885,0.5514,0.6276,obs 0.7189; p = 0.0050
+2,best cell by pooled AUC (best of 18; selection not nested): last_depth.first_step.look AUC,0.8168,0.7863,0.8459,
+2,best cell by pooled AUC (best of 18; selection not nested): last_depth.first_step.look AUC_within_fold,0.8186,0.7835,0.8492,
+2,last_depth.first_step.look - C2_geometry_only AUC_within_fold,0.1990,0.1456,0.2532,best of 18 not nested
+2,last_depth.first_step.look - b_vae_look_latents AUC_within_fold,0.0165,0.0013,0.0313,best of 18 not nested
+2,last_depth.first_step.look - c_teacher_share_q AUC_within_fold,-0.0525,-0.0933,-0.0118,best of 18 not nested
+2,best cell by AUC_within_fold (best of 18; not nested): last_depth.first_step.look AUC,0.8168,0.7863,0.8459,
+2,best cell by AUC_within_fold (best of 18; not nested): last_depth.first_step.look AUC_within_fold,0.8186,0.7835,0.8492,
+2,last_depth.first_step.look - C2_geometry_only AUC_within_fold,0.1990,0.1456,0.2532,best of 18 not nested
+2,last_depth.first_step.look - b_vae_look_latents AUC_within_fold,0.0165,0.0013,0.0313,best of 18 not nested
+2,last_depth.first_step.look - c_teacher_share_q AUC_within_fold,-0.0525,-0.0933,-0.0118,best of 18 not nested

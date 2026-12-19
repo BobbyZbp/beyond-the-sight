@@ -1,0 +1,33 @@
+# Card W4: rule quantities under read-out v4 and audit shares that no other table holds. Values copied only from the verifier reports and the decision log (no new computation). Main / Gate on the system row of record (scene-memory render, T0_SYS) use belief samples 0-2 as C5 says; tables/video_rows_r4.csv pools samples 0-3.
+metric,value,lo,hi,source_file,decision
+sys012_H3_p0,0.564,,,reports_w/V19_verify_video_rows_v4.md,C44 (T0_SYS samples 0-2)
+sys012_F3_p0,0.185,,,reports_w/V19_verify_video_rows_v4.md,C44 (T0_SYS samples 0-2)
+sys012_H3_p2,0.724,,,reports_w/V19_verify_video_rows_v4.md,C44 (T0_SYS samples 0-2)
+sys012_F3_p2,0.175,,,reports_w/V19_verify_video_rows_v4.md,C44 (T0_SYS samples 0-2)
+main_dd_min_p0,0.93,,,reports_w/V19_verify_video_rows_v4.md,C44 MAIN (i) +0 smallest (vs FROZEN_VIDEO)
+main_dd_max_p0,1.12,,,reports_w/V19_verify_video_rows_v4.md,C44 MAIN (i) +0 largest (vs P2)
+main_dd_frozen_p2,-1.27,-1.45,-1.07,reports_w/V19_verify_video_rows_v4.md,C44 MAIN (i) +2 vs FROZEN_VIDEO
+main_dH3_p0,0.460,0.399,0.522,reports_w/V19_verify_video_rows_v4.md,C44 MAIN (ii)
+main_dH3_p2,0.418,0.353,0.479,reports_w/V19_verify_video_rows_v4.md,C44 MAIN (ii)
+main_dF3real_p0,0.157,0.120,0.196,reports_w/V19_verify_video_rows_v4.md,C44 MAIN (iii)
+main_dF3real_p2,0.147,0.110,0.188,reports_w/V19_verify_video_rows_v4.md,C44 MAIN (iii)
+gate_dF3_p0,-0.067,-0.110,-0.024,reports_w/V19_verify_video_rows_v4.md,C44 GATE (samples 0-2 vs NAIVE 0-2)
+gate_dH3_p0,0.101,0.053,0.149,reports_w/V19_verify_video_rows_v4.md,C44 GATE
+gate_dF3_p2,-0.045,-0.079,-0.012,reports_w/V19_verify_video_rows_v4.md,C44 GATE
+gate_dH3_p2,-0.004,-0.039,0.028,reports_w/V19_verify_video_rows_v4.md,C44 GATE
+fa_on_moved_state_pct_p0,99.4,,,reports_w/V19_verify_video_rows_v4.md,C44 false-alarm source
+fa_on_moved_state_pct_p2,97.2,,,reports_w/V19_verify_video_rows_v4.md,C44 false-alarm source
+fa_given_stayed_state_p0,0.001,,,reports_w/V19_verify_video_rows_v4.md,C44 false-alarm source
+fa_given_stayed_state_p2,0.006,,,reports_w/V19_verify_video_rows_v4.md,C44 false-alarm source
+lora750_gone_stayed,0.065,0.032,0.102,reports_w/V17_verify_pilot750_audit.md,C40a
+lora750_moved_shown,0.269,0.201,0.344,reports_w/V17_verify_pilot750_audit.md,C40a
+lora750_moved_gone,0.615,0.517,0.712,reports_w/V17_verify_pilot750_audit.md,C40a
+lora750_n_rec,23,,,decision.md,C39 / C40 (fold-0 development recordings)
+cube_cov_p0_n,0,,,decision.md,C38
+cube_rec_p0,108,,,decision.md,C38
+cube_cov_p8_n,98,,,decision.md,C38
+cube_drift_n,233,,,decision.md,C38
+cube_cubes,739,,,decision.md,C38
+cube_frames_before_min,19,,,decision.md,C41 (a)
+cube_frames_before_max,57,,,decision.md,C41 (a)
+cube_video_cond_frames,20,,,decision.md,C41 (a)

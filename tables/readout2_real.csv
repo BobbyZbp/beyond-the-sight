@@ -1,0 +1,5 @@
+version,pins,tp,fn,fp,tn,H,H_ci_lo,H_ci_hi,F,dprime,dprime_ci_lo,dprime_ci_hi,floor,source
+v1 readout_rule,1007,305,94,88,520,0.7644,0.7284,0.8010,0.1447,1.7751,1.6261,1.9312,0.1202,code/readout2_eval.py
+v2 R2-RET,1007,305,94,18,590,0.7644,0.7284,0.8010,0.0296,2.5937,2.3660,2.8584,0.0010,code/readout2_eval.py
+v2 minus v1 (paired),1007,,,,,0.0000,0.0000,0.0000,-0.1151,0.8186,0.6642,1.0163,-0.1192,"bootstrap 10000 over 126 recordings, default_rng(0)"
+rule C12,,,,,,,,,,,,,,ADOPT

@@ -1,0 +1,214 @@
+ablation,point,level,row,name,metric,value,lo,hi,n_rec,note
+no physics (video model only),+0,picture + v4,BASE,base video model (VACE-1.3B),method minus row H3,0.4954,0.4347,0.5550,126,
+no physics (video model only),+0,picture + v4,BASE,base video model (VACE-1.3B),method minus row F3,0.0844,0.0440,0.1289,126,
+no physics (video model only),+0,picture + v4,BASE,base video model (VACE-1.3B),method minus row d',1.1212,0.8964,1.3591,126,
+"no gate (naive physics, same renderer)",+0,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",method minus row H3,0.1153,0.0501,0.1781,126,
+"no gate (naive physics, same renderer)",+0,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",method minus row F3,-0.0822,-0.1356,-0.0318,126,
+"no gate (naive physics, same renderer)",+0,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",method minus row d',0.5671,0.3543,0.7879,126,
+learned gate -> rule gate (fixed threshold),+0,state (no picture),RULEGATE,"rule gate on the corrected-pin filter (fixed threshold; movement test from Twin-in-the-Loop), state level, no picture yet",method minus row H3,0.0677,0.0026,0.1330,126,
+learned gate -> rule gate (fixed threshold),+0,state (no picture),RULEGATE,"rule gate on the corrected-pin filter (fixed threshold; movement test from Twin-in-the-Loop), state level, no picture yet",method minus row F3,-0.0905,-0.1417,-0.0388,126,
+learned gate -> rule gate (fixed threshold),+0,state (no picture),RULEGATE,"rule gate on the corrected-pin filter (fixed threshold; movement test from Twin-in-the-Loop), state level, no picture yet",method minus row d',0.4718,0.2472,0.6941,126,
+"learned gate -> rule gate (fixed threshold, same filter as ours)",+0,state (no picture),RULEGATE_A0,"rule gate (fixed threshold, same filter as ours; movement test from Twin-in-the-Loop), state level, no picture yet",method minus row H3,0.1103,0.0477,0.1725,126,
+"learned gate -> rule gate (fixed threshold, same filter as ours)",+0,state (no picture),RULEGATE_A0,"rule gate (fixed threshold, same filter as ours; movement test from Twin-in-the-Loop), state level, no picture yet",method minus row F3,-0.0740,-0.1275,-0.0243,126,
+"learned gate -> rule gate (fixed threshold, same filter as ours)",+0,state (no picture),RULEGATE_A0,"rule gate (fixed threshold, same filter as ours; movement test from Twin-in-the-Loop), state level, no picture yet",method minus row d',0.5297,0.3321,0.7245,126,
+no gate (state level),+0,state (no picture),NAIVE_STATE,naive physics (state level),method minus row H3,0.1328,0.0704,0.1941,126,
+no gate (state level),+0,state (no picture),NAIVE_STATE,naive physics (state level),method minus row F3,-0.0822,-0.1349,-0.0330,126,
+no gate (state level),+0,state (no picture),NAIVE_STATE,naive physics (state level),method minus row d',0.6111,0.4090,0.8196,126,
+no physics (video model only),+2,picture + v4,BASE,base video model (VACE-1.3B),method minus row H3,0.4612,0.4032,0.5154,126,
+no physics (video model only),+2,picture + v4,BASE,base video model (VACE-1.3B),method minus row F3,-0.0071,-0.0482,0.0368,126,
+no physics (video model only),+2,picture + v4,BASE,base video model (VACE-1.3B),method minus row d',1.2623,1.0742,1.4604,126,
+"no gate (naive physics, same renderer)",+2,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",method minus row H3,0.0376,-0.0098,0.0817,126,
+"no gate (naive physics, same renderer)",+2,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",method minus row F3,-0.0658,-0.1140,-0.0187,126,
+"no gate (naive physics, same renderer)",+2,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",method minus row d',0.3614,0.1800,0.5364,126,
+learned gate -> rule gate (fixed threshold),+2,state (no picture),RULEGATE,"rule gate on the corrected-pin filter (fixed threshold; movement test from Twin-in-the-Loop), state level, no picture yet",method minus row H3,-0.0075,-0.0458,0.0312,126,
+learned gate -> rule gate (fixed threshold),+2,state (no picture),RULEGATE,"rule gate on the corrected-pin filter (fixed threshold; movement test from Twin-in-the-Loop), state level, no picture yet",method minus row F3,-0.0757,-0.1192,-0.0305,126,
+learned gate -> rule gate (fixed threshold),+2,state (no picture),RULEGATE,"rule gate on the corrected-pin filter (fixed threshold; movement test from Twin-in-the-Loop), state level, no picture yet",method minus row d',0.2430,0.0613,0.4282,126,
+"learned gate -> rule gate (fixed threshold, same filter as ours)",+2,state (no picture),RULEGATE_A0,"rule gate (fixed threshold, same filter as ours; movement test from Twin-in-the-Loop), state level, no picture yet",method minus row H3,-0.0201,-0.0599,0.0182,126,
+"learned gate -> rule gate (fixed threshold, same filter as ours)",+2,state (no picture),RULEGATE_A0,"rule gate (fixed threshold, same filter as ours; movement test from Twin-in-the-Loop), state level, no picture yet",method minus row F3,-0.1299,-0.1823,-0.0799,126,
+"learned gate -> rule gate (fixed threshold, same filter as ours)",+2,state (no picture),RULEGATE_A0,"rule gate (fixed threshold, same filter as ours; movement test from Twin-in-the-Loop), state level, no picture yet",method minus row d',0.3604,0.1692,0.5447,126,
+no gate (state level),+2,state (no picture),NAIVE_STATE,naive physics (state level),method minus row H3,0.0351,-0.0105,0.0792,126,
+no gate (state level),+2,state (no picture),NAIVE_STATE,naive physics (state level),method minus row F3,-0.0674,-0.1160,-0.0212,126,
+no gate (state level),+2,state (no picture),NAIVE_STATE,naive physics (state level),method minus row d',0.3662,0.1972,0.5406,126,
+no gate (coverage),+0,state,SYSMW,"without the gate (top-4 physics, state level)",coverage@1; method minus row,0.0000,0.0000,0.0000,126,row coverage 0.1270
+no gate (coverage),+0,state,SYSMW,"without the gate (top-4 physics, state level)",coverage@2; method minus row,0.0317,0.0079,0.0635,126,row coverage 0.2063
+no gate (coverage),+0,state,SYSMW,"without the gate (top-4 physics, state level)",coverage@3; method minus row,0.0476,0.0079,0.0952,126,row coverage 0.2460
+no gate (coverage),+0,state,SYSMW,"without the gate (top-4 physics, state level)",coverage@4; method minus row,0.0794,0.0317,0.1270,126,row coverage 0.2857
+no gate (coverage),+0,state,NAIVE_STATE,naive physics (state level),coverage@1; method minus row,0.0397,-0.0238,0.1032,126,row coverage 0.0873
+no gate (coverage),+0,state,NAIVE_STATE,naive physics (state level),coverage@2; method minus row,0.0952,0.0238,0.1667,126,row coverage 0.1429
+no gate (coverage),+0,state,NAIVE_STATE,naive physics (state level),coverage@3; method minus row,0.1111,0.0397,0.1905,126,row coverage 0.1825
+no gate (coverage),+0,state,NAIVE_STATE,naive physics (state level),coverage@4; method minus row,0.1587,0.0794,0.2381,126,row coverage 0.2063
+no gate (coverage),+2,state,SYSMW,"without the gate (top-4 physics, state level)",coverage@1; method minus row,0.0000,0.0000,0.0000,126,row coverage 0.2222
+no gate (coverage),+2,state,SYSMW,"without the gate (top-4 physics, state level)",coverage@2; method minus row,0.0238,-0.0238,0.0714,126,row coverage 0.3651
+no gate (coverage),+2,state,SYSMW,"without the gate (top-4 physics, state level)",coverage@3; method minus row,0.0556,0.0159,0.0952,126,row coverage 0.4524
+no gate (coverage),+2,state,SYSMW,"without the gate (top-4 physics, state level)",coverage@4; method minus row,0.0397,0.0000,0.0794,126,row coverage 0.5238
+no gate (coverage),+2,state,NAIVE_STATE,naive physics (state level),coverage@1; method minus row,0.0238,-0.0397,0.0952,126,row coverage 0.1984
+no gate (coverage),+2,state,NAIVE_STATE,naive physics (state level),coverage@2; method minus row,0.1032,0.0317,0.1746,126,row coverage 0.2857
+no gate (coverage),+2,state,NAIVE_STATE,naive physics (state level),coverage@3; method minus row,0.1825,0.1111,0.2619,126,row coverage 0.3254
+no gate (coverage),+2,state,NAIVE_STATE,naive physics (state level),coverage@4; method minus row,0.1587,0.0794,0.2381,126,row coverage 0.4048
+no scene memory (render-LoRA),+0,picture + v4,REAL,real return frame (read-out ceiling),H3,0.9925,0.9828,1.0000,126,
+no scene memory (render-LoRA),+0,picture + v4,REAL,real return frame (read-out ceiling),F3,0.0280,0.0162,0.0416,126,
+no scene memory (render-LoRA),+0,picture + v4,REAL,real return frame (read-out ceiling),d,4.2757,3.9516,4.9024,126,
+no scene memory (render-LoRA),+0,picture + v4,REAL,real return frame (read-out ceiling),gone_stayed,0.0016,0.0000,0.0052,126,
+no scene memory (render-LoRA),+0,picture + v4,REAL,real return frame (read-out ceiling),gone_moved,0.9323,0.9078,0.9556,126,
+no scene memory (render-LoRA),+0,picture + v4,METHOD,"our method (future 1, scene-memory picture)",H3,0.5990,0.5445,0.6537,126,
+no scene memory (render-LoRA),+0,picture + v4,METHOD,"our method (future 1, scene-memory picture)",F3,0.1826,0.1483,0.2216,126,
+no scene memory (render-LoRA),+0,picture + v4,METHOD,"our method (future 1, scene-memory picture)",d,1.1538,0.9736,1.3438,126,
+no scene memory (render-LoRA),+0,picture + v4,METHOD,"our method (future 1, scene-memory picture)",gone_stayed,0.1513,0.1192,0.1882,126,
+no scene memory (render-LoRA),+0,picture + v4,METHOD,"our method (future 1, scene-memory picture)",gone_moved,0.5213,0.4673,0.5760,126,
+no scene memory (render-LoRA),+0,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",H3,0.4837,0.4246,0.5438,126,
+no scene memory (render-LoRA),+0,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",F3,0.2648,0.2127,0.3211,126,
+no scene memory (render-LoRA),+0,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",d,0.5867,0.3895,0.7843,126,
+no scene memory (render-LoRA),+0,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",gone_stayed,0.2319,0.1830,0.2865,126,
+no scene memory (render-LoRA),+0,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",gone_moved,0.4586,0.4020,0.5171,126,
+no scene memory (render-LoRA),+0,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",method minus row dH3,0.1153,0.0501,0.1781,126,
+no scene memory (render-LoRA),+0,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",method minus row dF3,-0.0822,-0.1356,-0.0318,126,
+no scene memory (render-LoRA),+0,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",method minus row dd,0.5671,0.3543,0.7879,126,
+no scene memory (render-LoRA),+0,picture + v4,T0_GT,scene-memory render of true states,H3,0.9774,0.9610,0.9921,126,
+no scene memory (render-LoRA),+0,picture + v4,T0_GT,scene-memory render of true states,F3,0.0016,0.0000,0.0052,126,
+no scene memory (render-LoRA),+0,picture + v4,T0_GT,scene-memory render of true states,d,4.7936,4.3990,5.3711,126,
+no scene memory (render-LoRA),+0,picture + v4,T0_GT,scene-memory render of true states,gone_stayed,0.0000,0.0000,0.0000,126,
+no scene memory (render-LoRA),+0,picture + v4,T0_GT,scene-memory render of true states,gone_moved,0.9273,0.9015,0.9517,126,
+no scene memory (render-LoRA),+0,picture + v4,T0_GT,scene-memory render of true states,method minus row dH3,-0.3784,-0.4320,-0.3260,126,
+no scene memory (render-LoRA),+0,picture + v4,T0_GT,scene-memory render of true states,method minus row dF3,0.1809,0.1460,0.2204,126,
+no scene memory (render-LoRA),+0,picture + v4,T0_GT,scene-memory render of true states,method minus row dd,-3.6399,-4.2515,-3.2007,126,
+no scene memory (render-LoRA),+0,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),H3,0.6416,0.5897,0.6918,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),F3,0.3536,0.3056,0.4065,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),d,0.7367,0.5566,0.9114,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),gone_stayed,0.2780,0.2333,0.3269,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),gone_moved,0.5865,0.5335,0.6390,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),method minus row dH3,-0.0426,-0.0933,0.0094,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),method minus row dF3,-0.1711,-0.2183,-0.1250,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),method minus row dd,0.4171,0.2393,0.6054,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,H3,0.5915,0.5408,0.6412,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,F3,0.3997,0.3445,0.4575,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,d,0.4845,0.2970,0.6744,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,gone_stayed,0.3388,0.2867,0.3932,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,gone_moved,0.5539,0.5012,0.6070,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,method minus row dH3,0.0075,-0.0593,0.0735,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,method minus row dF3,-0.2171,-0.2776,-0.1568,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,method minus row dd,0.6692,0.4388,0.9019,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,CV750_GT,render-LoRA of true states,H3,0.9048,0.8722,0.9338,126,
+no scene memory (render-LoRA),+0,picture + v4,CV750_GT,render-LoRA of true states,F3,0.2105,0.1730,0.2508,126,
+no scene memory (render-LoRA),+0,picture + v4,CV750_GT,render-LoRA of true states,d,2.1062,1.8840,2.3469,126,
+no scene memory (render-LoRA),+0,picture + v4,CV750_GT,render-LoRA of true states,gone_stayed,0.1562,0.1250,0.1889,126,
+no scene memory (render-LoRA),+0,picture + v4,CV750_GT,render-LoRA of true states,gone_moved,0.8822,0.8475,0.9150,126,
+no scene memory (render-LoRA),+0,picture + v4,CV750_GT,render-LoRA of true states,method minus row dH3,-0.3058,-0.3568,-0.2551,126,
+no scene memory (render-LoRA),+0,picture + v4,CV750_GT,render-LoRA of true states,method minus row dF3,-0.0280,-0.0777,0.0230,126,
+no scene memory (render-LoRA),+0,picture + v4,CV750_GT,render-LoRA of true states,method minus row dd,-0.9524,-1.2016,-0.7190,126,
+no scene memory (render-LoRA),+0,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),coverage@1,0.0476,0.0159,0.0873,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+0,picture + v4,METHOD,"our method (future 1, scene-memory picture)",coverage@1,0.1270,0.0714,0.1905,126,
+no scene memory (render-LoRA),+2,picture + v4,REAL,real return frame (read-out ceiling),H3,0.9925,0.9828,1.0000,126,
+no scene memory (render-LoRA),+2,picture + v4,REAL,real return frame (read-out ceiling),F3,0.0280,0.0162,0.0416,126,
+no scene memory (render-LoRA),+2,picture + v4,REAL,real return frame (read-out ceiling),d,4.2757,3.9516,4.9024,126,
+no scene memory (render-LoRA),+2,picture + v4,REAL,real return frame (read-out ceiling),gone_stayed,0.0016,0.0000,0.0052,126,
+no scene memory (render-LoRA),+2,picture + v4,REAL,real return frame (read-out ceiling),gone_moved,0.9323,0.9078,0.9556,126,
+no scene memory (render-LoRA),+2,picture + v4,METHOD,"our method (future 1, scene-memory picture)",H3,0.7669,0.7203,0.8095,126,
+no scene memory (render-LoRA),+2,picture + v4,METHOD,"our method (future 1, scene-memory picture)",F3,0.1562,0.1218,0.1950,126,
+no scene memory (render-LoRA),+2,picture + v4,METHOD,"our method (future 1, scene-memory picture)",d,1.7342,1.5698,1.9177,126,
+no scene memory (render-LoRA),+2,picture + v4,METHOD,"our method (future 1, scene-memory picture)",gone_stayed,0.1201,0.0890,0.1547,126,
+no scene memory (render-LoRA),+2,picture + v4,METHOD,"our method (future 1, scene-memory picture)",gone_moved,0.7318,0.6815,0.7816,126,
+no scene memory (render-LoRA),+2,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",H3,0.7293,0.6812,0.7772,126,
+no scene memory (render-LoRA),+2,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",F3,0.2220,0.1743,0.2726,126,
+no scene memory (render-LoRA),+2,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",d,1.3728,1.1933,1.5723,126,
+no scene memory (render-LoRA),+2,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",gone_stayed,0.1859,0.1406,0.2342,126,
+no scene memory (render-LoRA),+2,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",gone_moved,0.6917,0.6331,0.7494,126,
+no scene memory (render-LoRA),+2,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",method minus row dH3,0.0376,-0.0098,0.0817,126,
+no scene memory (render-LoRA),+2,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",method minus row dF3,-0.0658,-0.1140,-0.0187,126,
+no scene memory (render-LoRA),+2,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",method minus row dd,0.3614,0.1800,0.5364,126,
+no scene memory (render-LoRA),+2,picture + v4,T0_GT,scene-memory render of true states,H3,0.9749,0.9577,0.9898,126,
+no scene memory (render-LoRA),+2,picture + v4,T0_GT,scene-memory render of true states,F3,0.0016,0.0000,0.0052,126,
+no scene memory (render-LoRA),+2,picture + v4,T0_GT,scene-memory render of true states,d,4.7508,4.3585,5.3276,126,
+no scene memory (render-LoRA),+2,picture + v4,T0_GT,scene-memory render of true states,gone_stayed,0.0000,0.0000,0.0000,126,
+no scene memory (render-LoRA),+2,picture + v4,T0_GT,scene-memory render of true states,gone_moved,0.9323,0.9077,0.9556,126,
+no scene memory (render-LoRA),+2,picture + v4,T0_GT,scene-memory render of true states,method minus row dH3,-0.2080,-0.2513,-0.1684,126,
+no scene memory (render-LoRA),+2,picture + v4,T0_GT,scene-memory render of true states,method minus row dF3,0.1546,0.1204,0.1934,126,
+no scene memory (render-LoRA),+2,picture + v4,T0_GT,scene-memory render of true states,method minus row dd,-3.0166,-3.5691,-2.6384,126,
+no scene memory (render-LoRA),+2,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),H3,0.7544,0.7066,0.7976,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),F3,0.3207,0.2715,0.3721,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),d,1.1512,0.9881,1.3245,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),gone_stayed,0.2615,0.2173,0.3081,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),gone_moved,0.6942,0.6396,0.7448,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),method minus row dH3,0.0125,-0.0280,0.0558,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),method minus row dF3,-0.1645,-0.2118,-0.1185,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),method minus row dd,0.5830,0.4085,0.7653,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,H3,0.7569,0.7040,0.8072,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,F3,0.3734,0.3198,0.4284,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,d,1.0167,0.8306,1.2103,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,gone_stayed,0.3109,0.2623,0.3613,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,gone_moved,0.7193,0.6612,0.7751,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,method minus row dH3,0.0100,-0.0422,0.0626,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,method minus row dF3,-0.2171,-0.2719,-0.1629,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_NAIVE,render-LoRA of naive sample 0,method minus row dd,0.7175,0.5143,0.9239,126,PRE-FIX: render-LoRA CV750_NAIVE input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,CV750_GT,render-LoRA of true states,H3,0.9248,0.8973,0.9500,126,
+no scene memory (render-LoRA),+2,picture + v4,CV750_GT,render-LoRA of true states,F3,0.2105,0.1712,0.2520,126,
+no scene memory (render-LoRA),+2,picture + v4,CV750_GT,render-LoRA of true states,d,2.2337,2.0244,2.4773,126,
+no scene memory (render-LoRA),+2,picture + v4,CV750_GT,render-LoRA of true states,gone_stayed,0.1546,0.1225,0.1880,126,
+no scene memory (render-LoRA),+2,picture + v4,CV750_GT,render-LoRA of true states,gone_moved,0.9073,0.8776,0.9348,126,
+no scene memory (render-LoRA),+2,picture + v4,CV750_GT,render-LoRA of true states,method minus row dH3,-0.1579,-0.2020,-0.1157,126,
+no scene memory (render-LoRA),+2,picture + v4,CV750_GT,render-LoRA of true states,method minus row dF3,-0.0543,-0.1052,-0.0034,126,
+no scene memory (render-LoRA),+2,picture + v4,CV750_GT,render-LoRA of true states,method minus row dd,-0.4995,-0.7487,-0.2626,126,
+no scene memory (render-LoRA),+2,picture + v4,CV750_SYS,render-LoRA of our future 1 (no scene memory),coverage@1,0.0952,0.0476,0.1508,126,PRE-FIX: render-LoRA CV750_SYS input not recomputed (C65b item 6)
+no scene memory (render-LoRA),+2,picture + v4,METHOD,"our method (future 1, scene-memory picture)",coverage@1,0.2381,0.1667,0.3175,126,
+K = 1 against the four futures,+0,state,SYS-M,our method (state level),H future 1,0.6391,0.5890,0.6884,126,
+K = 1 against the four futures,+0,state,SYS-M,our method (state level),H mean over futures 1-4,0.5633,0.5128,0.6144,126,
+K = 1 against the four futures,+0,state,SYS-M,our method (state level),H future 1 minus mean of 4,0.0758,0.0481,0.1027,126,
+K = 1 against the four futures,+0,state,SYS-M,our method (state level),F future 1,0.1891,0.1538,0.2288,126,
+K = 1 against the four futures,+0,state,SYS-M,our method (state level),F mean over futures 1-4,0.1780,0.1484,0.2132,126,
+K = 1 against the four futures,+0,state,SYS-M,our method (state level),F future 1 minus mean of 4,0.0111,-0.0091,0.0311,126,
+K = 1 against the four futures,+0,state,SYS-M,our method (state level),d' future 1,1.2343,1.0610,1.4162,126,
+K = 1 against the four futures,+0,state,SYS-M,our method (state level),d' mean over futures 1-4,1.0797,0.9435,1.2183,126,
+K = 1 against the four futures,+0,state,SYS-M,our method (state level),d' future 1 minus mean of 4,0.1546,0.0615,0.2527,126,
+points +0 / +2 / +8,+0,state,SYS-M,our method (state level),coverage@1,0.1270,0.0714,0.1905,126,
+points +0 / +2 / +8,+0,state,SYS-M,our method (state level),coverage@4,0.3651,0.2778,0.4524,126,
+K = 1 against the four futures,+2,state,SYS-M,our method (state level),H future 1,0.8095,0.7618,0.8543,126,
+K = 1 against the four futures,+2,state,SYS-M,our method (state level),H mean over futures 1-4,0.7387,0.6965,0.7783,126,
+K = 1 against the four futures,+2,state,SYS-M,our method (state level),H future 1 minus mean of 4,0.0708,0.0477,0.0939,126,
+K = 1 against the four futures,+2,state,SYS-M,our method (state level),F future 1,0.1628,0.1281,0.2014,126,
+K = 1 against the four futures,+2,state,SYS-M,our method (state level),F mean over futures 1-4,0.1600,0.1394,0.1826,126,
+K = 1 against the four futures,+2,state,SYS-M,our method (state level),F future 1 minus mean of 4,0.0029,-0.0179,0.0254,126,
+K = 1 against the four futures,+2,state,SYS-M,our method (state level),d' future 1,1.8539,1.6810,2.0508,126,
+K = 1 against the four futures,+2,state,SYS-M,our method (state level),d' mean over futures 1-4,1.6299,1.5216,1.7445,126,
+K = 1 against the four futures,+2,state,SYS-M,our method (state level),d' future 1 minus mean of 4,0.2240,0.1141,0.3453,126,
+points +0 / +2 / +8,+2,state,SYS-M,our method (state level),coverage@1,0.2222,0.1508,0.2937,126,
+points +0 / +2 / +8,+2,state,SYS-M,our method (state level),coverage@4,0.5635,0.4762,0.6508,126,
+K = 1 against the four futures,+8,state,SYS-M,our method (state level),H future 1,0.9398,0.9086,0.9671,126,
+K = 1 against the four futures,+8,state,SYS-M,our method (state level),H mean over futures 1-4,0.9417,0.9120,0.9671,126,
+K = 1 against the four futures,+8,state,SYS-M,our method (state level),H future 1 minus mean of 4,-0.0019,-0.0096,0.0058,126,
+K = 1 against the four futures,+8,state,SYS-M,our method (state level),F future 1,0.0477,0.0293,0.0687,126,
+K = 1 against the four futures,+8,state,SYS-M,our method (state level),F mean over futures 1-4,0.1377,0.1122,0.1658,126,
+K = 1 against the four futures,+8,state,SYS-M,our method (state level),F future 1 minus mean of 4,-0.0900,-0.1079,-0.0729,126,
+K = 1 against the four futures,+8,state,SYS-M,our method (state level),d' future 1,3.2045,2.9388,3.5376,126,
+K = 1 against the four futures,+8,state,SYS-M,our method (state level),d' mean over futures 1-4,2.6478,2.4129,2.9328,126,
+K = 1 against the four futures,+8,state,SYS-M,our method (state level),d' future 1 minus mean of 4,0.5567,0.4257,0.7177,126,
+points +0 / +2 / +8,+8,state,SYS-M,our method (state level),coverage@1,0.6825,0.6032,0.7619,126,
+points +0 / +2 / +8,+8,state,SYS-M,our method (state level),coverage@4,0.7540,0.6746,0.8254,126,
+points +0 / +2 / +8,+8,picture + v4,METHOD,"our method (future 1, scene-memory picture)",H3,0.9223,0.8922,0.9507,126,"sample 0 pictures, all 126 recordings"
+points +0 / +2 / +8,+8,picture + v4,METHOD,"our method (future 1, scene-memory picture)",F3,0.0773,0.0538,0.1036,126,"sample 0 pictures, all 126 recordings"
+points +0 / +2 / +8,+8,picture + v4,METHOD,"our method (future 1, scene-memory picture)",d,2.8322,2.6070,3.1090,126,"sample 0 pictures, all 126 recordings"
+points +0 / +2 / +8,+8,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",H3,0.9323,0.9035,0.9591,126,"sample 0 pictures, all 126 recordings"
+points +0 / +2 / +8,+8,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",F3,0.1316,0.0933,0.1753,126,"sample 0 pictures, all 126 recordings"
+points +0 / +2 / +8,+8,picture + v4,NAIVE,"naive physics (sample 0, same renderer)",d,2.6013,2.3505,2.9029,126,"sample 0 pictures, all 126 recordings"
+K = 1 against the four futures,+0,picture + v4,METHOD,"our method (future 1, scene-memory picture)",H3 future 1,0.5990,0.5445,0.6537,126,recordings with all four future pictures
+K = 1 against the four futures,+0,picture + v4,METHOD,"our method (future 1, scene-memory picture)",F3 future 1,0.1826,0.1483,0.2216,126,recordings with all four future pictures
+K = 1 against the four futures,+0,picture + v4,METHOD,"our method (future 1, scene-memory picture)",d future 1,1.1538,0.9736,1.3438,126,recordings with all four future pictures
+K = 1 against the four futures,+0,picture + v4,METHOD_K4,"our method (4 futures, pictures)",H3 mean over futures 1-4,0.5257,0.4751,0.5767,126,recordings with all four future pictures
+K = 1 against the four futures,+0,picture + v4,METHOD_K4,"our method (4 futures, pictures)",F3 mean over futures 1-4,0.1739,0.1446,0.2089,126,recordings with all four future pictures
+K = 1 against the four futures,+0,picture + v4,METHOD_K4,"our method (4 futures, pictures)",d mean over futures 1-4,1.0009,0.8633,1.1404,126,recordings with all four future pictures
+K = 1 against the four futures,+0,picture + v4,METHOD_K4,"our method (4 futures, pictures)",dH3 future 1 minus mean of 4,0.0733,0.0435,0.1014,126,
+K = 1 against the four futures,+0,picture + v4,METHOD_K4,"our method (4 futures, pictures)",dF3 future 1 minus mean of 4,0.0086,-0.0116,0.0286,126,
+K = 1 against the four futures,+0,picture + v4,METHOD_K4,"our method (4 futures, pictures)",dd future 1 minus mean of 4,0.1528,0.0588,0.2524,126,
+K = 1 against the four futures,+2,picture + v4,METHOD,"our method (future 1, scene-memory picture)",H3 future 1,0.7623,0.7153,0.8076,122,recordings with all four future pictures
+K = 1 against the four futures,+2,picture + v4,METHOD,"our method (future 1, scene-memory picture)",F3 future 1,0.1568,0.1216,0.1965,122,recordings with all four future pictures
+K = 1 against the four futures,+2,picture + v4,METHOD,"our method (future 1, scene-memory picture)",d future 1,1.7166,1.5522,1.8924,122,recordings with all four future pictures
+K = 1 against the four futures,+2,picture + v4,METHOD_K4,"our method (4 futures, pictures)",H3 mean over futures 1-4,0.7016,0.6602,0.7423,122,recordings with all four future pictures
+K = 1 against the four futures,+2,picture + v4,METHOD_K4,"our method (4 futures, pictures)",F3 mean over futures 1-4,0.1518,0.1314,0.1739,122,recordings with all four future pictures
+K = 1 against the four futures,+2,picture + v4,METHOD_K4,"our method (4 futures, pictures)",d mean over futures 1-4,1.5537,1.4471,1.6639,122,recordings with all four future pictures
+K = 1 against the four futures,+2,picture + v4,METHOD_K4,"our method (4 futures, pictures)",dH3 future 1 minus mean of 4,0.0607,0.0375,0.0838,122,
+K = 1 against the four futures,+2,picture + v4,METHOD_K4,"our method (4 futures, pictures)",dF3 future 1 minus mean of 4,0.0051,-0.0161,0.0281,122,
+K = 1 against the four futures,+2,picture + v4,METHOD_K4,"our method (4 futures, pictures)",dd future 1 minus mean of 4,0.1629,0.0615,0.2733,122,
+points +0 / +2 / +8,+0,picture + v4,METHOD,"our method (future 1, scene-memory picture)",H3,0.5990,0.5445,0.6537,126,
+points +0 / +2 / +8,+0,picture + v4,METHOD,"our method (future 1, scene-memory picture)",F3,0.1826,0.1483,0.2216,126,
+points +0 / +2 / +8,+0,picture + v4,METHOD,"our method (future 1, scene-memory picture)",dprime,1.1538,0.9736,1.3438,126,
+points +0 / +2 / +8,+2,picture + v4,METHOD,"our method (future 1, scene-memory picture)",H3,0.7669,0.7203,0.8095,126,
+points +0 / +2 / +8,+2,picture + v4,METHOD,"our method (future 1, scene-memory picture)",F3,0.1562,0.1218,0.1950,126,
+points +0 / +2 / +8,+2,picture + v4,METHOD,"our method (future 1, scene-memory picture)",dprime,1.7342,1.5698,1.9177,126,

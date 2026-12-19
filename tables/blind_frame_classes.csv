@@ -1,0 +1,7 @@
+row,name,n_clips,plausible,minor,broken,computer_render,other_label,lying_pins_counted,labeller,source,source_sha256,index_file
+BASE,base video model (VACE-1.3B),23,15,8,0,0,0,0,A,probes/final_audit/pass2_partA_blind.csv,f6d766b33316cd1d6bf5408a1c675321f78f260f852b6ee333ce6033eb133569,probes/final_audit/partA_clip_index.csv
+REAL,real return frame (read-out ceiling),23,23,0,0,0,0,64,A,probes/final_audit/pass2_partA_blind.csv,f6d766b33316cd1d6bf5408a1c675321f78f260f852b6ee333ce6033eb133569,probes/final_audit/partA_clip_index.csv
+T0_SYS,"our method (future 1, scene-memory picture)",23,20,3,0,0,0,46,A,probes/final_audit/pass2_partA_blind.csv,f6d766b33316cd1d6bf5408a1c675321f78f260f852b6ee333ce6033eb133569,probes/final_audit/partA_clip_index.csv
+COGVX5BI2V,CogVideoX-5B-I2V,11,5,6,0,0,0,0,B,probes/final_audit/pass2_partB_blind.csv,cc1f1001caa162f9dc9c044bac58b5db3cff89badce23069ca5e03bc96a97ba1,probes/final_audit/frames_index_partB.csv
+VACE14B,VACE-14B,23,19,4,0,0,0,29,B,probes/final_audit/pass2_partB_blind.csv,cc1f1001caa162f9dc9c044bac58b5db3cff89badce23069ca5e03bc96a97ba1,probes/final_audit/frames_index_partB.csv
+P1,prompt-pushed P1,23,0,1,22,0,0,0,B,probes/final_audit/pass2_partB_blind.csv,cc1f1001caa162f9dc9c044bac58b5db3cff89badce23069ca5e03bc96a97ba1,probes/final_audit/frames_index_partB.csv

@@ -1,0 +1,19 @@
+# Read-out audit on GENERATED frames (card W3 item 3). Values only from the verifier's report; binary split STAYED vs NOT-STAYED, blind labels of the validation sample (UNSURE left out). Sources: reports_w/V12_verify_readout3.md (own code); decision.md C31, C32, C26b.
+metric,value,source_file,decision
+val_sheets,501,reports_w/V12_verify_readout3.md,C32
+val_stayed,425,reports_w/V12_verify_readout3.md,C32
+val_notstayed,76,reports_w/V12_verify_readout3.md,C32
+v2_agree,0.878,reports_w/V12_verify_readout3.md,C32
+v2_kappa,0.514,reports_w/V12_verify_readout3.md,C32
+v2_recall_stayed,0.934,reports_w/V12_verify_readout3.md,C32
+v2_recall_notstayed,0.566,reports_w/V12_verify_readout3.md,C32
+v3_agree,0.948,reports_w/V12_verify_readout3.md,C32
+v3_kappa,0.789,reports_w/V12_verify_readout3.md,C32
+v3_recall_stayed,0.979,reports_w/V12_verify_readout3.md,C32
+v3_recall_notstayed,0.776,reports_w/V12_verify_readout3.md,C32
+rule_agree,0.90,decision.md,C26b (1)
+rule_kappa,0.60,decision.md,C26b (1)
+rule_recall,0.80,decision.md,C26b (1)
+interrater_agree,0.894,reports_w/V12_verify_readout3.md,C31
+interrater_kappa,0.708,reports_w/V12_verify_readout3.md,C31
+interrater_sheets,208,decision.md,C31

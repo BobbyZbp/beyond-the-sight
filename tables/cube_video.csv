@@ -1,0 +1,5 @@
+quantity,point,split,n_rec,n_cubes,video,real_readout,diff_video_minus_real,lo,hi,source
+recall_really_moved,0,all,106,,0.6568,0.7291,-0.0722,-0.1456,+0.0018,cube/video_p0.json
+moved_call_rate,0,all,108,,0.4123,0.5822,-0.1699,-0.2289,-0.1101,cube/video_p0.json
+moved_call_rate,8,survivors,62,,0.3675,0.2329,+0.1346,+0.0296,+0.2360,cube/video_p8.json
+recall_really_moved,8,movers,97,,0.8426,0.7370,+0.1056,+0.0639,+0.1488,cube/video_p8.json

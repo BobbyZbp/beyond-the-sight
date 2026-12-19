@@ -1,0 +1,10 @@
+test,q,res,rule,verdict
+T1,Did a held-out recording or layout leak into training?,"0 shared ids; 0 cross-fold pairs with every pin within 10 mm; 41 pHash flags, 0 confirmed; closest cross-fold layout: every pin within 10.5 mm (median 17.3 mm)","0 shared ids, 0 cross-fold same-place pairs, 0 confirmed flags",PASS (thin margin)
+T2,"Is the adapter better on recordings it trained on? (DiD vs plain model, moved Brier)",running (GPU),OVERFIT if DiD > +0.02 with CI > 0 (Holm over looks),pending
+T2b,Is its training loss lower on its own training windows?,running (GPU),OVERFIT-LOSS if > 5 % with CI > 0,pending
+T2c,"Do the small fits (Platt, TSEL, STACK) do better on recordings they were fitted on?","largest out-of-fit minus in-fit Brier: +0.003 [+0.001, +0.005] (A0+Platt at +0); every other row/look smaller",OVERFIT if > +0.01 with CI > 0,no overfit
+T3,Does the adapter beat copying the outcomes of its nearest training recording? (adapter $-$ copy),"+0: -0.001 [-0.044, +0.042]; +2: -0.044 [-0.085, -0.003]; +8: -0.250 [-0.291, -0.209]",clearly beats if CI < 0,"beats the copy at +2, +8 only"
+T3b,Do its errors follow that training recording more than the plain model's do?,"+0: +0.016 [-0.013, +0.044]; +2: -0.027 [-0.057, +0.002]; +8: -0.035 [-0.054, -0.014]",MEMORISING if > +0.10 with CI > 0,no memorisation
+T4c,Does the fold-0 adapter carry over to a scene type it never saw (cube\_stacks)? (adapter $-$ plain),running (GPU),transfers if recall CI > 0; breaks if Brier CI > 0,pending
+T5,"Does it ignore edits to the input on training recordings? (train $-$ held-out, beyond plain)",running (GPU),MEMORIZER if < $-$0.10 with CI < 0,pending
+T6,Does it get worse on held-out folds when trained on 25 % of the recordings? (25 % $-$ 100 %),running (GPU),"OVERFITS-AT-SMALL-DATA if > +0.02, CI > 0, and the loss gap grows",pending

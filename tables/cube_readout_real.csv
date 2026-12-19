@@ -1,0 +1,6 @@
+quantity,point,split,n_rec,n_cubes,mean,lo,hi,source
+recall_really_moved,0,all,106,565,0.7291,0.6823,0.7729,cube/readout_real.json
+moved_call_rate,0,all,108,766,0.5822,0.5318,0.6314,cube/readout_real.json
+false_alarm_rate_stayed,0,all,67,,0.1336,0.0724,0.2038,cube/readout_real.json
+moved_call_rate,8,survivors,62,170,0.2329,0.1449,0.3282,cube/readout_real.json
+readable_share,0,all,108,816,0.9387,,,cube/readout_real.json

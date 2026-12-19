@@ -1,0 +1,102 @@
+# Blind audit of the appearance-repair renderer RV2 (verifier V22; rules decision.md C40 (c), C40b, C54). Script: code/v22_rv2_join.py.
+# Label files (probes/rv2_audit, sha256 checked against HASHES.txt): labels_rv2_partA_blind.csv d7b7808f54648d811887154b052a2cd45732cf01d4f1057bc6801e5e42922626; labels_rv2_partB_blind.csv 104f9e9d97f6e7c29fb2f229260cde7303d9139a7361ab8af2f544b78555b8b6;
+# pass2_rv2_partA_blind.csv ae060127403fda8a032a4b3816cf84b66bed8b492d93cf62c3f6fe24b38f6afa; pass2_rv2_partB_blind.csv 8863bf839616a57640df2d049baeda3177b646c47d65cd698f49d2b82653e544.
+# 23 fold-0 development recordings, point +0, ground-truth states, one clip per recording and row; 194 objects (78 truly moved / 116 stayed).
+# Labellers: A = T0_GT (scene-memory render without repair; index name T0_norepair) and RV2_s03; B = RV2_s01, RV2_s02. Truth: T2/scores/pins_p0.json FROZEN.
+# share = labelled share among objects of the truth class (UNSURE kept in the denominator unless the label says excl_unsure); truth=all: all 194 objects.
+# lo/hi = recording bootstrap 95 % interval (10,000, default_rng(0); one index matrix for all rows). MOVED_lying / MOVED_upright are parts of MOVED.
+# v4_H3 / v4_F3 = read-out v4 (C26a i) on the same objects (T3r4/rv2_s0X_calls.json point 0; T0_GT: T3r4/T0_GT_p0.json sample 0).
+# lying_count / truly_fallen_count and frame_<class> (second pass, sums / clip counts over 23 clips; n_objects = clips).
+row,point,truth,label,share,lo,hi,n_objects,n_recordings
+T0_GT,+0,moved,MOVED,0.7692,0.6515,0.8750,78,23
+T0_GT,+0,moved,MOVED_lying,0.7564,0.6400,0.8611,78,23
+T0_GT,+0,moved,MOVED_upright,0.0000,0.0000,0.0000,78,23
+T0_GT,+0,moved,STAYED,0.0385,0.0000,0.0941,78,23
+T0_GT,+0,moved,GONE_ALTERED,0.0000,0.0000,0.0000,78,23
+T0_GT,+0,moved,UNSURE,0.1923,0.1084,0.2857,78,23
+T0_GT,+0,stayed,MOVED,0.0000,0.0000,0.0000,116,23
+T0_GT,+0,stayed,MOVED_lying,0.0000,0.0000,0.0000,116,23
+T0_GT,+0,stayed,MOVED_upright,0.0000,0.0000,0.0000,116,23
+T0_GT,+0,stayed,STAYED,1.0000,1.0000,1.0000,116,23
+T0_GT,+0,stayed,GONE_ALTERED,0.0000,0.0000,0.0000,116,23
+T0_GT,+0,stayed,UNSURE,0.0000,0.0000,0.0000,116,23
+T0_GT,+0,moved,moved_share_excl_unsure,0.9524,0.8772,1.0000,63,22
+T0_GT,+0,all,GONE_ALTERED,0.0000,0.0000,0.0000,194,23
+T0_GT,+0,moved,v4_H3,0.9615,0.9000,1.0000,78,23
+T0_GT,+0,stayed,v4_F3,0.0000,0.0000,0.0000,116,23
+T0_GT,+0,moved,share_of_v4_hits_seen_moved,0.7867,0.6875,0.8784,75,23
+T0_GT,+0,fell,lying_count,66.0000,,,23,23
+T0_GT,+0,fell,truly_fallen_count,73.0000,,,23,23
+T0_GT,+0,clip,frame_plausible_photo,18.0000,,,23,23
+T0_GT,+0,clip,frame_minor_artefacts,5.0000,,,23,23
+T0_GT,+0,clip,frame_broken,0.0000,,,23,23
+T0_GT,+0,clip,frame_computer_render,0.0000,,,23,23
+RV2_s01,+0,moved,MOVED,0.7692,0.6579,0.8691,78,23
+RV2_s01,+0,moved,MOVED_lying,0.7564,0.6489,0.8571,78,23
+RV2_s01,+0,moved,MOVED_upright,0.0128,0.0000,0.0380,78,23
+RV2_s01,+0,moved,STAYED,0.0385,0.0000,0.1000,78,23
+RV2_s01,+0,moved,GONE_ALTERED,0.0513,0.0123,0.1000,78,23
+RV2_s01,+0,moved,UNSURE,0.1410,0.0610,0.2388,78,23
+RV2_s01,+0,stayed,MOVED,0.0000,0.0000,0.0000,116,23
+RV2_s01,+0,stayed,MOVED_lying,0.0000,0.0000,0.0000,116,23
+RV2_s01,+0,stayed,MOVED_upright,0.0000,0.0000,0.0000,116,23
+RV2_s01,+0,stayed,STAYED,1.0000,1.0000,1.0000,116,23
+RV2_s01,+0,stayed,GONE_ALTERED,0.0000,0.0000,0.0000,116,23
+RV2_s01,+0,stayed,UNSURE,0.0000,0.0000,0.0000,116,23
+RV2_s01,+0,moved,moved_share_excl_unsure,0.8955,0.7931,0.9722,67,22
+RV2_s01,+0,all,GONE_ALTERED,0.0206,0.0051,0.0402,194,23
+RV2_s01,+0,moved,v4_H3,0.9744,0.9200,1.0000,78,23
+RV2_s01,+0,stayed,v4_F3,0.0000,0.0000,0.0000,116,23
+RV2_s01,+0,moved,share_of_v4_hits_seen_moved,0.7895,0.6857,0.8795,76,23
+RV2_s01,+0,fell,lying_count,62.0000,,,23,23
+RV2_s01,+0,fell,truly_fallen_count,73.0000,,,23,23
+RV2_s01,+0,clip,frame_plausible_photo,20.0000,,,23,23
+RV2_s01,+0,clip,frame_minor_artefacts,3.0000,,,23,23
+RV2_s01,+0,clip,frame_broken,0.0000,,,23,23
+RV2_s01,+0,clip,frame_computer_render,0.0000,,,23,23
+RV2_s02,+0,moved,MOVED,0.7692,0.6579,0.8691,78,23
+RV2_s02,+0,moved,MOVED_lying,0.7564,0.6489,0.8571,78,23
+RV2_s02,+0,moved,MOVED_upright,0.0128,0.0000,0.0380,78,23
+RV2_s02,+0,moved,STAYED,0.0256,0.0000,0.0800,78,23
+RV2_s02,+0,moved,GONE_ALTERED,0.0641,0.0215,0.1184,78,23
+RV2_s02,+0,moved,UNSURE,0.1410,0.0610,0.2388,78,23
+RV2_s02,+0,stayed,MOVED,0.0000,0.0000,0.0000,116,23
+RV2_s02,+0,stayed,MOVED_lying,0.0000,0.0000,0.0000,116,23
+RV2_s02,+0,stayed,MOVED_upright,0.0000,0.0000,0.0000,116,23
+RV2_s02,+0,stayed,STAYED,1.0000,1.0000,1.0000,116,23
+RV2_s02,+0,stayed,GONE_ALTERED,0.0000,0.0000,0.0000,116,23
+RV2_s02,+0,stayed,UNSURE,0.0000,0.0000,0.0000,116,23
+RV2_s02,+0,moved,moved_share_excl_unsure,0.8955,0.7931,0.9722,67,22
+RV2_s02,+0,all,GONE_ALTERED,0.0258,0.0092,0.0474,194,23
+RV2_s02,+0,moved,v4_H3,0.9615,0.9000,1.0000,78,23
+RV2_s02,+0,stayed,v4_F3,0.0000,0.0000,0.0000,116,23
+RV2_s02,+0,moved,share_of_v4_hits_seen_moved,0.8000,0.6944,0.8904,75,23
+RV2_s02,+0,fell,lying_count,60.0000,,,23,23
+RV2_s02,+0,fell,truly_fallen_count,73.0000,,,23,23
+RV2_s02,+0,clip,frame_plausible_photo,17.0000,,,23,23
+RV2_s02,+0,clip,frame_minor_artefacts,6.0000,,,23,23
+RV2_s02,+0,clip,frame_broken,0.0000,,,23,23
+RV2_s02,+0,clip,frame_computer_render,0.0000,,,23,23
+RV2_s03,+0,moved,MOVED,0.7308,0.6154,0.8356,78,23
+RV2_s03,+0,moved,MOVED_lying,0.7308,0.6154,0.8356,78,23
+RV2_s03,+0,moved,MOVED_upright,0.0000,0.0000,0.0000,78,23
+RV2_s03,+0,moved,STAYED,0.0385,0.0000,0.0941,78,23
+RV2_s03,+0,moved,GONE_ALTERED,0.0256,0.0000,0.0694,78,23
+RV2_s03,+0,moved,UNSURE,0.2051,0.1169,0.3000,78,23
+RV2_s03,+0,stayed,MOVED,0.0000,0.0000,0.0000,116,23
+RV2_s03,+0,stayed,MOVED_lying,0.0000,0.0000,0.0000,116,23
+RV2_s03,+0,stayed,MOVED_upright,0.0000,0.0000,0.0000,116,23
+RV2_s03,+0,stayed,STAYED,1.0000,1.0000,1.0000,116,23
+RV2_s03,+0,stayed,GONE_ALTERED,0.0000,0.0000,0.0000,116,23
+RV2_s03,+0,stayed,UNSURE,0.0000,0.0000,0.0000,116,23
+RV2_s03,+0,moved,moved_share_excl_unsure,0.9194,0.8361,0.9839,62,22
+RV2_s03,+0,all,GONE_ALTERED,0.0103,0.0000,0.0263,194,23
+RV2_s03,+0,moved,v4_H3,0.9615,0.9000,1.0000,78,23
+RV2_s03,+0,stayed,v4_F3,0.0000,0.0000,0.0000,116,23
+RV2_s03,+0,moved,share_of_v4_hits_seen_moved,0.7600,0.6591,0.8553,75,23
+RV2_s03,+0,fell,lying_count,51.0000,,,23,23
+RV2_s03,+0,fell,truly_fallen_count,73.0000,,,23,23
+RV2_s03,+0,clip,frame_plausible_photo,10.0000,,,23,23
+RV2_s03,+0,clip,frame_minor_artefacts,6.0000,,,23,23
+RV2_s03,+0,clip,frame_broken,7.0000,,,23,23
+RV2_s03,+0,clip,frame_computer_render,0.0000,,,23,23

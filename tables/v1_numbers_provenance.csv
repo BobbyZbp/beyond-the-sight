@@ -1,0 +1,261 @@
+macro,value,source_file,selector,format,transform,source_cell,flag,note
+\nLookFramesShort,3,code/score.py,"regex LOOK = \{0: (\d+), 2: \d+, 8: \d+\}",%d,,3,,frames seen at look +0
+\nLookFramesMid,5,code/score.py,"regex LOOK = \{0: \d+, 2: (\d+), 8: \d+\}",%d,,5,,frames seen at look +2
+\nLookFramesLong,11,code/score.py,"regex LOOK = \{0: \d+, 2: \d+, 8: (\d+)\}",%d,,11,,frames seen at look +8
+\nMovedDispCm,2,code/sensitivity_outcome.py,regex if D == ([0-9.]+) and T == [0-9.]+: ,%d,x100,2.00,,"registered displacement threshold, metres x100 = cm (the golden-check branch of the sensitivity script)"
+\nFellTiltDeg,45,code/sensitivity_outcome.py,regex if D == [0-9.]+ and T == ([0-9.]+): ,%d,,45.0,,"registered tilt threshold, degrees"
+\nParticles,1000,tables/g0d.csv,row[row=A0; point=0] . N_values,%d,,1000,,"samples per forecast, A0 (STEPB2M rows hold the same value)"
+\nOutsideDraws,16,code/score.py,"regex def outside\(Pm, Qm, w, truth, ks, item, m=(\d+)\)",%d,,16,,
+\nOutsideIdealNum,2,code/score.py,regex ideal=(\d+) / \d+,%d,,2,,
+\nOutsideIdealDen,17,code/score.py,regex ideal=\d+ / (\d+),%d,,17,,
+\nCiLevelPct,95,code/score.py ; code/score.py,"regex float\(np\.mean\(v\)\), float\(np\.percentile\(bs, [0-9.]+\)\), float\(np\.percentile\(bs, ([0-9.]+)\)\), bs ; regex float\(np\.mean\(v\)\), float\(np\.percentile\(bs, ([0-9.]+)\)\), float\(np\.percentile\(bs, [0-9.]+\)\), bs",%d,diff,97.5 ; 2.5,,CI level in percent = upper minus lower bootstrap percentile in score.ci()
+\nDevRecordings,126,tables/rows_by_point.csv,row[point=0; subset=all; row=FROZEN] . n_rec,%d,,126,,"also g0c_real.csv recordings, rank_14b_p0.csv n_rec"
+\nDevPins,"1,008",tables/rows_by_point.csv,row[point=0; subset=all; row=FROZEN] . n_pins,"%,d",,1008,,
+\nSurvivorPinsLong,611,tables/rows_by_point.csv,row[point=8; subset=undecided; row=FROZEN] . n_pins,%d,,611,,subset 'undecided' = survivors (code/score.py)
+\nSamePlaceMM,10,code/ovf_t1.py,"regex SAME_MM, HAM = ([0-9.]+), \d+",%.0f,,10.0,,"same-place rule of the layout folds, as re-implemented by the leakage audit"
+\nCubeUsable,190,cube/split_dev.txt ; cube/split_test_SEALED.txt,count lines ; count lines,%d,sum,120 ; 70,,dev + sealed scene ids (cube/PROTOCOL.md: 190 in index.jsonl); only the line count of the sealed list is read
+\nCubeSealed,70,cube/split_test_SEALED.txt,count lines,%d,,70,,only the line count of the sealed list is read
+\nCubeRecordingsShort,108,tables/cube_rows.csv,row[point=0; split=all; method=FROZEN; metric=moved] . n_rec,%d,,108,,
+\nCubeRecordingsLong,98,tables/cube_rows.csv,row[point=8; split=all; method=FROZEN; metric=moved] . n_rec,%d,,98,,
+\nLoraRank,32,jobs/run_lora/f0/adapter/config.json,key rank,%d,,32,,
+\nLoraSeed,0,jobs/run_lora/f0/adapter/config.json,key seed,%d,,0,,
+\nLoraSteps,525,jobs/run_lora/f0/adapter/FINISHED,key steps,%d,,525,,fold 0; folds 1-4 hold the same value
+\nLoraWidth,832,code/train_lora.py,"regex H, W = \d+, (\d+)",%d,,832,,
+\nLoraHeight,480,code/train_lora.py,"regex H, W = (\d+), \d+",%d,,480,,
+\nLoraTurnStride,2,code/train_lora.py,"regex for le in range\(3, nf - 6, (\d+)\)",%d,,2,,
+\nLoraGapMin,9,code/train_lora.py,"regex gap = srng\.randint\((\d+), \d+\)",%d,,9,,
+\nLoraGapMax,40,code/train_lora.py,"regex gap = srng\.randint\(\d+, (\d+)\)",%d,,40,,
+\nLoraWindows,"2,100",jobs/run_lora/f0/adapter/train_rank*.jsonl,count lines[event=step],"%,d",,2100,,"fold 0, step events over the four GPU ranks"
+\nLoraWindowSharePct,6.6,jobs/run_lora/f0/adapter/train_rank*.jsonl ; jobs/run_lora/f0/adapter/train_rank0.jsonl,count lines[event=step] ; line[event=lora] . candidates,%.1f,ratio_x100,2100 ; 31808,,"fold 0 (folds 1, 3, 4 equal; fold 2 has fewer candidates and gives 6.7)"
+\nLoraDrawsPerRecording,15,jobs/run_lora/f0/adapter/train_rank*.jsonl ; jobs/run_lora/f0/adapter/train_rank0.jsonl,count lines[event=step] ; line[event=lora] . scenes,%.0f,ratio,2100 ; 142,,fold 0: windows drawn / training recordings
+\nLoraRuleWorseMargin,0.01,code/lora_full.py,regex W1 = w1a\['mean'\] <= ([0-9.]+) and,%.2f,,0.01,,"W1: LoRA - strongest baseline, mean"
+\nLoraRuleBelowMargin,\m0.01,code/lora_full.py,regex and w1b\['hi'\] < (-[0-9.]+),%.2f,,-0.01,,"W1: LoRA - plain video, CI upper end"
+\nLoraRuleBelowMarginAbs,0.01,code/lora_full.py,regex and w1b\['hi'\] < -([0-9.]+),%.2f,,0.01,,"magnitude of the same constant, for the math-mode $-0.01$ in the figure caption"
+\nLoraRuleEarlyMargin,0.01,code/lora_full.py,regex ps\.append\(\(1 \+ np\.sum\(bs >= ([0-9.]+)\)\),%.2f,,0.01,,W2 non-inferiority margin
+\nRealVsFrozenLong,0.156,T3/lora_full_synth_real.csv,row[test=W1_vs_strongest; point=8] . diff,%.3f,,0.1558,,"read-out on real frames in place of LoRA, minus persistence, +8 all-pin moved Brier"
+\nRealVsFrozenLongLo,0.134,T3/lora_full_synth_real.csv,row[test=W1_vs_strongest; point=8] . lo,%.3f,,0.1341,,"read-out on real frames in place of LoRA, minus persistence, +8 all-pin moved Brier"
+\nRealVsFrozenLongHi,0.178,T3/lora_full_synth_real.csv,row[test=W1_vs_strongest; point=8] . hi,%.3f,,0.1778,,"read-out on real frames in place of LoRA, minus persistence, +8 all-pin moved Brier"
+\nRealVsPlainLong,\m0.0271,T3/lora_full_synth_real.csv,row[test=W1_vs_base; point=8] . diff,%+.4f,,-0.0271,,"read-out on real frames in place of LoRA, minus plain video"
+\nRealVsPlainLongLo,\m0.0438,T3/lora_full_synth_real.csv,row[test=W1_vs_base; point=8] . lo,%+.4f,,-0.0438,,"read-out on real frames in place of LoRA, minus plain video"
+\nRealVsPlainLongHi,\m0.0108,T3/lora_full_synth_real.csv,row[test=W1_vs_base; point=8] . hi,%+.4f,,-0.0108,,"read-out on real frames in place of LoRA, minus plain video"
+\nPoseRuleFellMargin,\m0.01,code/score.py,regex ok1 = c1\['hi'\] < (-[0-9.]+); weak1,%.2f,,-0.01,,
+\nPoseRuleMovedMargin,0.01,code/score.py,regex ok2 = c2\['mean'\] <= ([0-9.]+); ok3,%.2f,,0.01,,
+\nPoseRuleEarlyMargin,0.01,code/score.py,"regex ps\.append\(\(1 \+ np\.sum\(bs >= ([0-9.]+)\)\) / \(1 \+ len\(bs\)\)\); tests\.append\(\('\+%d' % p, key, r\)\)",%.2f,,0.01,,
+\nPoseRuleEnergyBound,0,code/score.py,regex ok=bool\(hi < (\d+) and abs\(oe,%d,,0,,
+\nMechRuleMoversMargin,0.01,code/score.py,regex mv is not None and mv <= ([0-9.]+),%.2f,,0.01,,
+\nMechRuleCiBound,0,code/score.py,regex a0o and pr\['hi'\] < (\d+) and mv,%d,,0,,
+\nGvidRuleMargin,0.01,code/gvid.py,regex p_noninf=float\(\(1 \+ np\.sum\(bs >= ([0-9.]+)\)\),%.2f,,0.01,,
+\nOvfSmallFitRule,0.01,code/ovf_t2c.py,regex ov = d\.mean\(\) > ([0-9.]+) and lo > 0,%.2f,,0.01,,
+\nOvfMemoriseRule,0.10,code/ovf_t3.py,regex memorising=m > ([0-9.]+) and lo > 0,%.2f,,0.10,,
+\nRollingCap,0.002,code/t1_units.py,"regex '--rolling-max', '([0-9.]+)'",%.3f,,0.002,,A0FIX variant
+\nFailRuleProb,0.5,code/failure_panels.py,regex o\['split'\] == 'undecided' and o\['outcome'\] == 0 and q is not None and q >= ([0-9.]+):,%.1f,,0.5,,
+\nGateLabelAgree,0.987,tables/g0b.csv,row[quantity=share_agree] . value,%.3f,,0.9869067103109657,,
+\nReadoutAccReal,0.819,tables/g0c_real.csv,row[quantity=accuracy] . value,%.3f,,0.8192651439920556,,
+\nReadoutAccVae,0.822,tables/g0c_vae.csv,row[quantity=accuracy] . value,%.3f,,0.8222442899702085,,
+\nAuditSmallKappa,0.72,tables/audit_f1p8_agreement.csv,row[labeller=agreement; label=kappa_5class] . share,%.2f,,0.722,,
+\nAuditLargeKappa,0.80,tables/audit_w14b_agreement.csv,row[labeller=agreement; label=kappa_6class] . share,%.2f,,0.803,,
+\nAuditSmallUnits,80,tables/audit_f1p8_units.csv,count rows[],%d,,80,,
+\nAuditSmallMovedUnits,40,tables/audit_f1p8.csv,row[group=M; label=ARTIFACT] . n,%d,,40,,
+\nAuditSmallArtifact,20,tables/audit_f1p8.csv,row[group=M; label=ARTIFACT] . count,%d,,20,,
+\nAuditSmallStill,17,tables/audit_f1p8.csv,row[group=M; label=STILL] . count,%d,,17,,
+\nAuditSmallRigid,2,tables/audit_f1p8.csv ; tables/audit_f1p8.csv,row[group=M; label=DISPLACED] . count ; row[group=M; label=FELL] . count,%d,sum,1 ; 1,,rigid motion = DISPLACED + FELL
+\nAuditLargeMovedUnits,40,tables/audit_w14b.csv,row[group=M; label=FELL] . n,%d,,40,,audit_w14b_primary.csv is identical
+\nAuditLargeRigid,19,tables/audit_w14b.csv ; tables/audit_w14b.csv,row[group=M; label=DISPLACED] . count ; row[group=M; label=FELL] . count,%d,sum,8 ; 11,,falling or sliding = FELL + DISPLACED (audit_w14b_primary.csv is identical)
+\nRankMoversLearned,0.004,tables/rank_reversal.csv,row[point=8; score=movers_only; row=STEPB2M] . mean,%.3f,,0.0042,,
+\nRankMoversLearnedLo,0.001,tables/rank_reversal.csv,row[point=8; score=movers_only; row=STEPB2M] . ci_lo,%.3f,,0.0010,,
+\nRankMoversLearnedHi,0.009,tables/rank_reversal.csv,row[point=8; score=movers_only; row=STEPB2M] . ci_hi,%.3f,,0.0087,,
+\nRankMoversLearnedFirstPct,100,tables/rank_reversal.csv,row[point=8; score=movers_only; row=STEPB2M] . p_rank1,%.0f,x100,100.000,,
+\nRankMoversFrozen,0.034,tables/rank_reversal.csv,row[point=8; score=movers_only; row=FROZEN] . mean,%.3f,,0.0336,,
+\nRankMoversFrozenLo,0.018,tables/rank_reversal.csv,row[point=8; score=movers_only; row=FROZEN] . ci_lo,%.3f,,0.0184,,
+\nRankMoversFrozenHi,0.050,tables/rank_reversal.csv,row[point=8; score=movers_only; row=FROZEN] . ci_hi,%.3f,,0.0502,,
+\nRankAllFrozen,0.024,tables/rank_reversal.csv,row[point=8; score=all_object; row=FROZEN] . mean,%.3f,,0.0241,,also rows_by_point.csv 8/all/FROZEN
+\nRankAllFrozenLo,0.015,tables/rank_reversal.csv,row[point=8; score=all_object; row=FROZEN] . ci_lo,%.3f,,0.0148,,also rows_by_point.csv 8/all/FROZEN
+\nRankAllFrozenHi,0.034,tables/rank_reversal.csv,row[point=8; score=all_object; row=FROZEN] . ci_hi,%.3f,,0.0341,,also rows_by_point.csv 8/all/FROZEN
+\nRankAllFrozenFirstPct,96.9,tables/rank_reversal.csv,row[point=8; score=all_object; row=FROZEN] . p_rank1,%.1f,x100,96.900,,
+\nRankAllLearned,0.107,tables/rank_reversal.csv,row[point=8; score=all_object; row=STEPB2M] . mean,%.3f,,0.1070,,also rows_by_point.csv 8/all/STEPB2M
+\nRankAllLearnedLo,0.088,tables/rank_reversal.csv,row[point=8; score=all_object; row=STEPB2M] . ci_lo,%.3f,,0.0878,,also rows_by_point.csv 8/all/STEPB2M
+\nRankAllLearnedHi,0.127,tables/rank_reversal.csv,row[point=8; score=all_object; row=STEPB2M] . ci_hi,%.3f,,0.1271,,also rows_by_point.csv 8/all/STEPB2M
+\nReadoutRealBrier,0.180,tables/video_vs_readout.csv,row[point=8; split=all] . realframe_brier_moved,%.3f,,0.1799,,same value at every look; also v1_video_ci.csv READOUT-REAL and rank_14b_p0.csv brier_all_object READOUT-REAL
+\nSurvMovedFrozenMinusAzero,\m0.091,tables/paired_differences.csv,row[point=8; subset=undecided; target=moved; a=FROZEN; b=A0] . mean_a_minus_b,%.3f,,-0.0912,,
+\nSurvMovedFrozenMinusAzeroLo,\m0.129,tables/paired_differences.csv,row[point=8; subset=undecided; target=moved; a=FROZEN; b=A0] . ci_lo,%.3f,,-0.1294,,
+\nSurvMovedFrozenMinusAzeroHi,\m0.055,tables/paired_differences.csv,row[point=8; subset=undecided; target=moved; a=FROZEN; b=A0] . ci_hi,%.3f,,-0.0549,,
+\nSurvFellFrozenMinusAzero,\m0.067,tables/paired_differences.csv,row[point=8; subset=undecided; target=fell; a=FROZEN; b=A0] . mean_a_minus_b,%.3f,,-0.0675,HALFWAY resolved by logs/decisions.json [key F2.fell.mean] = -0.06749545343594919 (primary cell -0.0675),
+\nSurvFellFrozenMinusAzeroLo,\m0.104,tables/paired_differences.csv,row[point=8; subset=undecided; target=fell; a=FROZEN; b=A0] . ci_lo,%.3f,,-0.1036,,
+\nSurvFellFrozenMinusAzeroHi,\m0.034,tables/paired_differences.csv,row[point=8; subset=undecided; target=fell; a=FROZEN; b=A0] . ci_hi,%.3f,,-0.0335,HALFWAY resolved by logs/decisions.json [key F2.fell.hi] = -0.033529828133679246 (primary cell -0.0335),
+\nSurvMovedFrozenMinusLearned,\m0.154,tables/paired_differences.csv,row[point=8; subset=undecided; target=moved; a=FROZEN; b=STEPB2M] . mean_a_minus_b,%.3f,,-0.1542,,
+\nSurvMovedFrozenMinusLearnedLo,\m0.203,tables/paired_differences.csv,row[point=8; subset=undecided; target=moved; a=FROZEN; b=STEPB2M] . ci_lo,%.3f,,-0.2026,,
+\nSurvMovedFrozenMinusLearnedHi,\m0.107,tables/paired_differences.csv,row[point=8; subset=undecided; target=moved; a=FROZEN; b=STEPB2M] . ci_hi,%.3f,,-0.1074,,
+\nSurvFellFrozenMinusLearned,\m0.131,tables/paired_differences.csv,row[point=8; subset=undecided; target=fell; a=FROZEN; b=STEPB2M] . mean_a_minus_b,%.3f,,-0.1309,,
+\nSurvFellFrozenMinusLearnedLo,\m0.176,tables/paired_differences.csv,row[point=8; subset=undecided; target=fell; a=FROZEN; b=STEPB2M] . ci_lo,%.3f,,-0.1760,,
+\nSurvFellFrozenMinusLearnedHi,\m0.088,tables/paired_differences.csv,row[point=8; subset=undecided; target=fell; a=FROZEN; b=STEPB2M] . ci_hi,%.3f,,-0.0877,,
+\nOverAzero,+0.111,tables/overprediction_p8_survivors.csv,row[row=A0] . mean_overprediction,%+.3f,,0.1108,,
+\nOverAzeroLo,+0.073,tables/overprediction_p8_survivors.csv,row[row=A0] . ci_lo,%+.3f,,0.0727,,
+\nOverAzeroHi,+0.152,tables/overprediction_p8_survivors.csv,row[row=A0] . ci_hi,%+.3f,,0.1519,,
+\nOverAzeroPlain,0.111,tables/overprediction_p8_survivors.csv,row[row=A0] . mean_overprediction,%.3f,,0.1108,,"same cell as nOverAzero, printed without sign"
+\nOverLearned,+0.249,tables/overprediction_p8_survivors.csv,row[row=STEPB2M] . mean_overprediction,%+.3f,,0.2488,,
+\nOverLearnedLo,+0.203,tables/overprediction_p8_survivors.csv,row[row=STEPB2M] . ci_lo,%+.3f,,0.2031,,
+\nOverLearnedHi,+0.297,tables/overprediction_p8_survivors.csv,row[row=STEPB2M] . ci_hi,%+.3f,,0.2969,,
+\nOverOracle,+0.027,tables/overprediction_p8_survivors.csv,row[row=ORACLE] . mean_overprediction,%+.3f,,0.0270,,
+\nOverOracleLo,\m0.003,tables/overprediction_p8_survivors.csv,row[row=ORACLE] . ci_lo,%+.3f,,-0.0028,,
+\nOverOracleHi,+0.056,tables/overprediction_p8_survivors.csv,row[row=ORACLE] . ci_hi,%+.3f,,0.0562,,
+\nReallyMovedPins,399,tables/video_vs_readout.csv,row[point=0; split=all] . n_really_moved,%d,,399,,
+\nVideoRecallShort,0.128,tables/video_vs_readout.csv,row[point=0; split=all] . video_recall_moved,%.3f,,0.1278,,pooled over pins; also logs/decisions.json F1.recall_p0.VIDEO
+\nRealRecallShort,0.764,tables/video_vs_readout.csv,row[point=0; split=all] . realframe_recall_moved,%.3f,,0.7644,,"pooled over pins; also readout_instrument.csv, g0c_real.csv recall_moved"
+\nAzeroRecallShort,0.526,logs/decisions.json,key F1.recall_p0.A0,%.3f,,0.5263157894736842,,pooled over pins; no tables/*.csv holds it (rank_14b_p0.csv has the per-recording mean 0.5232)
+\nRealMinusVideoRecallShort,+0.637,logs/decisions.json,key F1.same_instrument_p0.diff_readout_minus_video.mean,%+.3f,,0.6365914786967419,,no tables/*.csv holds it
+\nRealMinusVideoRecallShortLo,+0.597,logs/decisions.json,key F1.same_instrument_p0.diff_readout_minus_video.lo,%+.3f,,0.5970873786407767,,no tables/*.csv holds it
+\nRealMinusVideoRecallShortHi,+0.676,logs/decisions.json,key F1.same_instrument_p0.diff_readout_minus_video.hi,%+.3f,,0.6760943764401881,,no tables/*.csv holds it
+\nVideoRecallMidSurv,0.262,tables/video_vs_readout.csv,row[point=2; split=survivors] . video_recall_moved,%.3f,,0.2617,,
+\nRealRecallMidSurv,0.777,tables/video_vs_readout.csv,row[point=2; split=survivors] . realframe_recall_moved,%.3f,,0.7773,,
+\nVideoMeanLongMovers,0.754,tables/video_vs_readout.csv,row[point=8; split=movers] . video_mean_p,%.3f,,0.7544,,
+\nRealCallLongMovers,0.755,tables/video_vs_readout.csv,row[point=8; split=movers] . realframe_call_rate,%.3f,,0.7551,,
+\nVideoMeanLongSurv,0.253,tables/video_vs_readout.csv,row[point=8; split=survivors] . video_mean_p,%.3f,,0.2529,,
+\nRealCallLongSurv,0.154,tables/video_vs_readout.csv,row[point=8; split=survivors] . realframe_call_rate,%.3f,,0.1538,,
+\nVideoMinusRealLongSurv,+0.099,tables/video_vs_readout.csv,row[point=8; split=survivors] . diff_video_minus_realframe,%+.3f,,0.0988,,
+\nVideoMinusRealLongSurvLo,+0.065,tables/video_vs_readout.csv,row[point=8; split=survivors] . ci_lo,%+.3f,,0.0646,,
+\nVideoMinusRealLongSurvHi,+0.134,tables/video_vs_readout.csv,row[point=8; split=survivors] . ci_hi,%+.3f,,0.1336,,
+\nTrueRateLongSurv,0.031,tables/video_vs_readout.csv,row[point=8; split=survivors] . real_rate,%.3f,,0.0311,,
+\nLargeRecallShort,0.703,tables/rank_14b_p0.csv,row[score=recall_moved (movers-only); row=VIDEO-14B_s0-1] . mean,%.3f,,0.7031,,
+\nLargeRecallShortLo,0.650,tables/rank_14b_p0.csv,row[score=recall_moved (movers-only); row=VIDEO-14B_s0-1] . ci_lo,%.3f,,0.6502,,
+\nLargeRecallShortHi,0.755,tables/rank_14b_p0.csv,row[score=recall_moved (movers-only); row=VIDEO-14B_s0-1] . ci_hi,%.3f,,0.7547,,
+\nRealRecallShortPerRec,0.782,tables/rank_14b_p0.csv,row[score=recall_moved (movers-only); row=READOUT-REAL] . mean,%.3f,,0.7821,,
+\nSmallRecallShortTwoSeed,0.271,tables/rank_14b_p0.csv,row[score=recall_moved (movers-only); row=VIDEO-1.3B_s0-1] . mean,%.3f,,0.2714,,
+\nLargeStayedCallShort,0.713,tables/rank_14b_p0.csv,row[score=call_rate_on_stayed; row=VIDEO-14B_s0-1] . mean,%.3f,,0.7133,,
+\nRealStayedCallShortPerRec,0.157,tables/rank_14b_p0.csv,row[score=call_rate_on_stayed; row=READOUT-REAL] . mean,%.3f,,0.1569,,
+\nSmallStayedCallShortTwoSeed,0.268,tables/rank_14b_p0.csv,row[score=call_rate_on_stayed; row=VIDEO-1.3B_s0-1] . mean,%.3f,,0.2676,,
+\nLargeBrierShort,0.448,tables/rank_14b_p0.csv,row[score=brier_all_object; row=VIDEO-14B_s0-1] . mean,%.3f,,0.4478,,
+\nLargeBrierShortLo,0.419,tables/rank_14b_p0.csv,row[score=brier_all_object; row=VIDEO-14B_s0-1] . ci_lo,%.3f,,0.4186,,
+\nLargeBrierShortHi,0.477,tables/rank_14b_p0.csv,row[score=brier_all_object; row=VIDEO-14B_s0-1] . ci_hi,%.3f,,0.4774,,
+\nFrozenBrierShortReadable,0.419,tables/rank_14b_p0.csv,row[score=brier_all_object; row=FROZEN] . mean,%.3f,,0.4188,,"persistence on the 1,007 readable pins (main_table.csv has 0.4190 on 1,008 pins)"
+\nSmallBrierShortTwoSeed,0.417,tables/rank_14b_p0.csv,row[score=brier_all_object; row=VIDEO-1.3B_s0-1] . mean,%.3f,,0.4166,,
+\nLargeLongRecordings,31,tables/video14b_p8.csv,row[quantity=a_survivors_14B_vs_REAL] . n_rec,%d,,31,,
+\nLargeLongSurvPins,157,tables/video14b_p8.csv,row[quantity=a_survivors_14B_vs_REAL] . n_pins,%d,,157,,
+\nLargeLongSurvCall,0.204,tables/video14b_p8.csv,row[quantity=a_survivors_14B_vs_REAL] . mean_a,%.3f,,0.2043,,
+\nRealLongSurvCallSubset,0.125,tables/video14b_p8.csv,row[quantity=a_survivors_14B_vs_REAL] . mean_b,%.3f,,0.1247,,
+\nLargeMinusRealLongSurv,+0.080,tables/video14b_p8.csv,row[quantity=a_survivors_14B_vs_REAL] . diff,%+.3f,,0.0795,HALFWAY unresolved (cell 0.0795 sits on a rounding half; half-even used),
+\nLargeMinusRealLongSurvLo,+0.029,tables/video14b_p8.csv,row[quantity=a_survivors_14B_vs_REAL] . lo,%+.3f,,0.0292,,
+\nLargeMinusRealLongSurvHi,+0.135,tables/video14b_p8.csv,row[quantity=a_survivors_14B_vs_REAL] . hi,%+.3f,,0.1350,,
+\nVideoReadablePins,"1,007",tables/v1_video_ci.csv,row[row=LORA-OOV; point=0] . n_pins,"%,d",,1007,,
+\nLoraRecallShort,0.291,tables/lora_full.csv,row[test=sec_recall; point=0] . mean_a,%.3f,,0.2912,,
+\nPlainRecallShort,0.113,tables/lora_full.csv,row[test=sec_recall; point=0] . mean_b,%.3f,,0.1130,,
+\nLoraRealRecallShort,0.782,tables/lora_full_real.csv,row[quantity=recall; point=0] . real_frame_readout,%.3f,,0.7821,,
+\nLoraRecallGainShort,0.178,tables/lora_full.csv,row[test=sec_recall; point=0] . diff,%.3f,,0.1782,,W3_recall_really_moved holds the same numbers with the sign of the gap convention
+\nLoraRecallGainShortLo,0.126,tables/lora_full.csv,row[test=sec_recall; point=0] . lo,%.3f,,0.1256,,W3_recall_really_moved holds the same numbers with the sign of the gap convention
+\nLoraRecallGainShortHi,0.233,tables/lora_full.csv,row[test=sec_recall; point=0] . hi,%.3f,,0.2329,,W3_recall_really_moved holds the same numbers with the sign of the gap convention
+\nPlainSurvCallLong,0.294,tables/lora_full.csv,row[test=W3_survivor_moved_call; point=8] . mean_b,%.3f,,0.2944,,
+\nLoraSurvCallLong,0.226,tables/lora_full.csv,row[test=W3_survivor_moved_call; point=8] . mean_a,%.3f,,0.2258,,
+\nLoraRealSurvCallLong,0.174,tables/lora_full.csv,row[test=W3_survivor_moved_call; point=8] . extra ~ real=([0-9.]+),%.3f,,0.1744,,
+\nPlainStayedCallShort,0.146,tables/lora_full.csv,row[test=sec_stayed_call; point=0] . mean_b,%.3f,,0.1461,,
+\nLoraStayedCallShort,0.286,tables/lora_full.csv,row[test=sec_stayed_call; point=0] . mean_a,%.3f,,0.2859,,
+\nLoraStayedRiseShort,+0.140,tables/lora_full.csv,row[test=sec_stayed_call; point=0] . diff,%+.3f,,0.1398,,
+\nLoraStayedRiseShortLo,+0.104,tables/lora_full.csv,row[test=sec_stayed_call; point=0] . lo,%+.3f,,0.1042,,
+\nLoraStayedRiseShortHi,+0.177,tables/lora_full.csv,row[test=sec_stayed_call; point=0] . hi,%+.3f,,0.1767,,
+\nLoraRealStayedCallShort,0.157,tables/lora_full_real.csv,row[quantity=stayed_call; point=0] . real_frame_readout,%.3f,,0.1569,,
+\nLoraBrierDiffShort,\m0.0120,tables/lora_full.csv,row[test=sec_brier_vs_base; point=0] . diff,%+.4f,,-0.0120,,
+\nLoraBrierDiffShortLo,\m0.0365,tables/lora_full.csv,row[test=sec_brier_vs_base; point=0] . lo,%+.4f,,-0.0365,,
+\nLoraBrierDiffShortHi,+0.0115,tables/lora_full.csv,row[test=sec_brier_vs_base; point=0] . hi,%+.4f,,0.0115,,
+\nLoraBrierDiffMid,\m0.0137,tables/lora_full.csv,row[test=sec_brier_vs_base; point=2] . diff,%+.4f,,-0.0137,,
+\nLoraBrierDiffMidLo,\m0.0356,tables/lora_full.csv,row[test=sec_brier_vs_base; point=2] . lo,%+.4f,,-0.0356,,
+\nLoraBrierDiffMidHi,+0.0084,tables/lora_full.csv,row[test=sec_brier_vs_base; point=2] . hi,%+.4f,,0.0084,,
+\nLoraBrierDiffLong,\m0.0141,tables/lora_full.csv,row[test=sec_brier_vs_base; point=8] . diff,%+.4f,,-0.0141,,W1_vs_base holds the same numbers
+\nLoraBrierDiffLongLo,\m0.0278,tables/lora_full.csv,row[test=sec_brier_vs_base; point=8] . lo,%+.4f,,-0.0278,,W1_vs_base holds the same numbers
+\nLoraBrierDiffLongHi,\m0.0007,tables/lora_full.csv,row[test=sec_brier_vs_base; point=8] . hi,%+.4f,,-0.0007,,W1_vs_base holds the same numbers
+\nLoraVsFrozenLong,+0.169,tables/lora_full.csv,row[test=W1_vs_strongest; point=8] . diff,%+.3f,,0.1688,,also T2/scores/decision_d_full.json W1.vs_strongest
+\nLoraVsFrozenLongLo,+0.149,tables/lora_full.csv,row[test=W1_vs_strongest; point=8] . lo,%+.3f,,0.1491,,also T2/scores/decision_d_full.json W1.vs_strongest
+\nLoraVsFrozenLongHi,+0.189,tables/lora_full.csv,row[test=W1_vs_strongest; point=8] . hi,%+.3f,,0.1889,,also T2/scores/decision_d_full.json W1.vs_strongest
+\nEgbLearnedEnergyShort,+0.065,tables/joint_paired.csv,row[point=0; row=EGB-L_s0; minus=STEPB2M] . mean_diff,%+.3f,,0.0650,,
+\nEgbLearnedEnergyShortLo,+0.044,tables/joint_paired.csv,row[point=0; row=EGB-L_s0; minus=STEPB2M] . ci_lo,%+.3f,,0.0438,,
+\nEgbLearnedEnergyShortHi,+0.090,tables/joint_paired.csv,row[point=0; row=EGB-L_s0; minus=STEPB2M] . ci_hi,%+.3f,,0.0895,HALFWAY resolved by logs/decisions.json [key M_EGB-L.joint_at_0_and_2.EGB-L_s0|+0.es_diff.hi] = 0.08954175469270119 (primary cell 0.0895),
+\nCmrTeacherEnergyShort,+0.002,tables/joint_paired.csv,row[point=0; row=CMR-T_s0; minus=A0] . mean_diff,%+.3f,,0.0020,,
+\nCmrTeacherEnergyShortLo,\m0.003,tables/joint_paired.csv,row[point=0; row=CMR-T_s0; minus=A0] . ci_lo,%+.3f,,-0.0026,,
+\nCmrTeacherEnergyShortHi,+0.007,tables/joint_paired.csv,row[point=0; row=CMR-T_s0; minus=A0] . ci_hi,%+.3f,,0.0067,,
+\nCmrLearnedEnergyShort,+0.034,tables/joint_paired.csv,row[point=0; row=CMR-L_s0; minus=STEPB2M] . mean_diff,%+.3f,,0.0344,,
+\nCmrLearnedEnergyShortLo,+0.017,tables/joint_paired.csv,row[point=0; row=CMR-L_s0; minus=STEPB2M] . ci_lo,%+.3f,,0.0173,,
+\nCmrLearnedEnergyShortHi,+0.054,tables/joint_paired.csv,row[point=0; row=CMR-L_s0; minus=STEPB2M] . ci_hi,%+.3f,,0.0543,,
+\nCmrTeacherMovedLong,+0.014,tables/paired_differences.csv,row[point=8; subset=all; target=moved; a=CMR-T_s0; b=FROZEN] . mean_a_minus_b,%+.3f,,0.0141,,
+\nCmrTeacherFellLong,\m0.021,tables/paired_differences.csv,row[point=8; subset=all; target=fell; a=CMR-T_s0; b=CLIMRANK] . mean_a_minus_b,%.3f,,-0.0208,,CLIMRANK = strongest fell baseline at +8
+\nCmrTeacherFellLongLo,\m0.034,tables/paired_differences.csv,row[point=8; subset=all; target=fell; a=CMR-T_s0; b=CLIMRANK] . ci_lo,%.3f,,-0.0342,,CLIMRANK = strongest fell baseline at +8
+\nCmrTeacherFellLongHi,\m0.007,tables/paired_differences.csv,row[point=8; subset=all; target=fell; a=CMR-T_s0; b=CLIMRANK] . ci_hi,%.3f,,-0.0074,,CLIMRANK = strongest fell baseline at +8
+\nCmrLearnedMovedLong,+0.0100,tables/paired_differences.csv,row[point=8; subset=all; target=moved; a=CMR-L_s0; b=FROZEN] . mean_a_minus_b,%+.4f,,0.0100,,
+\nOutsideTeacherLong,0.262,tables/joint_scores.csv,row[point=8; row=A0] . outside_rate,%.3f,,0.2619,,
+\nOutsideCmrTeacherLong,0.071,tables/joint_scores.csv,row[point=8; row=CMR-T_s0] . outside_rate,%.3f,,0.0714,,
+\nOutsideLearnedLong,0.317,tables/joint_scores.csv,row[point=8; row=STEPB2M] . outside_rate,%.3f,,0.3175,HALFWAY resolved by T2/scores/joint_p8.json [mean key rows.STEPB2M.*.outside] = 0.3174603174603174603174603175 (primary cell 0.3175),
+\nOutsideCmrLearnedLong,0.056,tables/joint_scores.csv,row[point=8; row=CMR-L_s0] . outside_rate,%.3f,,0.0556,,
+\nTselEnergyShort,+0.001,tables/joint_paired.csv,row[point=0; row=TSEL_s0; minus=A0] . mean_diff,%+.3f,,0.0013,,
+\nTselEnergyShortLo,\m0.000,tables/joint_paired.csv,row[point=0; row=TSEL_s0; minus=A0] . ci_lo,%+.3f,,-0.0004,,
+\nTselEnergyShortHi,+0.003,tables/joint_paired.csv,row[point=0; row=TSEL_s0; minus=A0] . ci_hi,%+.3f,,0.0032,,
+\nTselEnergyLong,\m0.032,tables/joint_paired.csv,row[point=8; row=TSEL_s0; minus=A0] . mean_diff,%.3f,,-0.0318,,
+\nTselEnergyLongLo,\m0.047,tables/joint_paired.csv,row[point=8; row=TSEL_s0; minus=A0] . ci_lo,%.3f,,-0.0468,,
+\nTselEnergyLongHi,\m0.019,tables/joint_paired.csv,row[point=8; row=TSEL_s0; minus=A0] . ci_hi,%.3f,,-0.0189,,
+\nStackMovedLong,+0.0117,tables/paired_differences.csv,row[point=8; subset=all; target=moved; a=STACK_s0; b=FROZEN] . mean_a_minus_b,%+.4f,,0.0117,,
+\nStackEnergyShort,\m0.0002,tables/joint_paired.csv,row[point=0; row=STACK_s0; minus=A0] . mean_diff,%+.4f,,-0.0002,,
+\nStackEnergyShortLo,\m0.0014,tables/joint_paired.csv,row[point=0; row=STACK_s0; minus=A0] . ci_lo,%+.4f,,-0.0014,,
+\nStackEnergyShortHi,+0.0009,tables/joint_paired.csv,row[point=0; row=STACK_s0; minus=A0] . ci_hi,%+.4f,,0.0009,,
+\nStackEnergyMid,\m0.023,tables/joint_paired.csv,row[point=2; row=STACK_s0; minus=A0] . mean_diff,%.3f,,-0.0231,,
+\nStackEnergyLong,\m0.047,tables/joint_paired.csv,row[point=8; row=STACK_s0; minus=A0] . mean_diff,%.3f,,-0.0472,,
+\nEgbFixedEnergyShort,+0.010,tables/joint_paired.csv,row[point=0; row=EGB-F_s0; minus=A0] . mean_diff,%+.3f,,0.0105,HALFWAY resolved by logs/decisions.json [key M5_EGB-F.seeds.EGB-F_s0.W4_joint.+0.es_minus_teacher.mean] = 0.010494937763850087 (primary cell 0.0105),also egbf_es.csv 0/EGB-F_s0/A0
+\nEgbFixedEnergyShortLo,\m0.001,tables/joint_paired.csv,row[point=0; row=EGB-F_s0; minus=A0] . ci_lo,%+.3f,,-0.0014,,also egbf_es.csv 0/EGB-F_s0/A0
+\nEgbFixedEnergyShortHi,+0.022,tables/joint_paired.csv,row[point=0; row=EGB-F_s0; minus=A0] . ci_hi,%+.3f,,0.0219,,also egbf_es.csv 0/EGB-F_s0/A0
+\nEgbFixedFellLong,\m0.029,tables/paired_differences.csv,row[point=8; subset=all; target=fell; a=EGB-F_s0; b=CLIMRANK] . mean_a_minus_b,%.3f,,-0.0287,,
+\nEgbFixedFellLongLo,\m0.044,tables/paired_differences.csv,row[point=8; subset=all; target=fell; a=EGB-F_s0; b=CLIMRANK] . ci_lo,%.3f,,-0.0439,,
+\nEgbFixedFellLongHi,\m0.014,tables/paired_differences.csv,row[point=8; subset=all; target=fell; a=EGB-F_s0; b=CLIMRANK] . ci_hi,%.3f,,-0.0137,,
+\nGvidBrierShort,+0.013,T2/scores/decision_m3.json,key G3_p0_all.mean,%+.3f,,0.013029100529100527,,"GVID - plain video (seeds 0-1), +0 all pins; no tables/*.csv holds the paired difference"
+\nGvidBrierShortLo,\m0.001,T2/scores/decision_m3.json,key G3_p0_all.lo,%+.3f,,-0.001058201058201064,,"GVID - plain video (seeds 0-1), +0 all pins; no tables/*.csv holds the paired difference"
+\nGvidBrierShortHi,+0.027,T2/scores/decision_m3.json,key G3_p0_all.hi,%+.3f,,0.027382605820105797,,"GVID - plain video (seeds 0-1), +0 all pins; no tables/*.csv holds the paired difference"
+\nGvidSurvBrierLong,\m0.108,T2/scores/decision_m3.json,key G1_p8_survivors.mean,%.3f,,-0.10758081687959738,,"GVID - plain video, +8 survivors; no tables/*.csv holds the paired difference"
+\nGvidSurvBrierLongLo,\m0.140,T2/scores/decision_m3.json,key G1_p8_survivors.lo,%.3f,,-0.14039462753258483,,"GVID - plain video, +8 survivors; no tables/*.csv holds the paired difference"
+\nGvidSurvBrierLongHi,\m0.077,T2/scores/decision_m3.json,key G1_p8_survivors.hi,%.3f,,-0.07660260598141697,,"GVID - plain video, +8 survivors; no tables/*.csv holds the paired difference"
+\nVariantsCmr,63,logs/method_variants.jsonl,count lines[method=M1 CMR],%d,,63,,
+\nVariantsTsel,170,logs/method_variants.jsonl,count lines[method=M2 TSEL],%d,,170,,
+\nVariantsStack,"2,250",logs/method_variants.jsonl,count lines[method=M4 STACK],"%,d",,2250,,
+\nCubeRealRecall,0.729,tables/cube_readout_real.csv,row[quantity=recall_really_moved; point=0; split=all] . mean,%.3f,,0.7291,,also cube_video.csv real_readout
+\nCubeVideoSurvCallLong,0.368,tables/cube_video.csv,row[quantity=moved_call_rate; point=8; split=survivors] . video,%.3f,,0.3675,HALFWAY unresolved (cell 0.3675 sits on a rounding half; half-even used),
+\nCubeRealSurvCallLong,0.233,tables/cube_video.csv,row[quantity=moved_call_rate; point=8; split=survivors] . real_readout,%.3f,,0.2329,,also cube_readout_real.csv
+\nCubeSurvExcessLong,+0.135,tables/cube_video.csv,row[quantity=moved_call_rate; point=8; split=survivors] . diff_video_minus_real,%+.3f,,0.1346,,
+\nCubeSurvExcessLongLo,+0.030,tables/cube_video.csv,row[quantity=moved_call_rate; point=8; split=survivors] . lo,%+.3f,,0.0296,,
+\nCubeSurvExcessLongHi,+0.236,tables/cube_video.csv,row[quantity=moved_call_rate; point=8; split=survivors] . hi,%+.3f,,0.2360,,
+\nCubeSurvExcessLongFourSeeds,+0.199,tables/cube_video_s0-3.csv,row[quantity=moved_call_rate; point=8; split=survivors] . diff_video_minus_real,%+.3f,,0.1994,,
+\nCubeSurvExcessLongFourSeedsLo,+0.104,tables/cube_video_s0-3.csv,row[quantity=moved_call_rate; point=8; split=survivors] . lo,%+.3f,,0.1044,,
+\nCubeSurvExcessLongFourSeedsHi,+0.291,tables/cube_video_s0-3.csv,row[quantity=moved_call_rate; point=8; split=survivors] . hi,%+.3f,,0.2913,,
+\nCubeVideoRecallShort,0.657,tables/cube_video.csv,row[quantity=recall_really_moved; point=0; split=all] . video,%.3f,,0.6568,,
+\nCubeRecallGapShort,\m0.072,tables/cube_video.csv,row[quantity=recall_really_moved; point=0; split=all] . diff_video_minus_real,%+.3f,,-0.0722,,
+\nCubeRecallGapShortLo,\m0.146,tables/cube_video.csv,row[quantity=recall_really_moved; point=0; split=all] . lo,%+.3f,,-0.1456,,
+\nCubeRecallGapShortHi,+0.002,tables/cube_video.csv,row[quantity=recall_really_moved; point=0; split=all] . hi,%+.3f,,0.0018,,
+\nCubeVideoRecallShortFourSeeds,0.642,tables/cube_video_s0-3.csv,row[quantity=recall_really_moved; point=0; split=all] . video,%.3f,,0.6417,,
+\nCubeRecallGapShortFourSeeds,\m0.087,tables/cube_video_s0-3.csv,row[quantity=recall_really_moved; point=0; split=all] . diff_video_minus_real,%+.3f,,-0.0874,,
+\nCubeRecallGapShortFourSeedsLo,\m0.159,tables/cube_video_s0-3.csv,row[quantity=recall_really_moved; point=0; split=all] . lo,%+.3f,,-0.1593,,
+\nCubeRecallGapShortFourSeedsHi,\m0.013,tables/cube_video_s0-3.csv,row[quantity=recall_really_moved; point=0; split=all] . hi,%+.3f,,-0.0131,,
+\nAzeroPredLateSurv,0.166,tables/frames_left_by_split.csv,row[point=8; split=survivors; class=6+; row=A0] . pred_moved,%.3f,,0.1662,,also robust_frames_left_survivors.csv
+\nLearnedPredLateSurv,0.364,tables/frames_left_by_split.csv,row[point=8; split=survivors; class=6+; row=STEPB2M] . pred_moved,%.3f,,0.3641,,
+\nRealRateLateSurv,0.045,tables/frames_left_by_split.csv,row[point=8; split=survivors; class=6+; row=A0] . real_moved,%.3f,,0.0447,,
+\nSurvRealMovedMidPct,30,tables/rows_by_point.csv,row[point=2; subset=undecided; row=FROZEN] . real_moved_rate,%.0f,x100,29.6300,,
+\nSurvRealMovedMid,0.296,tables/rows_by_point.csv,row[point=2; subset=undecided; row=FROZEN] . real_moved_rate,%.3f,,0.2963,,
+\nSurvMovedFrozenMinusAzeroMid,+0.160,tables/paired_differences.csv,row[point=2; subset=undecided; target=moved; a=FROZEN; b=A0] . mean_a_minus_b,%+.3f,,0.1604,,
+\nSurvMovedFrozenMinusAzeroMidLo,+0.128,tables/paired_differences.csv,row[point=2; subset=undecided; target=moved; a=FROZEN; b=A0] . ci_lo,%+.3f,,0.1280,,
+\nSurvMovedFrozenMinusAzeroMidHi,+0.194,tables/paired_differences.csv,row[point=2; subset=undecided; target=moved; a=FROZEN; b=A0] . ci_hi,%+.3f,,0.1937,,
+\nSensDispLow,1,tables/sensitivity_outcome_p8.csv,distinct(disp_cm)[0],%d,,1,,sensitivity_outcome_p2.csv has the same grid
+\nSensDispMid,2,tables/sensitivity_outcome_p8.csv,distinct(disp_cm)[1],%d,,2,,
+\nSensDispHigh,4,tables/sensitivity_outcome_p8.csv,distinct(disp_cm)[2],%d,,4,,
+\nSensTiltLow,30,tables/sensitivity_outcome_p8.csv,distinct(tilt_deg)[0],%d,,30,,
+\nSensTiltMid,45,tables/sensitivity_outcome_p8.csv,distinct(tilt_deg)[1],%d,,45,,
+\nSensTiltHigh,60,tables/sensitivity_outcome_p8.csv,distinct(tilt_deg)[2],%d,,60,,
+\nOverFixed,0.052,tables/overprediction_p8_survivors.csv,row[row=A0FIX] . mean_overprediction,%.3f,,0.0523,,
+\nOverFixedMinusAzero,\m0.058,tables/overprediction_p8_survivors.csv,row[row=A0FIX] . paired_minus_A0,%.3f,,-0.0585,HALFWAY resolved by logs/decisions.json [key C_A0FIX.paired.mean] = -0.05847259098362987 (primary cell -0.0585),
+\nOverFixedMinusAzeroLo,\m0.100,tables/overprediction_p8_survivors.csv,row[row=A0FIX] . ci_lo_paired,%.3f,,-0.1003,,
+\nOverFixedMinusAzeroHi,\m0.018,tables/overprediction_p8_survivors.csv,row[row=A0FIX] . ci_hi_paired,%.3f,,-0.0185,HALFWAY resolved by logs/decisions.json [key C_A0FIX.paired.hi] = -0.01849570072669911 (primary cell -0.0185),
+\nFixedMoversDiff,+0.005,tables/paired_differences.csv,row[point=8; subset=visible; target=moved; a=A0FIX; b=A0] . mean_a_minus_b,%+.3f,,0.0054,,subset 'visible' = movers; also logs/decisions.json C_A0FIX.movers_brier_minus_A0
+\nOverMoreParticles,0.100,tables/overprediction_p8_survivors.csv,row[row=A0N4000] . mean_overprediction,%.3f,,0.1000,,
+\nOverMoreParticlesMinusAzero,\m0.011,tables/overprediction_p8_survivors.csv,row[row=A0N4000] . paired_minus_A0,%+.3f,,-0.0109,,
+\nOverMoreParticlesMinusAzeroLo,\m0.047,tables/overprediction_p8_survivors.csv,row[row=A0N4000] . ci_lo_paired,%+.3f,,-0.0472,,
+\nOverMoreParticlesMinusAzeroHi,+0.024,tables/overprediction_p8_survivors.csv,row[row=A0N4000] . ci_hi_paired,%+.3f,,0.0236,,
+\nCollapseShareShort,0.027,logs/g0a.json,key p0.undecided.A0_share_p01,%.3f,,0.026785714285714284,,tables/g0a.csv holds only the +8 value
+\nCollapseShareLong,0.697,tables/g0a.csv,"row[check=A0 share p in {0,1}, +8 survivors] . value",%.3f,,0.697218,,also logs/g0a.json p8.undecided.A0_share_p01
+\nCmrTeacherEnergyLong,\m0.030,tables/joint_paired.csv,row[point=8; row=CMR-T_s0; minus=A0] . mean_diff,%.3f,,-0.0303,,
+\nCmrTeacherEnergyLongLo,\m0.044,tables/joint_paired.csv,row[point=8; row=CMR-T_s0; minus=A0] . ci_lo,%.3f,,-0.0442,,
+\nCmrTeacherEnergyLongHi,\m0.018,tables/joint_paired.csv,row[point=8; row=CMR-T_s0; minus=A0] . ci_hi,%.3f,,-0.0180,,
+\nTeacherEnergyShort,0.234,tables/joint_scores.csv,row[point=0; row=A0] . energy_score,%.3f,,0.2343,,also main_table.csv A0 point 0 energy_score
+\nShuffleEnergyChangeMax,0.003,tables/es_dependence.csv,max rows[row=A0] . diff_shuffled_minus_control,%.3f,,0.0028,,largest of the three looks (first block of the file)
+\nFailTeacherRecordings,42,report/failure_cases.json,key selected.1.n_candidates,%d,,42,,
+\nFailLearnedRecordings,70,report/failure_cases.json,key selected.2.n_candidates,%d,,70,,
+\nFailVideoRecordings,112,report/failure_cases.json,key selected.3.n_candidates,%d,,112,,
+\nFailControlRecordings,5,report/failure_cases.json,key selected.5.n_candidates,%d,,5,,

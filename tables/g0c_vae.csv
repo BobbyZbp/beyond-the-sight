@@ -1,0 +1,10 @@
+quantity,value,source
+recordings,126,oov2/T3/readout_vae.json (code/readout_vae.py)
+missing_frames,0,oov2/T3/readout_vae.json (code/readout_vae.py)
+readable_pins,1007,oov2/T3/readout_vae.json (code/readout_vae.py)
+accuracy,0.8222442899702085,oov2/T3/readout_vae.json (code/readout_vae.py)
+agreement_with_real_readout,0.997020854021847,oov2/T3/readout_vae.json (code/readout_vae.py)
+recall_moved,0.7669172932330827,oov2/T3/readout_vae.json (code/readout_vae.py)
+pass_080,True,oov2/T3/readout_vae.json (code/readout_vae.py)
+real_half_accuracy,0.8192651439920556,oov2/T3/readout_vae.json (code/readout_vae.py)
+g0c_pass,True,oov2/T3/readout_vae.json (code/readout_vae.py)

@@ -1,0 +1,91 @@
+row,point,subset,readout,n_rec,n_moved,n_stayed,H3,H3_lo,H3_hi,F3,F3_lo,F3_hi,dprime,d_lo,d_hi,real_H,real_F,diff_H3_minus_real,diff_F3_minus_real,all_recordings_present,comparison,verdict
+REAL,0,all,v4,108,565,201,0.9274,0.9039,0.9491,0.1741,0.1171,0.2398,2.383,2.115,2.69,0.9274,0.1741,0.0,0.0,True,,descriptive
+BASE_CUBE,0,all,v4,108,565,201,0.5451,0.4897,0.6014,0.3731,0.2566,0.5025,0.435,0.106,0.767,0.9274,0.1741,-0.3823,0.199,True,,descriptive
+FROZEN_VIDEO_CUBE,0,all,v4,108,565,201,0.0,0.0,0.0,0.0,0.0,0.0,-0.317,-0.409,-0.233,0.9274,0.1741,-0.9274,-0.1741,True,,descriptive
+TIER0_GT_CUBE,0,all,v4,10,40,30,0.75,0.5714,0.8781,0.0333,0.0,0.1,2.316,1.628,3.116,0.9274,0.1741,-0.1774,-0.1408,False,,descriptive
+FROZEN,0,all,v4,108,565,201,0.0,0.0,0.0,0.0,0.0,0.0,-0.317,-0.409,-0.233,0.9274,0.1741,-0.9274,-0.1741,True,,descriptive
+CLIM,0,all,v4,108,565,201,1.0,1.0,1.0,1.0,1.0,1.0,0.317,0.233,0.409,0.9274,0.1741,0.0726,0.8259,True,,descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,0,all,v4,108,565,201,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: H3 difference +0.5451 [+0.4897, +0.6014]",descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,0,all,v4,108,565,201,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: F3 difference +0.3731 [+0.2566, +0.5025]",descriptive
+BASE_CUBE - REAL,0,all,v4,108,565,201,,,,,,,,,,,,,,,"R-C3 (d) BASE_CUBE F3 - REAL F: F3 difference +0.1990 [+0.0568, +0.3514] (bowling limit +.03, reference only)",descriptive
+REAL,0,all,v2,108,565,201,0.7504,0.7104,0.788,0.1045,0.0622,0.1538,1.92,1.661,2.225,0.7504,0.1045,0.0,0.0,True,,descriptive
+BASE_CUBE,0,all,v2,108,565,201,0.4283,0.3807,0.478,0.2239,0.1455,0.3141,0.574,0.287,0.873,0.7504,0.1045,-0.3221,0.1194,True,,descriptive
+FROZEN_VIDEO_CUBE,0,all,v2,108,565,201,0.0035,0.0,0.0089,0.005,0.0,0.0169,-0.182,-0.878,0.423,0.7504,0.1045,-0.7469,-0.0995,True,,descriptive
+TIER0_GT_CUBE,0,all,v2,10,40,30,0.825,0.6667,0.9444,0.1,0.0,0.2222,2.115,1.387,3.208,0.7504,0.1045,0.0746,-0.0045,False,,descriptive
+FROZEN,0,all,v2,108,565,201,0.0,0.0,0.0,0.0,0.0,0.0,-0.317,-0.409,-0.233,0.7504,0.1045,-0.7504,-0.1045,True,,descriptive
+CLIM,0,all,v2,108,565,201,1.0,1.0,1.0,1.0,1.0,1.0,0.317,0.233,0.409,0.7504,0.1045,0.2496,0.8955,True,,descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,0,all,v2,108,565,201,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: H3 difference +0.4248 [+0.3768, +0.4748]",descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,0,all,v2,108,565,201,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: F3 difference +0.2189 [+0.1414, +0.3073]",descriptive
+BASE_CUBE - REAL,0,all,v2,108,565,201,,,,,,,,,,,,,,,"R-C3 (d) BASE_CUBE F3 - REAL F: F3 difference +0.1194 [+0.0228, +0.2172] (bowling limit +.03, reference only)",descriptive
+REAL,0,undecided,v4,108,565,201,0.9274,0.9039,0.9491,0.1741,0.1171,0.2398,2.383,2.115,2.69,0.9274,0.1741,0.0,0.0,True,,descriptive
+BASE_CUBE,0,undecided,v4,108,565,201,0.5451,0.4897,0.6014,0.3731,0.2566,0.5025,0.435,0.106,0.767,0.9274,0.1741,-0.3823,0.199,True,,descriptive
+FROZEN_VIDEO_CUBE,0,undecided,v4,108,565,201,0.0,0.0,0.0,0.0,0.0,0.0,-0.317,-0.409,-0.233,0.9274,0.1741,-0.9274,-0.1741,True,,descriptive
+TIER0_GT_CUBE,0,undecided,v4,10,40,30,0.75,0.5714,0.8781,0.0333,0.0,0.1,2.316,1.628,3.116,0.9274,0.1741,-0.1774,-0.1408,False,,descriptive
+FROZEN,0,undecided,v4,108,565,201,0.0,0.0,0.0,0.0,0.0,0.0,-0.317,-0.409,-0.233,0.9274,0.1741,-0.9274,-0.1741,True,,descriptive
+CLIM,0,undecided,v4,108,565,201,1.0,1.0,1.0,1.0,1.0,1.0,0.317,0.233,0.409,0.9274,0.1741,0.0726,0.8259,True,,descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,0,undecided,v4,108,565,201,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: H3 difference +0.5451 [+0.4897, +0.6014]",descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,0,undecided,v4,108,565,201,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: F3 difference +0.3731 [+0.2566, +0.5025]",descriptive
+BASE_CUBE - REAL,0,undecided,v4,108,565,201,,,,,,,,,,,,,,,"R-C3 (d) BASE_CUBE F3 - REAL F: F3 difference +0.1990 [+0.0568, +0.3514] (bowling limit +.03, reference only)",descriptive
+REAL,0,undecided,v2,108,565,201,0.7504,0.7104,0.788,0.1045,0.0622,0.1538,1.92,1.661,2.225,0.7504,0.1045,0.0,0.0,True,,descriptive
+BASE_CUBE,0,undecided,v2,108,565,201,0.4283,0.3807,0.478,0.2239,0.1455,0.3141,0.574,0.287,0.873,0.7504,0.1045,-0.3221,0.1194,True,,descriptive
+FROZEN_VIDEO_CUBE,0,undecided,v2,108,565,201,0.0035,0.0,0.0089,0.005,0.0,0.0169,-0.182,-0.878,0.423,0.7504,0.1045,-0.7469,-0.0995,True,,descriptive
+TIER0_GT_CUBE,0,undecided,v2,10,40,30,0.825,0.6667,0.9444,0.1,0.0,0.2222,2.115,1.387,3.208,0.7504,0.1045,0.0746,-0.0045,False,,descriptive
+FROZEN,0,undecided,v2,108,565,201,0.0,0.0,0.0,0.0,0.0,0.0,-0.317,-0.409,-0.233,0.7504,0.1045,-0.7504,-0.1045,True,,descriptive
+CLIM,0,undecided,v2,108,565,201,1.0,1.0,1.0,1.0,1.0,1.0,0.317,0.233,0.409,0.7504,0.1045,0.2496,0.8955,True,,descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,0,undecided,v2,108,565,201,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: H3 difference +0.4248 [+0.3768, +0.4748]",descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,0,undecided,v2,108,565,201,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: F3 difference +0.2189 [+0.1414, +0.3073]",descriptive
+BASE_CUBE - REAL,0,undecided,v2,108,565,201,,,,,,,,,,,,,,,"R-C3 (d) BASE_CUBE F3 - REAL F: F3 difference +0.1194 [+0.0228, +0.2172] (bowling limit +.03, reference only)",descriptive
+TIER0_GT_CUBE G2 (R-C6),0,G2 sample,v4,10,,,,,,,,,,,,,,,,,"agreement with truth: render 0.9571, real 0.8857, render - real +0.0714 (|diff| > .05)",descriptive
+REAL,2,all,v4,108,565,201,0.9274,0.9039,0.9491,0.1741,0.1171,0.2398,2.383,2.115,2.69,0.9274,0.1741,0.0,0.0,True,,descriptive
+FROZEN_VIDEO_CUBE,2,all,v4,108,565,201,0.5168,0.4534,0.5783,0.0547,0.0263,0.0859,1.623,1.371,1.948,0.9274,0.1741,-0.4106,-0.1194,True,,descriptive
+FROZEN,2,all,v4,108,565,201,0.5858,0.5168,0.6527,0.0149,0.0,0.0351,2.329,1.981,2.989,0.9274,0.1741,-0.3416,-0.1592,True,,descriptive
+CLIM,2,all,v4,108,565,201,1.0,1.0,1.0,1.0,1.0,1.0,0.317,0.233,0.409,0.9274,0.1741,0.0726,0.8259,True,,descriptive
+REAL,2,all,v2,108,565,201,0.7504,0.7104,0.788,0.1045,0.0622,0.1538,1.92,1.661,2.225,0.7504,0.1045,0.0,0.0,True,,descriptive
+FROZEN_VIDEO_CUBE,2,all,v2,108,565,201,0.354,0.3005,0.4064,0.0448,0.0175,0.0761,1.3,1.013,1.697,0.7504,0.1045,-0.3965,-0.0597,True,,descriptive
+FROZEN,2,all,v2,108,565,201,0.5858,0.5168,0.6527,0.0149,0.0,0.0351,2.329,1.981,2.989,0.7504,0.1045,-0.1646,-0.0896,True,,descriptive
+CLIM,2,all,v2,108,565,201,1.0,1.0,1.0,1.0,1.0,1.0,0.317,0.233,0.409,0.7504,0.1045,0.2496,0.8955,True,,descriptive
+REAL,2,undecided,v4,100,232,198,0.9052,0.8598,0.9431,0.1768,0.1198,0.243,2.223,1.901,2.593,0.9052,0.1768,0.0,0.0,True,,descriptive
+FROZEN_VIDEO_CUBE,2,undecided,v4,100,232,198,0.1121,0.0744,0.1565,0.0556,0.027,0.087,0.367,0.049,0.733,0.9052,0.1768,-0.7931,-0.1212,True,,descriptive
+FROZEN,2,undecided,v4,100,232,198,0.0,0.0,0.0,0.0,0.0,0.0,-0.05,-0.158,0.055,0.9052,0.1768,-0.9052,-0.1768,True,,descriptive
+CLIM,2,undecided,v4,100,232,198,1.0,1.0,1.0,1.0,1.0,1.0,0.05,-0.055,0.158,0.9052,0.1768,0.0948,0.8232,True,,descriptive
+REAL,2,undecided,v2,100,232,198,0.7198,0.6478,0.781,0.1061,0.0632,0.1571,1.817,1.504,2.164,0.7198,0.1061,0.0,0.0,True,,descriptive
+FROZEN_VIDEO_CUBE,2,undecided,v2,100,232,198,0.0603,0.0321,0.0927,0.0455,0.0169,0.0779,0.131,-0.263,0.574,0.7198,0.1061,-0.6595,-0.0606,True,,descriptive
+FROZEN,2,undecided,v2,100,232,198,0.0,0.0,0.0,0.0,0.0,0.0,-0.05,-0.158,0.055,0.7198,0.1061,-0.7198,-0.1061,True,,descriptive
+CLIM,2,undecided,v2,100,232,198,1.0,1.0,1.0,1.0,1.0,1.0,0.05,-0.055,0.158,0.7198,0.1061,0.2802,0.8939,True,,descriptive
+REAL,8,all,v4,98,534,158,0.9251,0.9004,0.9478,0.1582,0.0994,0.2328,2.428,2.127,2.761,0.9251,0.1582,0.0,0.0,True,,descriptive
+BASE_CUBE,8,all,v4,98,534,158,0.7341,0.6895,0.7763,0.4937,0.3882,0.6024,0.64,0.346,0.935,0.9251,0.1582,-0.191,0.3354,True,,descriptive
+FROZEN_VIDEO_CUBE,8,all,v4,98,534,158,0.8614,0.8247,0.8939,0.2215,0.1462,0.3094,1.845,1.538,2.165,0.9251,0.1582,-0.0637,0.0633,True,,descriptive
+TIER0_GT_CUBE,8,all,v4,8,37,18,0.8108,0.6667,0.9565,0.2222,0.0,0.5,1.568,0.762,2.84,0.9251,0.1582,-0.1143,0.064,False,,low n
+FROZEN,8,all,v4,98,534,158,0.9476,0.9153,0.973,0.038,0.0074,0.0764,3.354,2.948,3.962,0.9251,0.1582,0.0225,-0.1203,True,,descriptive
+CLIM,8,all,v4,98,534,158,0.9532,0.9206,0.9783,0.0823,0.0417,0.1329,3.041,2.672,3.496,0.9251,0.1582,0.0281,-0.0759,True,,descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,8,all,v4,98,534,158,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: H3 difference -0.1273 [-0.1660, -0.0897]",descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,8,all,v4,98,534,158,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: F3 difference +0.2722 [+0.1739, +0.3684]",descriptive
+BASE_CUBE - REAL,8,all,v4,98,534,158,,,,,,,,,,,,,,,"R-C3 (d) BASE_CUBE F3 - REAL F: F3 difference +0.3354 [+0.2344, +0.4348] (bowling limit +.03, reference only)",descriptive
+REAL,8,all,v2,98,534,158,0.7547,0.7132,0.7938,0.1076,0.0588,0.1667,1.914,1.616,2.253,0.7547,0.1076,0.0,0.0,True,,descriptive
+BASE_CUBE,8,all,v2,98,534,158,0.6985,0.6523,0.7428,0.2848,0.2,0.3841,1.084,0.795,1.372,0.7547,0.1076,-0.0562,0.1772,True,,descriptive
+FROZEN_VIDEO_CUBE,8,all,v2,98,534,158,0.6816,0.6335,0.7269,0.1709,0.1149,0.2381,1.414,1.151,1.683,0.7547,0.1076,-0.073,0.0633,True,,descriptive
+TIER0_GT_CUBE,8,all,v2,8,37,18,0.8649,0.7619,0.9412,0.1111,0.0,0.15,2.178,1.583,2.795,0.7547,0.1076,0.1102,0.0035,False,,low n
+FROZEN,8,all,v2,98,534,158,0.9476,0.9153,0.973,0.038,0.0074,0.0764,3.354,2.948,3.962,0.7547,0.1076,0.1929,-0.0696,True,,descriptive
+CLIM,8,all,v2,98,534,158,0.9532,0.9206,0.9783,0.0823,0.0417,0.1329,3.041,2.672,3.496,0.7547,0.1076,0.1985,-0.0253,True,,descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,8,all,v2,98,534,158,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: H3 difference +0.0169 [-0.0193, +0.0529]",descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,8,all,v2,98,534,158,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: F3 difference +0.1139 [+0.0307, +0.2045]",descriptive
+BASE_CUBE - REAL,8,all,v2,98,534,158,,,,,,,,,,,,,,,"R-C3 (d) BASE_CUBE F3 - REAL F: F3 difference +0.1772 [+0.0980, +0.2698] (bowling limit +.03, reference only)",descriptive
+REAL,8,undecided,v4,62,25,145,0.96,0.8421,1.0,0.1517,0.0926,0.2266,2.593,1.888,3.359,0.96,0.1517,0.0,0.0,True,,descriptive
+BASE_CUBE,8,undecided,v4,62,25,145,0.36,0.1818,0.5714,0.4759,0.3643,0.5854,-0.284,-0.867,0.31,0.96,0.1517,-0.6,0.3241,True,,descriptive
+FROZEN_VIDEO_CUBE,8,undecided,v4,62,25,145,0.32,0.1304,0.55,0.2,0.1275,0.2866,0.386,-0.296,1.025,0.96,0.1517,-0.64,0.0483,True,,descriptive
+TIER0_GT_CUBE,8,undecided,v4,6,1,17,1.0,0.0,1.0,0.2353,0.0,0.5625,1.349,0.0,2.655,0.96,0.1517,0.04,0.0836,False,,low n
+FROZEN,8,undecided,v4,62,25,145,0.0,0.0,0.0,0.0,0.0,0.0,0.634,0.391,0.977,0.96,0.1517,-0.96,-0.1517,True,,descriptive
+CLIM,8,undecided,v4,62,25,145,0.0,0.0,0.0,0.0,0.0,0.0,0.634,0.391,0.977,0.96,0.1517,-0.96,-0.1517,True,,descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,8,undecided,v4,62,25,145,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: H3 difference +0.0400 [-0.2105, +0.2381]",descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,8,undecided,v4,62,25,145,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: F3 difference +0.2759 [+0.1691, +0.3778]",descriptive
+BASE_CUBE - REAL,8,undecided,v4,62,25,145,,,,,,,,,,,,,,,"R-C3 (d) BASE_CUBE F3 - REAL F: F3 difference +0.3241 [+0.2143, +0.4260] (bowling limit +.03, reference only)",descriptive
+REAL,8,undecided,v2,62,25,145,0.8,0.5294,0.9474,0.1034,0.0534,0.1655,2.048,1.195,2.931,0.8,0.1034,0.0,0.0,True,,descriptive
+BASE_CUBE,8,undecided,v2,62,25,145,0.4,0.2222,0.6364,0.2897,0.1985,0.3923,0.307,-0.261,0.969,0.8,0.1034,-0.4,0.1862,True,,descriptive
+FROZEN_VIDEO_CUBE,8,undecided,v2,62,25,145,0.24,0.0625,0.5295,0.1724,0.1125,0.2431,0.261,-0.532,1.078,0.8,0.1034,-0.56,0.069,True,,descriptive
+TIER0_GT_CUBE,8,undecided,v2,6,1,17,1.0,0.0,1.0,0.1176,0.0,0.1765,1.76,0.887,2.392,0.8,0.1034,0.2,0.0142,False,,low n
+FROZEN,8,undecided,v2,62,25,145,0.0,0.0,0.0,0.0,0.0,0.0,0.634,0.391,0.977,0.8,0.1034,-0.8,-0.1034,True,,descriptive
+CLIM,8,undecided,v2,62,25,145,0.0,0.0,0.0,0.0,0.0,0.0,0.634,0.391,0.977,0.8,0.1034,-0.8,-0.1034,True,,descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,8,undecided,v2,62,25,145,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: H3 difference +0.1600 [-0.1429, +0.3611]",descriptive
+BASE_CUBE - FROZEN_VIDEO_CUBE,8,undecided,v2,62,25,145,,,,,,,,,,,,,,,"R-C3 (a) BASE_CUBE - FROZEN_VIDEO_CUBE: F3 difference +0.1172 [+0.0325, +0.2102]",descriptive
+BASE_CUBE - REAL,8,undecided,v2,62,25,145,,,,,,,,,,,,,,,"R-C3 (d) BASE_CUBE F3 - REAL F: F3 difference +0.1862 [+0.1014, +0.2806] (bowling limit +.03, reference only)",descriptive
+TIER0_GT_CUBE G2 (R-C6),8,G2 sample,v4,8,,,,,,,,,,,,,,,,,"agreement with truth: render 0.9091, real 0.9455, render - real -0.0364 (|diff| <= .05)",low n

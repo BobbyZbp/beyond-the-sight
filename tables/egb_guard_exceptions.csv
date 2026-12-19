@@ -1,0 +1,7 @@
+row,point,seed,pins,pins_with_exception,survivor_no_raw_mover,mover_never_set_back,donor_failed_pins,fell_above_moved,share_off_moved,share_off_fell,mean_abs_share_minus_pstar_moved,source
+EGB-T,0,0,1008,191,3,0,7,188,157,2,0.0025,oov2/T2/egb/EGB-T_s0/p0/_egb_log.json
+EGB-T,2,0,1008,389,48,60,42,261,209,95,0.0057,oov2/T2/egb/EGB-T_s0/p2/_egb_log.json
+EGB-T,8,0,1008,828,351,345,95,50,565,411,0.0119,oov2/T2/egb/EGB-T_s0/p8/_egb_log.json
+EGB-L,0,0,1008,167,0,0,0,167,119,0,0.0016,oov2/T2/egb/EGB-L_s0/p0/_egb_log.json
+EGB-L,2,0,1008,158,10,12,10,121,88,16,0.0014,oov2/T2/egb/EGB-L_s0/p2/_egb_log.json
+EGB-L,8,0,1008,499,69,310,54,63,356,96,0.0155,oov2/T2/egb/EGB-L_s0/p8/_egb_log.json

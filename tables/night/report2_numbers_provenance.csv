@@ -1,0 +1,743 @@
+macro,value,file,row,column,raw_cell,note
+QParticles,"1,000",report2/common/numbers.tex,macro \nParticles,value,"1,000","fixed constant of the method, checked by report_numbers.py"
+QK,4,report2/common/numbers.tex,macro \nK,value,4,"fixed constant of the method, checked by report_numbers.py"
+QFolds,5,report2/common/numbers.tex,macro \nFolds,value,5,"fixed constant of the method, checked by report_numbers.py"
+QLookShort,3,report2/common/numbers.tex,macro \nLookShort,value,3,"fixed constant of the method, checked by report_numbers.py"
+QLookLong,5,report2/common/numbers.tex,macro \nLookMid,value,5,"fixed constant of the method, checked by report_numbers.py"
+QMovedCm,2,report2/common/numbers.tex,macro \nMovedDispCm,value,2,"fixed constant of the method, checked by report_numbers.py"
+QTiltDeg,45,report2/common/numbers.tex,macro \nFellTiltDeg,value,45,"fixed constant of the method, checked by report_numbers.py"
+QCiPct,95,report2/common/numbers.tex,macro \nCiPct,value,95,"fixed constant of the method, checked by report_numbers.py"
+QBoot,"10,000",report2/common/numbers.tex,macro \nBootResamples,value,"10,000","fixed constant of the method, checked by report_numbers.py"
+QDevRec,126,tables/postfix/R1_which_objects_fall.csv,line 3 [point=+0;group=ALL126;row=METHOD],n_rec,126,
+QDevMoved,399,tables/postfix/R1_which_objects_fall.csv,line 3 [point=+0;group=ALL126;row=METHOD],n_moved,399,
+QDevStayed,608,tables/postfix/R1_which_objects_fall.csv,line 3 [point=+0;group=ALL126;row=METHOD],n_stayed,608,
+QDevPins,"1,007",tables/postfix/R1_which_objects_fall.csv,line 3 [point=+0;group=ALL126;row=METHOD],n_objects,1007,
+QTestRec,47,tables/night/test_rows.csv,line 3 [point=+0;group=ALL47;row=METHOD],n_rec,47,
+QTestPins,360,tables/night/test_rows.csv,line 3 [point=+0;group=ALL47;row=METHOD],n_objects,360,
+QTestMoved,164,tables/night/test_rows.csv,line 3 [point=+0;group=ALL47;row=METHOD],n_moved,164,
+QTestStayed,196,tables/night/test_rows.csv,line 3 [point=+0;group=ALL47;row=METHOD],n_stayed,196,
+QTestDrawn,80,decision.md,line 2088 (C67j),"regex ""N = (\d+) of (\d+) eligible"" group 2",80,
+QRealHDev,0.99,tables/postfix/R1_which_objects_fall.csv,line 2 [point=+0;group=ALL126;row=REAL],H3,0.9925,
+QRealFDev,0.03,tables/postfix/R1_which_objects_fall.csv,line 2 [point=+0;group=ALL126;row=REAL],F3,0.0280,
+QRealDDev,4.28,tables/postfix/R1_which_objects_fall.csv,line 2 [point=+0;group=ALL126;row=REAL],dprime,4.2757,
+QRealDDevLo,3.95,tables/postfix/R1_which_objects_fall.csv,line 2 [point=+0;group=ALL126;row=REAL],d_lo,3.9516,
+QRealDDevHi,4.90,tables/postfix/R1_which_objects_fall.csv,line 2 [point=+0;group=ALL126;row=REAL],d_hi,4.9024,
+QRealDDevCI,"4.28 [3.95, 4.90]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QRealRowDev,"0.99 & 0.03 & 4.28 [3.95, 4.90]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QRealLongHDev,0.99,tables/postfix/R1_which_objects_fall.csv,line 35 [point=+2;group=ALL126;row=REAL],H3,0.9925,
+QRealLongFDev,0.03,tables/postfix/R1_which_objects_fall.csv,line 35 [point=+2;group=ALL126;row=REAL],F3,0.0280,
+QRealLongDDev,4.28,tables/postfix/R1_which_objects_fall.csv,line 35 [point=+2;group=ALL126;row=REAL],dprime,4.2757,
+QRealLongDDevLo,3.95,tables/postfix/R1_which_objects_fall.csv,line 35 [point=+2;group=ALL126;row=REAL],d_lo,3.9516,
+QRealLongDDevHi,4.90,tables/postfix/R1_which_objects_fall.csv,line 35 [point=+2;group=ALL126;row=REAL],d_hi,4.9024,
+QRealLongDDevCI,"4.28 [3.95, 4.90]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QRealLongRowDev,"0.99 & 0.03 & 4.28 [3.95, 4.90]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QRealHTest,0.99,tables/night/test_rows.csv,line 2 [point=+0;group=ALL47;row=REAL],H3,0.9939,
+QRealFTest,0.04,tables/night/test_rows.csv,line 2 [point=+0;group=ALL47;row=REAL],F3,0.0408,
+QRealDTest,4.08,tables/night/test_rows.csv,line 2 [point=+0;group=ALL47;row=REAL],dprime,4.0772,
+QRealDTestLo,3.64,tables/night/test_rows.csv,line 2 [point=+0;group=ALL47;row=REAL],d_lo,3.6394,
+QRealDTestHi,4.70,tables/night/test_rows.csv,line 2 [point=+0;group=ALL47;row=REAL],d_hi,4.6986,
+QRealDTestCI,"4.08 [3.64, 4.70]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QRealRowTest,"0.99 & 0.04 & 4.08 [3.64, 4.70]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QRealLongHTest,0.99,tables/night/test_rows.csv,line 37 [point=+2;group=ALL47;row=REAL],H3,0.9939,
+QRealLongFTest,0.04,tables/night/test_rows.csv,line 37 [point=+2;group=ALL47;row=REAL],F3,0.0408,
+QRealLongDTest,4.08,tables/night/test_rows.csv,line 37 [point=+2;group=ALL47;row=REAL],dprime,4.0772,
+QRealLongDTestLo,3.64,tables/night/test_rows.csv,line 37 [point=+2;group=ALL47;row=REAL],d_lo,3.6394,
+QRealLongDTestHi,4.70,tables/night/test_rows.csv,line 37 [point=+2;group=ALL47;row=REAL],d_hi,4.6986,
+QRealLongDTestCI,"4.08 [3.64, 4.70]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QRealLongRowTest,"0.99 & 0.04 & 4.08 [3.64, 4.70]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QBaseHDev,0.10,tables/postfix/R1_which_objects_fall.csv,line 5 [point=+0;group=ALL126;row=BASE],H3,0.1036,
+QBaseFDev,0.10,tables/postfix/R1_which_objects_fall.csv,line 5 [point=+0;group=ALL126;row=BASE],F3,0.0981,
+QBaseDDev,0.03,tables/postfix/R1_which_objects_fall.csv,line 5 [point=+0;group=ALL126;row=BASE],dprime,0.0326,
+QBaseDDevLo,\ensuremath{-}0.11,tables/postfix/R1_which_objects_fall.csv,line 5 [point=+0;group=ALL126;row=BASE],d_lo,-0.1063,
+QBaseDDevHi,0.17,tables/postfix/R1_which_objects_fall.csv,line 5 [point=+0;group=ALL126;row=BASE],d_hi,0.1653,
+QBaseDDevCI,"0.03 [\ensuremath{-}0.11, 0.17]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QBaseRowDev,"0.10 & 0.10 & 0.03 [\ensuremath{-}0.11, 0.17]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QBaseLongHDev,0.31,tables/postfix/R1_which_objects_fall.csv,line 38 [point=+2;group=ALL126;row=BASE],H3,0.3058,
+QBaseLongFDev,0.16,tables/postfix/R1_which_objects_fall.csv,line 38 [point=+2;group=ALL126;row=BASE],F3,0.1634,
+QBaseLongDDev,0.47,tables/postfix/R1_which_objects_fall.csv,line 38 [point=+2;group=ALL126;row=BASE],dprime,0.4719,
+QBaseLongDDevLo,0.35,tables/postfix/R1_which_objects_fall.csv,line 38 [point=+2;group=ALL126;row=BASE],d_lo,0.3455,
+QBaseLongDDevHi,0.60,tables/postfix/R1_which_objects_fall.csv,line 38 [point=+2;group=ALL126;row=BASE],d_hi,0.6026,
+QBaseLongDDevCI,"0.47 [0.35, 0.60]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QBaseLongRowDev,"0.31 & 0.16 & 0.47 [0.35, 0.60]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QBaseHTest,0.14,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],H3,0.1362,
+QBaseFTest,0.13,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],F3,0.1344,
+QBaseDTest,0.01,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],dprime,0.0099,
+QBaseDTestLo,\ensuremath{-}0.17,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],d_lo,-0.1726,
+QBaseDTestHi,0.20,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],d_hi,0.1984,
+QBaseDTestCI,"0.01 [\ensuremath{-}0.17, 0.20]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QBaseRowTest,"0.14 & 0.13 & 0.01 [\ensuremath{-}0.17, 0.20]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QBaseLongHTest,0.30,tables/night/test_rows.csv,line 40 [point=+2;group=ALL47;row=BASE],H3,0.2988,
+QBaseLongFTest,0.15,tables/night/test_rows.csv,line 40 [point=+2;group=ALL47;row=BASE],F3,0.1497,
+QBaseLongDTest,0.51,tables/night/test_rows.csv,line 40 [point=+2;group=ALL47;row=BASE],dprime,0.5059,
+QBaseLongDTestLo,0.33,tables/night/test_rows.csv,line 40 [point=+2;group=ALL47;row=BASE],d_lo,0.3337,
+QBaseLongDTestHi,0.68,tables/night/test_rows.csv,line 40 [point=+2;group=ALL47;row=BASE],d_hi,0.6768,
+QBaseLongDTestCI,"0.51 [0.33, 0.68]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QBaseLongRowTest,"0.30 & 0.15 & 0.51 [0.33, 0.68]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QTunedHDev,0.30,tables/postfix/R1_which_objects_fall.csv,line 7 [point=+0;group=ALL126;row=LORA_D],H3,0.2982,
+QTunedFDev,0.31,tables/postfix/R1_which_objects_fall.csv,line 7 [point=+0;group=ALL126;row=LORA_D],F3,0.3125,
+QTunedDDev,\ensuremath{-}0.04,tables/postfix/R1_which_objects_fall.csv,line 7 [point=+0;group=ALL126;row=LORA_D],dprime,-0.0401,
+QTunedDDevLo,\ensuremath{-}0.16,tables/postfix/R1_which_objects_fall.csv,line 7 [point=+0;group=ALL126;row=LORA_D],d_lo,-0.1618,
+QTunedDDevHi,0.08,tables/postfix/R1_which_objects_fall.csv,line 7 [point=+0;group=ALL126;row=LORA_D],d_hi,0.0831,
+QTunedDDevCI,"\ensuremath{-}0.04 [\ensuremath{-}0.16, 0.08]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QTunedRowDev,"0.30 & 0.31 & \ensuremath{-}0.04 [\ensuremath{-}0.16, 0.08]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QTunedLongHDev,0.54,tables/postfix/R1_which_objects_fall.csv,line 40 [point=+2;group=ALL126;row=LORA_D],H3,0.5372,
+QTunedLongFDev,0.33,tables/postfix/R1_which_objects_fall.csv,line 40 [point=+2;group=ALL126;row=LORA_D],F3,0.3344,
+QTunedLongDDev,0.52,tables/postfix/R1_which_objects_fall.csv,line 40 [point=+2;group=ALL126;row=LORA_D],dprime,0.5201,
+QTunedLongDDevLo,0.39,tables/postfix/R1_which_objects_fall.csv,line 40 [point=+2;group=ALL126;row=LORA_D],d_lo,0.3909,
+QTunedLongDDevHi,0.65,tables/postfix/R1_which_objects_fall.csv,line 40 [point=+2;group=ALL126;row=LORA_D],d_hi,0.6516,
+QTunedLongDDevCI,"0.52 [0.39, 0.65]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QTunedLongRowDev,"0.54 & 0.33 & 0.52 [0.39, 0.65]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QTunedHTest,0.39,tables/night/test_rows.csv,line 7 [point=+0;group=ALL47;row=LORA_D],H3,0.3902,
+QTunedFTest,0.32,tables/night/test_rows.csv,line 7 [point=+0;group=ALL47;row=LORA_D],F3,0.3163,
+QTunedDTest,0.20,tables/night/test_rows.csv,line 7 [point=+0;group=ALL47;row=LORA_D],dprime,0.1984,
+QTunedDTestLo,\ensuremath{-}0.10,tables/night/test_rows.csv,line 7 [point=+0;group=ALL47;row=LORA_D],d_lo,-0.0994,
+QTunedDTestHi,0.51,tables/night/test_rows.csv,line 7 [point=+0;group=ALL47;row=LORA_D],d_hi,0.5050,
+QTunedDTestCI,"0.20 [\ensuremath{-}0.10, 0.51]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QTunedRowTest,"0.39 & 0.32 & 0.20 [\ensuremath{-}0.10, 0.51]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QTunedLongHTest,0.48,tables/night/test_rows.csv,line 42 [point=+2;group=ALL47;row=LORA_D],H3,0.4817,
+QTunedLongFTest,0.28,tables/night/test_rows.csv,line 42 [point=+2;group=ALL47;row=LORA_D],F3,0.2806,
+QTunedLongDTest,0.53,tables/night/test_rows.csv,line 42 [point=+2;group=ALL47;row=LORA_D],dprime,0.5321,
+QTunedLongDTestLo,0.20,tables/night/test_rows.csv,line 42 [point=+2;group=ALL47;row=LORA_D],d_lo,0.2042,
+QTunedLongDTestHi,0.86,tables/night/test_rows.csv,line 42 [point=+2;group=ALL47;row=LORA_D],d_hi,0.8644,
+QTunedLongDTestCI,"0.53 [0.20, 0.86]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QTunedLongRowTest,"0.48 & 0.28 & 0.53 [0.20, 0.86]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QBigHDev,0.67,tables/postfix/R1_which_objects_fall.csv,line 12 [point=+0;group=ALL126;row=VACE14B],H3,0.6679,
+QBigFDev,0.74,tables/postfix/R1_which_objects_fall.csv,line 12 [point=+0;group=ALL126;row=VACE14B],F3,0.7418,
+QBigDDev,\ensuremath{-}0.21,tables/postfix/R1_which_objects_fall.csv,line 12 [point=+0;group=ALL126;row=VACE14B],dprime,-0.2146,
+QBigDDevLo,\ensuremath{-}0.35,tables/postfix/R1_which_objects_fall.csv,line 12 [point=+0;group=ALL126;row=VACE14B],d_lo,-0.3470,
+QBigDDevHi,\ensuremath{-}0.08,tables/postfix/R1_which_objects_fall.csv,line 12 [point=+0;group=ALL126;row=VACE14B],d_hi,-0.0756,
+QBigDDevCI,"\ensuremath{-}0.21 [\ensuremath{-}0.35, \ensuremath{-}0.08]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QBigRowDev,"0.67 & 0.74 & \ensuremath{-}0.21 [\ensuremath{-}0.35, \ensuremath{-}0.08]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QBigLongHDev,0.72,tables/postfix/R1_which_objects_fall.csv,line 45 [point=+2;group=ALL126;row=VACE14B],H3,0.7243,
+QBigLongFDev,0.60,tables/postfix/R1_which_objects_fall.csv,line 45 [point=+2;group=ALL126;row=VACE14B],F3,0.5970,
+QBigLongDDev,0.35,tables/postfix/R1_which_objects_fall.csv,line 45 [point=+2;group=ALL126;row=VACE14B],dprime,0.3487,
+QBigLongDDevLo,0.16,tables/postfix/R1_which_objects_fall.csv,line 45 [point=+2;group=ALL126;row=VACE14B],d_lo,0.1595,
+QBigLongDDevHi,0.54,tables/postfix/R1_which_objects_fall.csv,line 45 [point=+2;group=ALL126;row=VACE14B],d_hi,0.5399,
+QBigLongDDevCI,"0.35 [0.16, 0.54]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QBigLongRowDev,"0.72 & 0.60 & 0.35 [0.16, 0.54]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QBigHTest,0.62,tables/night/test_rows.csv,line 10 [point=+0;group=ALL47;row=VACE14B],H3,0.6220,
+QBigFTest,0.64,tables/night/test_rows.csv,line 10 [point=+0;group=ALL47;row=VACE14B],F3,0.6378,
+QBigDTest,\ensuremath{-}0.04,tables/night/test_rows.csv,line 10 [point=+0;group=ALL47;row=VACE14B],dprime,-0.0419,
+QBigDTestLo,\ensuremath{-}0.30,tables/night/test_rows.csv,line 10 [point=+0;group=ALL47;row=VACE14B],d_lo,-0.3044,
+QBigDTestHi,0.22,tables/night/test_rows.csv,line 10 [point=+0;group=ALL47;row=VACE14B],d_hi,0.2242,
+QBigDTestCI,"\ensuremath{-}0.04 [\ensuremath{-}0.30, 0.22]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QBigRowTest,"0.62 & 0.64 & \ensuremath{-}0.04 [\ensuremath{-}0.30, 0.22]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QBigLongHTest,0.79,tables/night/test_rows.csv,line 45 [point=+2;group=ALL47;row=VACE14B],H3,0.7866,
+QBigLongFTest,0.60,tables/night/test_rows.csv,line 45 [point=+2;group=ALL47;row=VACE14B],F3,0.5969,
+QBigLongDTest,0.54,tables/night/test_rows.csv,line 45 [point=+2;group=ALL47;row=VACE14B],dprime,0.5445,
+QBigLongDTestLo,0.24,tables/night/test_rows.csv,line 45 [point=+2;group=ALL47;row=VACE14B],d_lo,0.2428,
+QBigLongDTestHi,0.85,tables/night/test_rows.csv,line 45 [point=+2;group=ALL47;row=VACE14B],d_hi,0.8535,
+QBigLongDTestCI,"0.54 [0.24, 0.85]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QBigLongRowTest,"0.79 & 0.60 & 0.54 [0.24, 0.85]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QLtxHDev,0.03,tables/postfix/R1_which_objects_fall.csv,line 14 [point=+0;group=ALL126;row=LTXV4],H3,0.0251,
+QLtxFDev,0.02,tables/postfix/R1_which_objects_fall.csv,line 14 [point=+0;group=ALL126;row=LTXV4],F3,0.0177,
+QLtxDDev,0.15,tables/postfix/R1_which_objects_fall.csv,line 14 [point=+0;group=ALL126;row=LTXV4],dprime,0.1474,
+QLtxDDevLo,\ensuremath{-}0.08,tables/postfix/R1_which_objects_fall.csv,line 14 [point=+0;group=ALL126;row=LTXV4],d_lo,-0.0798,
+QLtxDDevHi,0.34,tables/postfix/R1_which_objects_fall.csv,line 14 [point=+0;group=ALL126;row=LTXV4],d_hi,0.3430,
+QLtxDDevCI,"0.15 [\ensuremath{-}0.08, 0.34]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QLtxRowDev,"0.03 & 0.02 & 0.15 [\ensuremath{-}0.08, 0.34]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QLtxLongHDev,0.43,tables/postfix/R1_which_objects_fall.csv,line 47 [point=+2;group=ALL126;row=LTXV4],H3,0.4342,
+QLtxLongFDev,0.10,tables/postfix/R1_which_objects_fall.csv,line 47 [point=+2;group=ALL126;row=LTXV4],F3,0.1028,
+QLtxLongDDev,1.10,tables/postfix/R1_which_objects_fall.csv,line 47 [point=+2;group=ALL126;row=LTXV4],dprime,1.0969,
+QLtxLongDDevLo,0.97,tables/postfix/R1_which_objects_fall.csv,line 47 [point=+2;group=ALL126;row=LTXV4],d_lo,0.9732,
+QLtxLongDDevHi,1.23,tables/postfix/R1_which_objects_fall.csv,line 47 [point=+2;group=ALL126;row=LTXV4],d_hi,1.2303,
+QLtxLongDDevCI,"1.10 [0.97, 1.23]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QLtxLongRowDev,"0.43 & 0.10 & 1.10 [0.97, 1.23]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QLtxHTest,0.02,tables/night/test_rows.csv,line 12 [point=+0;group=ALL47;row=LTXV4],H3,0.0168,
+QLtxFTest,0.01,tables/night/test_rows.csv,line 12 [point=+0;group=ALL47;row=LTXV4],F3,0.0140,
+QLtxDTest,0.07,tables/night/test_rows.csv,line 12 [point=+0;group=ALL47;row=LTXV4],dprime,0.0721,
+QLtxDTestLo,\ensuremath{-}0.36,tables/night/test_rows.csv,line 12 [point=+0;group=ALL47;row=LTXV4],d_lo,-0.3568,
+QLtxDTestHi,0.40,tables/night/test_rows.csv,line 12 [point=+0;group=ALL47;row=LTXV4],d_hi,0.4016,
+QLtxDTestCI,"0.07 [\ensuremath{-}0.36, 0.40]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QLtxRowTest,"0.02 & 0.01 & 0.07 [\ensuremath{-}0.36, 0.40]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QLtxLongHTest,0.50,tables/night/test_rows.csv,line 47 [point=+2;group=ALL47;row=LTXV4],H3,0.4985,
+QLtxLongFTest,0.15,tables/night/test_rows.csv,line 47 [point=+2;group=ALL47;row=LTXV4],F3,0.1505,
+QLtxLongDTest,1.02,tables/night/test_rows.csv,line 47 [point=+2;group=ALL47;row=LTXV4],dprime,1.0229,
+QLtxLongDTestLo,0.82,tables/night/test_rows.csv,line 47 [point=+2;group=ALL47;row=LTXV4],d_lo,0.8185,
+QLtxLongDTestHi,1.25,tables/night/test_rows.csv,line 47 [point=+2;group=ALL47;row=LTXV4],d_hi,1.2451,
+QLtxLongDTestCI,"1.02 [0.82, 1.25]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QLtxLongRowTest,"0.50 & 0.15 & 1.02 [0.82, 1.25]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QCopyHDev,0.00,tables/postfix/R1_which_objects_fall.csv,line 4 [point=+0;group=ALL126;row=FROZEN_VIDEO],H3,0.0000,
+QCopyFDev,0.00,tables/postfix/R1_which_objects_fall.csv,line 4 [point=+0;group=ALL126;row=FROZEN_VIDEO],F3,0.0000,
+QCopyDDev,0.12,tables/postfix/R1_which_objects_fall.csv,line 4 [point=+0;group=ALL126;row=FROZEN_VIDEO],dprime,0.1250,
+QCopyDDevLo,0.08,tables/postfix/R1_which_objects_fall.csv,line 4 [point=+0;group=ALL126;row=FROZEN_VIDEO],d_lo,0.0780,
+QCopyDDevHi,0.17,tables/postfix/R1_which_objects_fall.csv,line 4 [point=+0;group=ALL126;row=FROZEN_VIDEO],d_hi,0.1716,
+QCopyDDevCI,"0.12 [0.08, 0.17]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QCopyRowDev,"0.00 & 0.00 & 0.12 [0.08, 0.17]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QCopyLongHDev,0.36,tables/postfix/R1_which_objects_fall.csv,line 37 [point=+2;group=ALL126;row=FROZEN_VIDEO],H3,0.3609,
+QCopyLongFDev,0.00,tables/postfix/R1_which_objects_fall.csv,line 37 [point=+2;group=ALL126;row=FROZEN_VIDEO],F3,0.0000,
+QCopyLongDDev,2.79,tables/postfix/R1_which_objects_fall.csv,line 37 [point=+2;group=ALL126;row=FROZEN_VIDEO],dprime,2.7932,
+QCopyLongDDevLo,2.67,tables/postfix/R1_which_objects_fall.csv,line 37 [point=+2;group=ALL126;row=FROZEN_VIDEO],d_lo,2.6657,
+QCopyLongDDevHi,2.92,tables/postfix/R1_which_objects_fall.csv,line 37 [point=+2;group=ALL126;row=FROZEN_VIDEO],d_hi,2.9153,
+QCopyLongDDevCI,"2.79 [2.67, 2.92]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QCopyLongRowDev,"0.36 & 0.00 & 2.79 [2.67, 2.92]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QCopyHTest,0.00,tables/night/test_rows.csv,line 4 [point=+0;group=ALL47;row=FROZEN_VIDEO],H3,0.0000,
+QCopyFTest,0.00,tables/night/test_rows.csv,line 4 [point=+0;group=ALL47;row=FROZEN_VIDEO],F3,0.0000,
+QCopyDTest,0.06,tables/night/test_rows.csv,line 4 [point=+0;group=ALL47;row=FROZEN_VIDEO],dprime,0.0577,
+QCopyDTestLo,\ensuremath{-}0.01,tables/night/test_rows.csv,line 4 [point=+0;group=ALL47;row=FROZEN_VIDEO],d_lo,-0.0137,
+QCopyDTestHi,0.12,tables/night/test_rows.csv,line 4 [point=+0;group=ALL47;row=FROZEN_VIDEO],d_hi,0.1230,
+QCopyDTestCI,"0.06 [\ensuremath{-}0.01, 0.12]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QCopyRowTest,"0.00 & 0.00 & 0.06 [\ensuremath{-}0.01, 0.12]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QCopyLongHTest,0.41,tables/night/test_rows.csv,line 39 [point=+2;group=ALL47;row=FROZEN_VIDEO],H3,0.4085,
+QCopyLongFTest,0.00,tables/night/test_rows.csv,line 39 [point=+2;group=ALL47;row=FROZEN_VIDEO],F3,0.0000,
+QCopyLongDTest,2.57,tables/night/test_rows.csv,line 39 [point=+2;group=ALL47;row=FROZEN_VIDEO],dprime,2.5723,
+QCopyLongDTestLo,2.35,tables/night/test_rows.csv,line 39 [point=+2;group=ALL47;row=FROZEN_VIDEO],d_lo,2.3486,
+QCopyLongDTestHi,2.78,tables/night/test_rows.csv,line 39 [point=+2;group=ALL47;row=FROZEN_VIDEO],d_hi,2.7787,
+QCopyLongDTestCI,"2.57 [2.35, 2.78]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QCopyLongRowTest,"0.41 & 0.00 & 2.57 [2.35, 2.78]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QPhysHDev,0.48,tables/postfix/R1_which_objects_fall.csv,line 11 [point=+0;group=ALL126;row=NAIVE],H3,0.4837,
+QPhysFDev,0.26,tables/postfix/R1_which_objects_fall.csv,line 11 [point=+0;group=ALL126;row=NAIVE],F3,0.2648,
+QPhysDDev,0.59,tables/postfix/R1_which_objects_fall.csv,line 11 [point=+0;group=ALL126;row=NAIVE],dprime,0.5867,
+QPhysDDevLo,0.39,tables/postfix/R1_which_objects_fall.csv,line 11 [point=+0;group=ALL126;row=NAIVE],d_lo,0.3895,
+QPhysDDevHi,0.78,tables/postfix/R1_which_objects_fall.csv,line 11 [point=+0;group=ALL126;row=NAIVE],d_hi,0.7843,
+QPhysDDevCI,"0.59 [0.39, 0.78]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QPhysRowDev,"0.48 & 0.26 & 0.59 [0.39, 0.78]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QPhysLongHDev,0.73,tables/postfix/R1_which_objects_fall.csv,line 44 [point=+2;group=ALL126;row=NAIVE],H3,0.7293,
+QPhysLongFDev,0.22,tables/postfix/R1_which_objects_fall.csv,line 44 [point=+2;group=ALL126;row=NAIVE],F3,0.2220,
+QPhysLongDDev,1.37,tables/postfix/R1_which_objects_fall.csv,line 44 [point=+2;group=ALL126;row=NAIVE],dprime,1.3728,
+QPhysLongDDevLo,1.19,tables/postfix/R1_which_objects_fall.csv,line 44 [point=+2;group=ALL126;row=NAIVE],d_lo,1.1933,
+QPhysLongDDevHi,1.57,tables/postfix/R1_which_objects_fall.csv,line 44 [point=+2;group=ALL126;row=NAIVE],d_hi,1.5723,
+QPhysLongDDevCI,"1.37 [1.19, 1.57]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QPhysLongRowDev,"0.73 & 0.22 & 1.37 [1.19, 1.57]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QPhysHTest,0.50,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],H3,0.5000,
+QPhysFTest,0.28,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],F3,0.2806,
+QPhysDTest,0.58,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],dprime,0.5777,
+QPhysDTestLo,0.27,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],d_lo,0.2729,
+QPhysDTestHi,0.89,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],d_hi,0.8856,
+QPhysDTestCI,"0.58 [0.27, 0.89]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QPhysRowTest,"0.50 & 0.28 & 0.58 [0.27, 0.89]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QPhysLongHTest,0.77,tables/night/test_rows.csv,line 44 [point=+2;group=ALL47;row=NAIVE],H3,0.7744,
+QPhysLongFTest,0.26,tables/night/test_rows.csv,line 44 [point=+2;group=ALL47;row=NAIVE],F3,0.2551,
+QPhysLongDTest,1.40,tables/night/test_rows.csv,line 44 [point=+2;group=ALL47;row=NAIVE],dprime,1.4025,
+QPhysLongDTestLo,1.07,tables/night/test_rows.csv,line 44 [point=+2;group=ALL47;row=NAIVE],d_lo,1.0741,
+QPhysLongDTestHi,1.78,tables/night/test_rows.csv,line 44 [point=+2;group=ALL47;row=NAIVE],d_hi,1.7765,
+QPhysLongDTestCI,"1.40 [1.07, 1.78]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QPhysLongRowTest,"0.77 & 0.26 & 1.40 [1.07, 1.78]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QOursHDev,0.60,tables/postfix/R1_which_objects_fall.csv,line 3 [point=+0;group=ALL126;row=METHOD],H3,0.5990,
+QOursFDev,0.18,tables/postfix/R1_which_objects_fall.csv,line 3 [point=+0;group=ALL126;row=METHOD],F3,0.1826,
+QOursDDev,1.15,tables/postfix/R1_which_objects_fall.csv,line 3 [point=+0;group=ALL126;row=METHOD],dprime,1.1538,
+QOursDDevLo,0.97,tables/postfix/R1_which_objects_fall.csv,line 3 [point=+0;group=ALL126;row=METHOD],d_lo,0.9736,
+QOursDDevHi,1.34,tables/postfix/R1_which_objects_fall.csv,line 3 [point=+0;group=ALL126;row=METHOD],d_hi,1.3438,
+QOursDDevCI,"1.15 [0.97, 1.34]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QOursRowDev,"0.60 & 0.18 & 1.15 [0.97, 1.34]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QOursLongHDev,0.77,tables/postfix/R1_which_objects_fall.csv,line 36 [point=+2;group=ALL126;row=METHOD],H3,0.7669,
+QOursLongFDev,0.16,tables/postfix/R1_which_objects_fall.csv,line 36 [point=+2;group=ALL126;row=METHOD],F3,0.1562,
+QOursLongDDev,1.73,tables/postfix/R1_which_objects_fall.csv,line 36 [point=+2;group=ALL126;row=METHOD],dprime,1.7342,
+QOursLongDDevLo,1.57,tables/postfix/R1_which_objects_fall.csv,line 36 [point=+2;group=ALL126;row=METHOD],d_lo,1.5698,
+QOursLongDDevHi,1.92,tables/postfix/R1_which_objects_fall.csv,line 36 [point=+2;group=ALL126;row=METHOD],d_hi,1.9177,
+QOursLongDDevCI,"1.73 [1.57, 1.92]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QOursLongRowDev,"0.77 & 0.16 & 1.73 [1.57, 1.92]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QOursHTest,0.65,tables/night/test_rows.csv,line 3 [point=+0;group=ALL47;row=METHOD],H3,0.6463,
+QOursFTest,0.23,tables/night/test_rows.csv,line 3 [point=+0;group=ALL47;row=METHOD],F3,0.2296,
+QOursDTest,1.11,tables/night/test_rows.csv,line 3 [point=+0;group=ALL47;row=METHOD],dprime,1.1088,
+QOursDTestLo,0.81,tables/night/test_rows.csv,line 3 [point=+0;group=ALL47;row=METHOD],d_lo,0.8149,
+QOursDTestHi,1.42,tables/night/test_rows.csv,line 3 [point=+0;group=ALL47;row=METHOD],d_hi,1.4229,
+QOursDTestCI,"1.11 [0.81, 1.42]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QOursRowTest,"0.65 & 0.23 & 1.11 [0.81, 1.42]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QOursLongHTest,0.82,tables/night/test_rows.csv,line 38 [point=+2;group=ALL47;row=METHOD],H3,0.8232,
+QOursLongFTest,0.24,tables/night/test_rows.csv,line 38 [point=+2;group=ALL47;row=METHOD],F3,0.2449,
+QOursLongDTest,1.61,tables/night/test_rows.csv,line 38 [point=+2;group=ALL47;row=METHOD],dprime,1.6065,
+QOursLongDTestLo,1.35,tables/night/test_rows.csv,line 38 [point=+2;group=ALL47;row=METHOD],d_lo,1.3529,
+QOursLongDTestHi,1.90,tables/night/test_rows.csv,line 38 [point=+2;group=ALL47;row=METHOD],d_hi,1.8970,
+QOursLongDTestCI,"1.61 [1.35, 1.90]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QOursLongRowTest,"0.82 & 0.24 & 1.61 [1.35, 1.90]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QPromptOneHDev,0.81,tables/postfix/R1_which_objects_fall.csv,line 8 [point=+0;group=ALL126;row=P1],H3,0.8145,
+QPromptOneFDev,0.82,tables/postfix/R1_which_objects_fall.csv,line 8 [point=+0;group=ALL126;row=P1],F3,0.8224,
+QPromptOneDDev,\ensuremath{-}0.03,tables/postfix/R1_which_objects_fall.csv,line 8 [point=+0;group=ALL126;row=P1],dprime,-0.0306,
+QPromptOneDDevLo,\ensuremath{-}0.23,tables/postfix/R1_which_objects_fall.csv,line 8 [point=+0;group=ALL126;row=P1],d_lo,-0.2328,
+QPromptOneDDevHi,0.17,tables/postfix/R1_which_objects_fall.csv,line 8 [point=+0;group=ALL126;row=P1],d_hi,0.1710,
+QPromptOneDDevCI,"\ensuremath{-}0.03 [\ensuremath{-}0.23, 0.17]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QPromptOneRowDev,"0.81 & 0.82 & \ensuremath{-}0.03 [\ensuremath{-}0.23, 0.17]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QPromptOneLongHDev,0.83,tables/postfix/R1_which_objects_fall.csv,line 41 [point=+2;group=ALL126;row=P1],H3,0.8321,
+QPromptOneLongFDev,0.79,tables/postfix/R1_which_objects_fall.csv,line 41 [point=+2;group=ALL126;row=P1],F3,0.7928,
+QPromptOneLongDDev,0.14,tables/postfix/R1_which_objects_fall.csv,line 41 [point=+2;group=ALL126;row=P1],dprime,0.1448,
+QPromptOneLongDDevLo,\ensuremath{-}0.06,tables/postfix/R1_which_objects_fall.csv,line 41 [point=+2;group=ALL126;row=P1],d_lo,-0.0614,
+QPromptOneLongDDevHi,0.35,tables/postfix/R1_which_objects_fall.csv,line 41 [point=+2;group=ALL126;row=P1],d_hi,0.3514,
+QPromptOneLongDDevCI,"0.14 [\ensuremath{-}0.06, 0.35]",tables/postfix/R1_which_objects_fall.csv,see parts,"dprime,d_lo,d_hi",,combined
+QPromptOneLongRowDev,"0.83 & 0.79 & 0.14 [\ensuremath{-}0.06, 0.35]",tables/postfix/R1_which_objects_fall.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QPromptOneHTest,0.75,tables/night/test_rows.csv,line 8 [point=+0;group=ALL47;row=P1],H3,0.7500,
+QPromptOneFTest,0.81,tables/night/test_rows.csv,line 8 [point=+0;group=ALL47;row=P1],F3,0.8061,
+QPromptOneDTest,\ensuremath{-}0.19,tables/night/test_rows.csv,line 8 [point=+0;group=ALL47;row=P1],dprime,-0.1883,
+QPromptOneDTestLo,\ensuremath{-}0.46,tables/night/test_rows.csv,line 8 [point=+0;group=ALL47;row=P1],d_lo,-0.4558,
+QPromptOneDTestHi,0.05,tables/night/test_rows.csv,line 8 [point=+0;group=ALL47;row=P1],d_hi,0.0482,
+QPromptOneDTestCI,"\ensuremath{-}0.19 [\ensuremath{-}0.46, 0.05]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QPromptOneRowTest,"0.75 & 0.81 & \ensuremath{-}0.19 [\ensuremath{-}0.46, 0.05]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QPromptOneLongHTest,0.77,tables/night/test_rows.csv,line 43 [point=+2;group=ALL47;row=P1],H3,0.7744,
+QPromptOneLongFTest,0.76,tables/night/test_rows.csv,line 43 [point=+2;group=ALL47;row=P1],F3,0.7602,
+QPromptOneLongDTest,0.05,tables/night/test_rows.csv,line 43 [point=+2;group=ALL47;row=P1],dprime,0.0451,
+QPromptOneLongDTestLo,\ensuremath{-}0.27,tables/night/test_rows.csv,line 43 [point=+2;group=ALL47;row=P1],d_lo,-0.2660,
+QPromptOneLongDTestHi,0.38,tables/night/test_rows.csv,line 43 [point=+2;group=ALL47;row=P1],d_hi,0.3770,
+QPromptOneLongDTestCI,"0.05 [\ensuremath{-}0.27, 0.38]",tables/night/test_rows.csv,see parts,"dprime,d_lo,d_hi",,combined
+QPromptOneLongRowTest,"0.77 & 0.76 & 0.05 [\ensuremath{-}0.27, 0.38]",tables/night/test_rows.csv,see parts,"H3,F3,dprime,d_lo,d_hi",,"table cells H & F & d [lo, hi]"
+QPromptHMin,0.70,tables/postfix/R1_which_objects_fall.csv,line 10 [point=+0;group=ALL126;row=P3] (min of P1-P3),H3,0.7043,
+QPromptHMax,0.81,tables/postfix/R1_which_objects_fall.csv,line 8 [point=+0;group=ALL126;row=P1] (max of P1-P3),H3,0.8145,
+QPromptHRange,0.70 to 0.81,tables/postfix/R1_which_objects_fall.csv,P1-P3,H3,,range
+QPromptFMin,0.67,tables/postfix/R1_which_objects_fall.csv,line 10 [point=+0;group=ALL126;row=P3] (min of P1-P3),F3,0.6678,
+QPromptFMax,0.82,tables/postfix/R1_which_objects_fall.csv,line 8 [point=+0;group=ALL126;row=P1] (max of P1-P3),F3,0.8224,
+QPromptFRange,0.67 to 0.82,tables/postfix/R1_which_objects_fall.csv,P1-P3,F3,,range
+QPromptDMin,\ensuremath{-}0.06,tables/postfix/R1_which_objects_fall.csv,line 9 [point=+0;group=ALL126;row=P2] (min of P1-P3),dprime,-0.0606,
+QPromptDMax,0.10,tables/postfix/R1_which_objects_fall.csv,line 10 [point=+0;group=ALL126;row=P3] (max of P1-P3),dprime,0.1022,
+QPromptDRange,\ensuremath{-}0.06 to 0.10,tables/postfix/R1_which_objects_fall.csv,P1-P3,dprime,,range
+QPromptLongHMin,0.73,tables/postfix/R1_which_objects_fall.csv,line 43 [point=+2;group=ALL126;row=P3] (min of P1-P3),H3,0.7318,
+QPromptLongHMax,0.83,tables/postfix/R1_which_objects_fall.csv,line 41 [point=+2;group=ALL126;row=P1] (max of P1-P3),H3,0.8321,
+QPromptLongHRange,0.73 to 0.83,tables/postfix/R1_which_objects_fall.csv,P1-P3,H3,,range
+QPromptLongFMin,0.67,tables/postfix/R1_which_objects_fall.csv,line 43 [point=+2;group=ALL126;row=P3] (min of P1-P3),F3,0.6678,
+QPromptLongFMax,0.79,tables/postfix/R1_which_objects_fall.csv,line 41 [point=+2;group=ALL126;row=P1] (max of P1-P3),F3,0.7928,
+QPromptLongFRange,0.67 to 0.79,tables/postfix/R1_which_objects_fall.csv,P1-P3,F3,,range
+QPromptLongDMin,0.14,tables/postfix/R1_which_objects_fall.csv,line 41 [point=+2;group=ALL126;row=P1] (min of P1-P3),dprime,0.1448,
+QPromptLongDMax,0.18,tables/postfix/R1_which_objects_fall.csv,line 43 [point=+2;group=ALL126;row=P3] (max of P1-P3),dprime,0.1836,
+QPromptLongDRange,0.14 to 0.18,tables/postfix/R1_which_objects_fall.csv,P1-P3,dprime,,range
+QCogDDev,0.01,tables/postfix/R1_which_objects_fall.csv,line 18 [point=+0;group=SUB_COGVX5BI2V;row=COGVX5BI2V],dprime,0.0135,
+QCogRecDev,63,tables/postfix/R1_which_objects_fall.csv,line 18 [point=+0;group=SUB_COGVX5BI2V;row=COGVX5BI2V],n_rec,63,
+QWanDDev,\ensuremath{-}0.18,tables/postfix/R1_which_objects_fall.csv,line 22 [point=+0;group=SUB_WANI2V14B;row=WANI2V14B],dprime,-0.1762,
+QWanRecDev,32,tables/postfix/R1_which_objects_fall.csv,line 22 [point=+0;group=SUB_WANI2V14B;row=WANI2V14B],n_rec,32,
+QCogDTest,0.37,tables/night/test_rows.csv,line 16 [point=+0;group=SUB_COGVX5BI2V;row=COGVX5BI2V],dprime,0.3703,
+QCogRecTest,24,tables/night/test_rows.csv,line 16 [point=+0;group=SUB_COGVX5BI2V;row=COGVX5BI2V],n_rec,24,
+QOursMinusBaseDDev,\ensuremath{+}1.12,tables/postfix/R1_which_objects_fall.csv,line 5 [point=+0;group=ALL126;row=BASE],M_minus_row_dd,1.1212,
+QOursMinusBaseDDevLo,0.90,tables/postfix/R1_which_objects_fall.csv,line 5 [point=+0;group=ALL126;row=BASE],dd_lo,0.8964,
+QOursMinusBaseDDevHi,1.36,tables/postfix/R1_which_objects_fall.csv,line 5 [point=+0;group=ALL126;row=BASE],dd_hi,1.3591,
+QOursMinusBaseDDevCI,"\ensuremath{+}1.12 [0.90, 1.36]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusBaseDDev, QOursMinusBaseDDevLo, QOursMinusBaseDDevHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusBaseFDev,\ensuremath{+}0.08,tables/postfix/R1_which_objects_fall.csv,line 5 [point=+0;group=ALL126;row=BASE],M_minus_row_dF3,0.0844,
+QOursMinusBaseFDevLo,0.04,tables/postfix/R1_which_objects_fall.csv,line 5 [point=+0;group=ALL126;row=BASE],dF3_lo,0.0440,
+QOursMinusBaseFDevHi,0.13,tables/postfix/R1_which_objects_fall.csv,line 5 [point=+0;group=ALL126;row=BASE],dF3_hi,0.1289,
+QOursMinusBaseFDevCI,"\ensuremath{+}0.08 [0.04, 0.13]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusBaseFDev, QOursMinusBaseFDevLo, QOursMinusBaseFDevHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusBaseLongDDev,\ensuremath{+}1.26,tables/postfix/R1_which_objects_fall.csv,line 38 [point=+2;group=ALL126;row=BASE],M_minus_row_dd,1.2623,
+QOursMinusBaseLongDDevLo,1.07,tables/postfix/R1_which_objects_fall.csv,line 38 [point=+2;group=ALL126;row=BASE],dd_lo,1.0742,
+QOursMinusBaseLongDDevHi,1.46,tables/postfix/R1_which_objects_fall.csv,line 38 [point=+2;group=ALL126;row=BASE],dd_hi,1.4604,
+QOursMinusBaseLongDDevCI,"\ensuremath{+}1.26 [1.07, 1.46]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusBaseLongDDev, QOursMinusBaseLongDDevLo, QOursMinusBaseLongDDevHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusBaseLongFDev,\ensuremath{-}0.01,tables/postfix/R1_which_objects_fall.csv,line 38 [point=+2;group=ALL126;row=BASE],M_minus_row_dF3,-0.0071,
+QOursMinusBaseLongFDevLo,\ensuremath{-}0.05,tables/postfix/R1_which_objects_fall.csv,line 38 [point=+2;group=ALL126;row=BASE],dF3_lo,-0.0482,
+QOursMinusBaseLongFDevHi,0.04,tables/postfix/R1_which_objects_fall.csv,line 38 [point=+2;group=ALL126;row=BASE],dF3_hi,0.0368,
+QOursMinusBaseLongFDevCI,"\ensuremath{-}0.01 [\ensuremath{-}0.05, 0.04]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusBaseLongFDev, QOursMinusBaseLongFDevLo, QOursMinusBaseLongFDevHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusBaseDTest,\ensuremath{+}1.10,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],M_minus_row_dd,1.0989,
+QOursMinusBaseDTestLo,0.75,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],dd_lo,0.7485,
+QOursMinusBaseDTestHi,1.48,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],dd_hi,1.4770,
+QOursMinusBaseDTestCI,"\ensuremath{+}1.10 [0.75, 1.48]",tables/night/test_rows.csv,"see QOursMinusBaseDTest, QOursMinusBaseDTestLo, QOursMinusBaseDTestHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusBaseFTest,\ensuremath{+}0.10,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],M_minus_row_dF3,0.0952,
+QOursMinusBaseFTestLo,0.01,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],dF3_lo,0.0120,
+QOursMinusBaseFTestHi,0.18,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],dF3_hi,0.1842,
+QOursMinusBaseFTestCI,"\ensuremath{+}0.10 [0.01, 0.18]",tables/night/test_rows.csv,"see QOursMinusBaseFTest, QOursMinusBaseFTestLo, QOursMinusBaseFTestHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusBaseLongDTest,\ensuremath{+}1.10,tables/night/test_rows.csv,line 40 [point=+2;group=ALL47;row=BASE],M_minus_row_dd,1.1006,
+QOursMinusBaseLongDTestLo,0.83,tables/night/test_rows.csv,line 40 [point=+2;group=ALL47;row=BASE],dd_lo,0.8295,
+QOursMinusBaseLongDTestHi,1.40,tables/night/test_rows.csv,line 40 [point=+2;group=ALL47;row=BASE],dd_hi,1.4047,
+QOursMinusBaseLongDTestCI,"\ensuremath{+}1.10 [0.83, 1.40]",tables/night/test_rows.csv,"see QOursMinusBaseLongDTest, QOursMinusBaseLongDTestLo, QOursMinusBaseLongDTestHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusBaseLongFTest,\ensuremath{+}0.10,tables/night/test_rows.csv,line 40 [point=+2;group=ALL47;row=BASE],M_minus_row_dF3,0.0952,
+QOursMinusBaseLongFTestLo,0.01,tables/night/test_rows.csv,line 40 [point=+2;group=ALL47;row=BASE],dF3_lo,0.0064,
+QOursMinusBaseLongFTestHi,0.19,tables/night/test_rows.csv,line 40 [point=+2;group=ALL47;row=BASE],dF3_hi,0.1880,
+QOursMinusBaseLongFTestCI,"\ensuremath{+}0.10 [0.01, 0.19]",tables/night/test_rows.csv,"see QOursMinusBaseLongFTest, QOursMinusBaseLongFTestLo, QOursMinusBaseLongFTestHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusPhysDDev,\ensuremath{+}0.57,tables/postfix/R1_which_objects_fall.csv,line 11 [point=+0;group=ALL126;row=NAIVE],M_minus_row_dd,0.5671,
+QOursMinusPhysDDevLo,0.35,tables/postfix/R1_which_objects_fall.csv,line 11 [point=+0;group=ALL126;row=NAIVE],dd_lo,0.3543,
+QOursMinusPhysDDevHi,0.79,tables/postfix/R1_which_objects_fall.csv,line 11 [point=+0;group=ALL126;row=NAIVE],dd_hi,0.7879,
+QOursMinusPhysDDevCI,"\ensuremath{+}0.57 [0.35, 0.79]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusPhysDDev, QOursMinusPhysDDevLo, QOursMinusPhysDDevHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusPhysFDev,\ensuremath{-}0.08,tables/postfix/R1_which_objects_fall.csv,line 11 [point=+0;group=ALL126;row=NAIVE],M_minus_row_dF3,-0.0822,
+QOursMinusPhysFDevLo,\ensuremath{-}0.14,tables/postfix/R1_which_objects_fall.csv,line 11 [point=+0;group=ALL126;row=NAIVE],dF3_lo,-0.1356,
+QOursMinusPhysFDevHi,\ensuremath{-}0.03,tables/postfix/R1_which_objects_fall.csv,line 11 [point=+0;group=ALL126;row=NAIVE],dF3_hi,-0.0318,
+QOursMinusPhysFDevCI,"\ensuremath{-}0.08 [\ensuremath{-}0.14, \ensuremath{-}0.03]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusPhysFDev, QOursMinusPhysFDevLo, QOursMinusPhysFDevHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusPhysLongDDev,\ensuremath{+}0.36,tables/postfix/R1_which_objects_fall.csv,line 44 [point=+2;group=ALL126;row=NAIVE],M_minus_row_dd,0.3614,
+QOursMinusPhysLongDDevLo,0.18,tables/postfix/R1_which_objects_fall.csv,line 44 [point=+2;group=ALL126;row=NAIVE],dd_lo,0.1800,
+QOursMinusPhysLongDDevHi,0.54,tables/postfix/R1_which_objects_fall.csv,line 44 [point=+2;group=ALL126;row=NAIVE],dd_hi,0.5364,
+QOursMinusPhysLongDDevCI,"\ensuremath{+}0.36 [0.18, 0.54]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusPhysLongDDev, QOursMinusPhysLongDDevLo, QOursMinusPhysLongDDevHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusPhysLongFDev,\ensuremath{-}0.07,tables/postfix/R1_which_objects_fall.csv,line 44 [point=+2;group=ALL126;row=NAIVE],M_minus_row_dF3,-0.0658,
+QOursMinusPhysLongFDevLo,\ensuremath{-}0.11,tables/postfix/R1_which_objects_fall.csv,line 44 [point=+2;group=ALL126;row=NAIVE],dF3_lo,-0.1140,
+QOursMinusPhysLongFDevHi,\ensuremath{-}0.02,tables/postfix/R1_which_objects_fall.csv,line 44 [point=+2;group=ALL126;row=NAIVE],dF3_hi,-0.0187,
+QOursMinusPhysLongFDevCI,"\ensuremath{-}0.07 [\ensuremath{-}0.11, \ensuremath{-}0.02]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusPhysLongFDev, QOursMinusPhysLongFDevLo, QOursMinusPhysLongFDevHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusPhysDTest,\ensuremath{+}0.53,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],M_minus_row_dd,0.5310,
+QOursMinusPhysDTestLo,0.18,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],dd_lo,0.1765,
+QOursMinusPhysDTestHi,0.90,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],dd_hi,0.8987,
+QOursMinusPhysDTestCI,"\ensuremath{+}0.53 [0.18, 0.90]",tables/night/test_rows.csv,"see QOursMinusPhysDTest, QOursMinusPhysDTestLo, QOursMinusPhysDTestHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusPhysFTest,\ensuremath{-}0.05,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],M_minus_row_dF3,-0.0510,
+QOursMinusPhysFTestLo,\ensuremath{-}0.16,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],dF3_lo,-0.1560,
+QOursMinusPhysFTestHi,0.05,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],dF3_hi,0.0536,
+QOursMinusPhysFTestCI,"\ensuremath{-}0.05 [\ensuremath{-}0.16, 0.05]",tables/night/test_rows.csv,"see QOursMinusPhysFTest, QOursMinusPhysFTestLo, QOursMinusPhysFTestHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusPhysLongDTest,\ensuremath{+}0.20,tables/night/test_rows.csv,line 44 [point=+2;group=ALL47;row=NAIVE],M_minus_row_dd,0.2040,
+QOursMinusPhysLongDTestLo,\ensuremath{-}0.12,tables/night/test_rows.csv,line 44 [point=+2;group=ALL47;row=NAIVE],dd_lo,-0.1213,
+QOursMinusPhysLongDTestHi,0.51,tables/night/test_rows.csv,line 44 [point=+2;group=ALL47;row=NAIVE],dd_hi,0.5098,
+QOursMinusPhysLongDTestCI,"\ensuremath{+}0.20 [\ensuremath{-}0.12, 0.51]",tables/night/test_rows.csv,"see QOursMinusPhysLongDTest, QOursMinusPhysLongDTestLo, QOursMinusPhysLongDTestHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusPhysLongFTest,\ensuremath{-}0.01,tables/night/test_rows.csv,line 44 [point=+2;group=ALL47;row=NAIVE],M_minus_row_dF3,-0.0102,
+QOursMinusPhysLongFTestLo,\ensuremath{-}0.10,tables/night/test_rows.csv,line 44 [point=+2;group=ALL47;row=NAIVE],dF3_lo,-0.1011,
+QOursMinusPhysLongFTestHi,0.08,tables/night/test_rows.csv,line 44 [point=+2;group=ALL47;row=NAIVE],dF3_hi,0.0787,
+QOursMinusPhysLongFTestCI,"\ensuremath{-}0.01 [\ensuremath{-}0.10, 0.08]",tables/night/test_rows.csv,"see QOursMinusPhysLongFTest, QOursMinusPhysLongFTestLo, QOursMinusPhysLongFTestHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusBigDDev,\ensuremath{+}1.37,tables/postfix/R1_which_objects_fall.csv,line 12 [point=+0;group=ALL126;row=VACE14B],M_minus_row_dd,1.3684,
+QOursMinusBigDDevLo,1.15,tables/postfix/R1_which_objects_fall.csv,line 12 [point=+0;group=ALL126;row=VACE14B],dd_lo,1.1541,
+QOursMinusBigDDevHi,1.59,tables/postfix/R1_which_objects_fall.csv,line 12 [point=+0;group=ALL126;row=VACE14B],dd_hi,1.5888,
+QOursMinusBigDDevCI,"\ensuremath{+}1.37 [1.15, 1.59]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusBigDDev, QOursMinusBigDDevLo, QOursMinusBigDDevHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusBigFDev,\ensuremath{-}0.56,tables/postfix/R1_which_objects_fall.csv,line 12 [point=+0;group=ALL126;row=VACE14B],M_minus_row_dF3,-0.5592,
+QOursMinusBigFDevLo,\ensuremath{-}0.62,tables/postfix/R1_which_objects_fall.csv,line 12 [point=+0;group=ALL126;row=VACE14B],dF3_lo,-0.6160,
+QOursMinusBigFDevHi,\ensuremath{-}0.50,tables/postfix/R1_which_objects_fall.csv,line 12 [point=+0;group=ALL126;row=VACE14B],dF3_hi,-0.4991,
+QOursMinusBigFDevCI,"\ensuremath{-}0.56 [\ensuremath{-}0.62, \ensuremath{-}0.50]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusBigFDev, QOursMinusBigFDevLo, QOursMinusBigFDevHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusBigLongDDev,\ensuremath{+}1.39,tables/postfix/R1_which_objects_fall.csv,line 45 [point=+2;group=ALL126;row=VACE14B],M_minus_row_dd,1.3855,
+QOursMinusBigLongDDevLo,1.17,tables/postfix/R1_which_objects_fall.csv,line 45 [point=+2;group=ALL126;row=VACE14B],dd_lo,1.1696,
+QOursMinusBigLongDDevHi,1.61,tables/postfix/R1_which_objects_fall.csv,line 45 [point=+2;group=ALL126;row=VACE14B],dd_hi,1.6147,
+QOursMinusBigLongDDevCI,"\ensuremath{+}1.39 [1.17, 1.61]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusBigLongDDev, QOursMinusBigLongDDevLo, QOursMinusBigLongDDevHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusBigLongFDev,\ensuremath{-}0.44,tables/postfix/R1_which_objects_fall.csv,line 45 [point=+2;group=ALL126;row=VACE14B],M_minus_row_dF3,-0.4408,
+QOursMinusBigLongFDevLo,\ensuremath{-}0.51,tables/postfix/R1_which_objects_fall.csv,line 45 [point=+2;group=ALL126;row=VACE14B],dF3_lo,-0.5118,
+QOursMinusBigLongFDevHi,\ensuremath{-}0.37,tables/postfix/R1_which_objects_fall.csv,line 45 [point=+2;group=ALL126;row=VACE14B],dF3_hi,-0.3695,
+QOursMinusBigLongFDevCI,"\ensuremath{-}0.44 [\ensuremath{-}0.51, \ensuremath{-}0.37]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusBigLongFDev, QOursMinusBigLongFDevLo, QOursMinusBigLongFDevHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusBigDTest,\ensuremath{+}1.15,tables/night/test_rows.csv,line 10 [point=+0;group=ALL47;row=VACE14B],M_minus_row_dd,1.1507,
+QOursMinusBigDTestLo,0.75,tables/night/test_rows.csv,line 10 [point=+0;group=ALL47;row=VACE14B],dd_lo,0.7474,
+QOursMinusBigDTestHi,1.58,tables/night/test_rows.csv,line 10 [point=+0;group=ALL47;row=VACE14B],dd_hi,1.5797,
+QOursMinusBigDTestCI,"\ensuremath{+}1.15 [0.75, 1.58]",tables/night/test_rows.csv,"see QOursMinusBigDTest, QOursMinusBigDTestLo, QOursMinusBigDTestHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusBigFTest,\ensuremath{-}0.41,tables/night/test_rows.csv,line 10 [point=+0;group=ALL47;row=VACE14B],M_minus_row_dF3,-0.4082,
+QOursMinusBigFTestLo,\ensuremath{-}0.53,tables/night/test_rows.csv,line 10 [point=+0;group=ALL47;row=VACE14B],dF3_lo,-0.5302,
+QOursMinusBigFTestHi,\ensuremath{-}0.28,tables/night/test_rows.csv,line 10 [point=+0;group=ALL47;row=VACE14B],dF3_hi,-0.2822,
+QOursMinusBigFTestCI,"\ensuremath{-}0.41 [\ensuremath{-}0.53, \ensuremath{-}0.28]",tables/night/test_rows.csv,"see QOursMinusBigFTest, QOursMinusBigFTestLo, QOursMinusBigFTestHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusBigLongDTest,\ensuremath{+}1.06,tables/night/test_rows.csv,line 45 [point=+2;group=ALL47;row=VACE14B],M_minus_row_dd,1.0620,
+QOursMinusBigLongDTestLo,0.67,tables/night/test_rows.csv,line 45 [point=+2;group=ALL47;row=VACE14B],dd_lo,0.6668,
+QOursMinusBigLongDTestHi,1.49,tables/night/test_rows.csv,line 45 [point=+2;group=ALL47;row=VACE14B],dd_hi,1.4856,
+QOursMinusBigLongDTestCI,"\ensuremath{+}1.06 [0.67, 1.49]",tables/night/test_rows.csv,"see QOursMinusBigLongDTest, QOursMinusBigLongDTestLo, QOursMinusBigLongDTestHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusBigLongFTest,\ensuremath{-}0.35,tables/night/test_rows.csv,line 45 [point=+2;group=ALL47;row=VACE14B],M_minus_row_dF3,-0.3520,
+QOursMinusBigLongFTestLo,\ensuremath{-}0.47,tables/night/test_rows.csv,line 45 [point=+2;group=ALL47;row=VACE14B],dF3_lo,-0.4734,
+QOursMinusBigLongFTestHi,\ensuremath{-}0.23,tables/night/test_rows.csv,line 45 [point=+2;group=ALL47;row=VACE14B],dF3_hi,-0.2304,
+QOursMinusBigLongFTestCI,"\ensuremath{-}0.35 [\ensuremath{-}0.47, \ensuremath{-}0.23]",tables/night/test_rows.csv,"see QOursMinusBigLongFTest, QOursMinusBigLongFTestLo, QOursMinusBigLongFTestHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusCopyDDev,\ensuremath{+}1.03,tables/postfix/R1_which_objects_fall.csv,line 4 [point=+0;group=ALL126;row=FROZEN_VIDEO],M_minus_row_dd,1.0288,
+QOursMinusCopyDDevLo,0.86,tables/postfix/R1_which_objects_fall.csv,line 4 [point=+0;group=ALL126;row=FROZEN_VIDEO],dd_lo,0.8570,
+QOursMinusCopyDDevHi,1.21,tables/postfix/R1_which_objects_fall.csv,line 4 [point=+0;group=ALL126;row=FROZEN_VIDEO],dd_hi,1.2107,
+QOursMinusCopyDDevCI,"\ensuremath{+}1.03 [0.86, 1.21]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusCopyDDev, QOursMinusCopyDDevLo, QOursMinusCopyDDevHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusCopyFDev,\ensuremath{+}0.18,tables/postfix/R1_which_objects_fall.csv,line 4 [point=+0;group=ALL126;row=FROZEN_VIDEO],M_minus_row_dF3,0.1826,
+QOursMinusCopyFDevLo,0.15,tables/postfix/R1_which_objects_fall.csv,line 4 [point=+0;group=ALL126;row=FROZEN_VIDEO],dF3_lo,0.1483,
+QOursMinusCopyFDevHi,0.22,tables/postfix/R1_which_objects_fall.csv,line 4 [point=+0;group=ALL126;row=FROZEN_VIDEO],dF3_hi,0.2216,
+QOursMinusCopyFDevCI,"\ensuremath{+}0.18 [0.15, 0.22]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusCopyFDev, QOursMinusCopyFDevLo, QOursMinusCopyFDevHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusCopyLongDDev,\ensuremath{-}1.06,tables/postfix/R1_which_objects_fall.csv,line 37 [point=+2;group=ALL126;row=FROZEN_VIDEO],M_minus_row_dd,-1.0590,
+QOursMinusCopyLongDDevLo,\ensuremath{-}1.23,tables/postfix/R1_which_objects_fall.csv,line 37 [point=+2;group=ALL126;row=FROZEN_VIDEO],dd_lo,-1.2302,
+QOursMinusCopyLongDDevHi,\ensuremath{-}0.87,tables/postfix/R1_which_objects_fall.csv,line 37 [point=+2;group=ALL126;row=FROZEN_VIDEO],dd_hi,-0.8669,
+QOursMinusCopyLongDDevCI,"\ensuremath{-}1.06 [\ensuremath{-}1.23, \ensuremath{-}0.87]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusCopyLongDDev, QOursMinusCopyLongDDevLo, QOursMinusCopyLongDDevHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusCopyLongFDev,\ensuremath{+}0.16,tables/postfix/R1_which_objects_fall.csv,line 37 [point=+2;group=ALL126;row=FROZEN_VIDEO],M_minus_row_dF3,0.1562,
+QOursMinusCopyLongFDevLo,0.12,tables/postfix/R1_which_objects_fall.csv,line 37 [point=+2;group=ALL126;row=FROZEN_VIDEO],dF3_lo,0.1218,
+QOursMinusCopyLongFDevHi,0.20,tables/postfix/R1_which_objects_fall.csv,line 37 [point=+2;group=ALL126;row=FROZEN_VIDEO],dF3_hi,0.1950,
+QOursMinusCopyLongFDevCI,"\ensuremath{+}0.16 [0.12, 0.20]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusCopyLongFDev, QOursMinusCopyLongFDevLo, QOursMinusCopyLongFDevHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusCopyDTest,\ensuremath{+}1.05,tables/night/test_rows.csv,line 4 [point=+0;group=ALL47;row=FROZEN_VIDEO],M_minus_row_dd,1.0511,
+QOursMinusCopyDTestLo,0.76,tables/night/test_rows.csv,line 4 [point=+0;group=ALL47;row=FROZEN_VIDEO],dd_lo,0.7616,
+QOursMinusCopyDTestHi,1.36,tables/night/test_rows.csv,line 4 [point=+0;group=ALL47;row=FROZEN_VIDEO],dd_hi,1.3616,
+QOursMinusCopyDTestCI,"\ensuremath{+}1.05 [0.76, 1.36]",tables/night/test_rows.csv,"see QOursMinusCopyDTest, QOursMinusCopyDTestLo, QOursMinusCopyDTestHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusCopyFTest,\ensuremath{+}0.23,tables/night/test_rows.csv,line 4 [point=+0;group=ALL47;row=FROZEN_VIDEO],M_minus_row_dF3,0.2296,
+QOursMinusCopyFTestLo,0.16,tables/night/test_rows.csv,line 4 [point=+0;group=ALL47;row=FROZEN_VIDEO],dF3_lo,0.1617,
+QOursMinusCopyFTestHi,0.31,tables/night/test_rows.csv,line 4 [point=+0;group=ALL47;row=FROZEN_VIDEO],dF3_hi,0.3077,
+QOursMinusCopyFTestCI,"\ensuremath{+}0.23 [0.16, 0.31]",tables/night/test_rows.csv,"see QOursMinusCopyFTest, QOursMinusCopyFTestLo, QOursMinusCopyFTestHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusCopyLongDTest,\ensuremath{-}0.97,tables/night/test_rows.csv,line 39 [point=+2;group=ALL47;row=FROZEN_VIDEO],M_minus_row_dd,-0.9658,
+QOursMinusCopyLongDTestLo,\ensuremath{-}1.29,tables/night/test_rows.csv,line 39 [point=+2;group=ALL47;row=FROZEN_VIDEO],dd_lo,-1.2867,
+QOursMinusCopyLongDTestHi,\ensuremath{-}0.60,tables/night/test_rows.csv,line 39 [point=+2;group=ALL47;row=FROZEN_VIDEO],dd_hi,-0.6020,
+QOursMinusCopyLongDTestCI,"\ensuremath{-}0.97 [\ensuremath{-}1.29, \ensuremath{-}0.60]",tables/night/test_rows.csv,"see QOursMinusCopyLongDTest, QOursMinusCopyLongDTestLo, QOursMinusCopyLongDTestHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QOursMinusCopyLongFTest,\ensuremath{+}0.24,tables/night/test_rows.csv,line 39 [point=+2;group=ALL47;row=FROZEN_VIDEO],M_minus_row_dF3,0.2449,
+QOursMinusCopyLongFTestLo,0.17,tables/night/test_rows.csv,line 39 [point=+2;group=ALL47;row=FROZEN_VIDEO],dF3_lo,0.1722,
+QOursMinusCopyLongFTestHi,0.33,tables/night/test_rows.csv,line 39 [point=+2;group=ALL47;row=FROZEN_VIDEO],dF3_hi,0.3253,
+QOursMinusCopyLongFTestCI,"\ensuremath{+}0.24 [0.17, 0.33]",tables/night/test_rows.csv,"see QOursMinusCopyLongFTest, QOursMinusCopyLongFTestLo, QOursMinusCopyLongFTestHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusPromptOneFDev,\ensuremath{-}0.64,tables/postfix/R1_which_objects_fall.csv,line 8 [point=+0;group=ALL126;row=P1],M_minus_row_dF3,-0.6398,
+QOursMinusPromptOneFDevLo,\ensuremath{-}0.70,tables/postfix/R1_which_objects_fall.csv,line 8 [point=+0;group=ALL126;row=P1],dF3_lo,-0.6970,
+QOursMinusPromptOneFDevHi,\ensuremath{-}0.58,tables/postfix/R1_which_objects_fall.csv,line 8 [point=+0;group=ALL126;row=P1],dF3_hi,-0.5771,
+QOursMinusPromptOneFDevCI,"\ensuremath{-}0.64 [\ensuremath{-}0.70, \ensuremath{-}0.58]",tables/postfix/R1_which_objects_fall.csv,"see QOursMinusPromptOneFDev, QOursMinusPromptOneFDevLo, QOursMinusPromptOneFDevHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursMinusPromptOneFTest,\ensuremath{-}0.58,tables/night/test_rows.csv,line 8 [point=+0;group=ALL47;row=P1],M_minus_row_dF3,-0.5765,
+QOursMinusPromptOneFTestLo,\ensuremath{-}0.69,tables/night/test_rows.csv,line 8 [point=+0;group=ALL47;row=P1],dF3_lo,-0.6860,
+QOursMinusPromptOneFTestHi,\ensuremath{-}0.46,tables/night/test_rows.csv,line 8 [point=+0;group=ALL47;row=P1],dF3_hi,-0.4573,
+QOursMinusPromptOneFTestCI,"\ensuremath{-}0.58 [\ensuremath{-}0.69, \ensuremath{-}0.46]",tables/night/test_rows.csv,"see QOursMinusPromptOneFTest, QOursMinusPromptOneFTestLo, QOursMinusPromptOneFTestHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QOursStateFDev,0.19,tables/postfix/R1_which_objects_fall.csv,line 23 [point=+0;group=STATE;row=METHOD_STATE],F3,0.1891,
+QOursStateDDev,1.23,tables/postfix/R1_which_objects_fall.csv,line 23 [point=+0;group=STATE;row=METHOD_STATE],dprime,1.2343,
+QTrueStateDDev,4.79,tables/postfix/ablations.csv,line 68 [point=+0;row=T0_GT;metric=d],value,4.7936,
+QTrueStateFDev,0.00,tables/postfix/ablations.csv,line 67 [point=+0;row=T0_GT;metric=F3],value,0.0016,
+QVideoRenderDDev,2.11,tables/postfix/ablations.csv,line 92 [point=+0;row=CV750_GT;metric=d],value,2.1062,
+QVideoRenderFDev,0.21,tables/postfix/ablations.csv,line 91 [point=+0;row=CV750_GT;metric=F3],value,0.2105,
+QVideoRenderGoneDev,0.88,tables/postfix/ablations.csv,line 94 [point=+0;row=CV750_GT;metric=gone_moved],value,0.8822,
+QTrueStateLongDDev,4.75,tables/postfix/ablations.csv,line 120 [point=+2;row=T0_GT;metric=d],value,4.7508,
+QTrueStateLongFDev,0.00,tables/postfix/ablations.csv,line 119 [point=+2;row=T0_GT;metric=F3],value,0.0016,
+QVideoRenderLongDDev,2.23,tables/postfix/ablations.csv,line 144 [point=+2;row=CV750_GT;metric=d],value,2.2337,
+QVideoRenderLongFDev,0.21,tables/postfix/ablations.csv,line 143 [point=+2;row=CV750_GT;metric=F3],value,0.2105,
+QVideoRenderLongGoneDev,0.91,tables/postfix/ablations.csv,line 146 [point=+2;row=CV750_GT;metric=gone_moved],value,0.9073,
+QTrueStateDTest,5.16,tables/night/test_rows.csv,line 19 [point=+0;group=EXTRA;row=T0_GT],dprime,5.1641,
+QSlideOursDev,0.35,tables/postfix/R1_which_objects_fall.csv,line 32 [point=+0;group=LIMIT;row=LIMIT_METHOD_MOVED_NOT_FELL],H3,0.3459,
+QSlideOursDevPct,35,tables/postfix/R1_which_objects_fall.csv,line 32 [point=+0;group=LIMIT;row=LIMIT_METHOD_MOVED_NOT_FELL],H3,0.3459,whole percent
+QSlideOursTest,0.34,tables/night/test_rows.csv,line 29 [point=+0;group=LIMIT;row=LIMIT_METHOD_MOVED_NOT_FELL],H3,0.3418,
+QSlideOursTestPct,34,tables/night/test_rows.csv,line 29 [point=+0;group=LIMIT;row=LIMIT_METHOD_MOVED_NOT_FELL],H3,0.3418,whole percent
+QSlideRealDev,0.07,tables/postfix/R1_which_objects_fall.csv,line 33 [point=+0;group=LIMIT;row=LIMIT_REAL_MOVED_NOT_FELL],H3,0.0677,
+QSlideRealDevPct,7,tables/postfix/R1_which_objects_fall.csv,line 33 [point=+0;group=LIMIT;row=LIMIT_REAL_MOVED_NOT_FELL],H3,0.0677,whole percent
+QSlideRealTest,0.07,tables/night/test_rows.csv,line 30 [point=+0;group=LIMIT;row=LIMIT_REAL_MOVED_NOT_FELL],H3,0.0671,
+QSlideRealTestPct,7,tables/night/test_rows.csv,line 30 [point=+0;group=LIMIT;row=LIMIT_REAL_MOVED_NOT_FELL],H3,0.0671,whole percent
+QCovOursDev,0.33,tables/postfix/R2_coverage.csv,line 31 [point=+0;row=METHOD;K=4],coverage,0.3333,
+QCovOursDevPct,33,tables/postfix/R2_coverage.csv,line 31 [point=+0;row=METHOD;K=4],coverage,0.3333,whole percent
+QCovBaseDev,0.04,tables/postfix/R2_coverage.csv,line 39 [point=+0;row=BASE;K=4],coverage,0.0397,
+QCovBaseDevPct,4,tables/postfix/R2_coverage.csv,line 39 [point=+0;row=BASE;K=4],coverage,0.0397,whole percent
+QCovPhysDev,0.20,tables/postfix/R2_coverage.csv,line 35 [point=+0;row=NAIVE;K=4],coverage,0.1984,
+QCovPhysDevPct,20,tables/postfix/R2_coverage.csv,line 35 [point=+0;row=NAIVE;K=4],coverage,0.1984,whole percent
+QCovLtxDev,0.03,tables/postfix/R2_coverage.csv,line 59 [point=+0;row=LTXV4;K=4],coverage,0.0317,
+QCovLtxDevPct,3,tables/postfix/R2_coverage.csv,line 59 [point=+0;row=LTXV4;K=4],coverage,0.0317,whole percent
+QCovOursTest,0.19,tables/night/test_coverage.csv,line 6 [point=+0;row=METHOD;K=4],coverage,0.1915,
+QCovOursTestPct,19,tables/night/test_coverage.csv,line 6 [point=+0;row=METHOD;K=4],coverage,0.1915,whole percent
+QCovBaseTest,0.00,tables/night/test_coverage.csv,line 14 [point=+0;row=BASE;K=4],coverage,0.0000,
+QCovBaseTestPct,0,tables/night/test_coverage.csv,line 14 [point=+0;row=BASE;K=4],coverage,0.0000,whole percent
+QCovPhysTest,0.26,tables/night/test_coverage.csv,line 10 [point=+0;row=NAIVE;K=4],coverage,0.2553,
+QCovPhysTestPct,26,tables/night/test_coverage.csv,line 10 [point=+0;row=NAIVE;K=4],coverage,0.2553,whole percent
+QCovOursMinusBaseTest,\ensuremath{+}0.19,tables/night/test_coverage.csv,line 14 [point=+0;row=BASE;K=4],M_picture_minus_row,0.1915,
+QCovOursMinusBaseTestLo,0.09,tables/night/test_coverage.csv,line 14 [point=+0;row=BASE;K=4],pdiff_lo,0.0851,
+QCovOursMinusBaseTestHi,0.32,tables/night/test_coverage.csv,line 14 [point=+0;row=BASE;K=4],pdiff_hi,0.3191,
+QCovOursMinusBaseTestCI,"\ensuremath{+}0.19 [0.09, 0.32]",tables/night/test_coverage.csv,"see QCovOursMinusBaseTest, QCovOursMinusBaseTestLo, QCovOursMinusBaseTestHi","M_picture_minus_row,pdiff_lo,pdiff_hi",,combined cell
+QCovOursMinusPhysTest,\ensuremath{-}0.06,tables/night/test_coverage.csv,line 10 [point=+0;row=NAIVE;K=4],M_picture_minus_row,-0.0638,
+QCovOursMinusPhysTestLo,\ensuremath{-}0.17,tables/night/test_coverage.csv,line 10 [point=+0;row=NAIVE;K=4],pdiff_lo,-0.1702,
+QCovOursMinusPhysTestHi,0.04,tables/night/test_coverage.csv,line 10 [point=+0;row=NAIVE;K=4],pdiff_hi,0.0426,
+QCovOursMinusPhysTestCI,"\ensuremath{-}0.06 [\ensuremath{-}0.17, 0.04]",tables/night/test_coverage.csv,"see QCovOursMinusPhysTest, QCovOursMinusPhysTestLo, QCovOursMinusPhysTestHi","M_picture_minus_row,pdiff_lo,pdiff_hi",,combined cell
+QCovOursMinusBaseDev,\ensuremath{+}0.29,tables/postfix/R2_coverage.csv,line 39 [point=+0;row=BASE;K=4],M_picture_minus_row,0.2937,
+QCovOursMinusBaseDevLo,0.21,tables/postfix/R2_coverage.csv,line 39 [point=+0;row=BASE;K=4],pdiff_lo,0.2063,
+QCovOursMinusBaseDevHi,0.38,tables/postfix/R2_coverage.csv,line 39 [point=+0;row=BASE;K=4],pdiff_hi,0.3810,
+QCovOursMinusBaseDevCI,"\ensuremath{+}0.29 [0.21, 0.38]",tables/postfix/R2_coverage.csv,"see QCovOursMinusBaseDev, QCovOursMinusBaseDevLo, QCovOursMinusBaseDevHi","M_picture_minus_row,pdiff_lo,pdiff_hi",,combined cell
+QCovStateDev,0.37,tables/postfix/R2_coverage.csv,line 5 [point=+0;row=SYS-M;K=4],coverage,0.3651,
+QCovStateDevPct,37,tables/postfix/R2_coverage.csv,line 5 [point=+0;row=SYS-M;K=4],coverage,0.3651,whole percent
+QCovStateNoSelDev,0.29,tables/postfix/R2_coverage.csv,line 9 [point=+0;row=SYSMW;K=4],coverage,0.2857,
+QCovStatePhysDev,0.21,tables/postfix/R2_coverage.csv,line 13 [point=+0;row=NAIVE_STATE;K=4],coverage,0.2063,
+QCovStateMinusNoSelDev,\ensuremath{+}0.08,tables/postfix/R2_coverage.csv,line 9 [point=+0;row=SYSMW;K=4],M_state_minus_row,0.0794,
+QCovStateMinusNoSelDevLo,0.03,tables/postfix/R2_coverage.csv,line 9 [point=+0;row=SYSMW;K=4],diff_lo,0.0317,
+QCovStateMinusNoSelDevHi,0.13,tables/postfix/R2_coverage.csv,line 9 [point=+0;row=SYSMW;K=4],diff_hi,0.1270,
+QCovStateMinusNoSelDevCI,"\ensuremath{+}0.08 [0.03, 0.13]",tables/postfix/R2_coverage.csv,"see QCovStateMinusNoSelDev, QCovStateMinusNoSelDevLo, QCovStateMinusNoSelDevHi","M_state_minus_row,diff_lo,diff_hi",,combined cell
+QCovStateMinusNoSelTest,\ensuremath{+}0.02,tables/night/test_coverage.csv,line 33 [point=+0;row=SYSMW;K=4],M_state_minus_row,0.0213,
+QCovStateMinusNoSelTestLo,\ensuremath{-}0.04,tables/night/test_coverage.csv,line 33 [point=+0;row=SYSMW;K=4],diff_lo,-0.0426,
+QCovStateMinusNoSelTestHi,0.11,tables/night/test_coverage.csv,line 33 [point=+0;row=SYSMW;K=4],diff_hi,0.1064,
+QCovStateMinusNoSelTestCI,"\ensuremath{+}0.02 [\ensuremath{-}0.04, 0.11]",tables/night/test_coverage.csv,"see QCovStateMinusNoSelTest, QCovStateMinusNoSelTestLo, QCovStateMinusNoSelTestHi","M_state_minus_row,diff_lo,diff_hi",,combined cell
+QCovStateNoSelTest,0.21,tables/night/test_coverage.csv,line 33 [point=+0;row=SYSMW;K=4],coverage,0.2128,
+QCovStateTest,0.23,tables/night/test_coverage.csv,line 29 [point=+0;row=SYS-M;K=4],coverage,0.2340,
+QCovParticlesTest,0.96,tables/night/test_coverage.csv,line 50 [point=+0;row=UPPER_BOUND;K=1000],coverage,0.9574,
+QCovParticlesTestPct,96,tables/night/test_coverage.csv,line 50 [point=+0;row=UPPER_BOUND;K=1000],coverage,0.9574,whole percent
+QCovParticlesDev,0.91,tables/night/e1_coverage_at_k.csv,line 2 [point=+0;row=SUMMARY;quantity=particles_hold_truth (upper bound)],value,0.9127,
+QCovParticlesDevPct,91,tables/night/e1_coverage_at_k.csv,line 2 [point=+0;row=SUMMARY;quantity=particles_hold_truth (upper bound)],value,0.9127,whole percent
+QChanceBDev,0.42,tables/night/e1_coverage_at_k.csv,line 4 [point=+0;row=SUMMARY;quantity=chance_B (n_out random outcomes)],value,0.4245,
+QChanceBDevPct,42,tables/night/e1_coverage_at_k.csv,line 4 [point=+0;row=SUMMARY;quantity=chance_B (n_out random outcomes)],value,0.4245,whole percent
+QParticlesMinusBDev,\ensuremath{+}0.49,tables/night/e1_coverage_at_k.csv,line 5 [point=+0;row=SUMMARY;quantity=particles minus chance_B],value,0.4882,
+QParticlesMinusBDevLo,0.43,tables/night/e1_coverage_at_k.csv,line 5 [point=+0;row=SUMMARY;quantity=particles minus chance_B],lo,0.4321,
+QParticlesMinusBDevHi,0.54,tables/night/e1_coverage_at_k.csv,line 5 [point=+0;row=SUMMARY;quantity=particles minus chance_B],hi,0.5426,
+QParticlesMinusBDevCI,"\ensuremath{+}0.49 [0.43, 0.54]",tables/night/e1_coverage_at_k.csv,"see QParticlesMinusBDev, QParticlesMinusBDevLo, QParticlesMinusBDevHi","value,lo,hi",,combined cell
+QNoutDev,97,tables/night/e1_coverage_at_k.csv,line 6 [point=+0;row=SUMMARY;quantity=n_out],value,97.4524,
+QCovKOneDev,0.13,tables/night/e1_coverage_at_k.csv,line 8 [point=+0;row=METHOD;K=1],value,0.1270,
+QCovKOneDevPct,13,tables/night/e1_coverage_at_k.csv,line 8 [point=+0;row=METHOD;K=1],value,0.1270,whole percent
+QCovKPhysOneDev,0.08,tables/night/e1_coverage_at_k.csv,line 13 [point=+0;row=NAIVE;K=1],value,0.0794,
+QCovKChanceOneDev,0.01,tables/night/e1_coverage_at_k.csv,line 18 [point=+0;row=B;K=1],value,0.0088,
+QCovKFourDev,0.37,tables/night/e1_coverage_at_k.csv,line 10 [point=+0;row=METHOD;K=4],value,0.3651,
+QCovKFourDevPct,37,tables/night/e1_coverage_at_k.csv,line 10 [point=+0;row=METHOD;K=4],value,0.3651,whole percent
+QCovKPhysFourDev,0.21,tables/night/e1_coverage_at_k.csv,line 15 [point=+0;row=NAIVE;K=4],value,0.2063,
+QCovKChanceFourDev,0.04,tables/night/e1_coverage_at_k.csv,line 20 [point=+0;row=B;K=4],value,0.0355,
+QCovKEightDev,0.50,tables/night/e1_coverage_at_k.csv,line 11 [point=+0;row=METHOD;K=8],value,0.5000,
+QCovKEightDevPct,50,tables/night/e1_coverage_at_k.csv,line 11 [point=+0;row=METHOD;K=8],value,0.5000,whole percent
+QCovKPhysEightDev,0.30,tables/night/e1_coverage_at_k.csv,line 16 [point=+0;row=NAIVE;K=8],value,0.3016,
+QCovKChanceEightDev,0.07,tables/night/e1_coverage_at_k.csv,line 21 [point=+0;row=B;K=8],value,0.0700,
+QCovKSixteenDev,0.67,tables/night/e1_coverage_at_k.csv,line 12 [point=+0;row=METHOD;K=16],value,0.6746,
+QCovKSixteenDevPct,67,tables/night/e1_coverage_at_k.csv,line 12 [point=+0;row=METHOD;K=16],value,0.6746,whole percent
+QCovKPhysSixteenDev,0.49,tables/night/e1_coverage_at_k.csv,line 17 [point=+0;row=NAIVE;K=16],value,0.4921,
+QCovKChanceSixteenDev,0.14,tables/night/e1_coverage_at_k.csv,line 22 [point=+0;row=B;K=16],value,0.1391,
+QCovRealDev,0.84,tables/postfix/R2_coverage.csv,line 27 [point=+0;row=REAL;K=1],coverage,0.8413,
+QCovOursLongDev,0.54,tables/postfix/R2_coverage.csv,line 92 [point=+2;row=METHOD;K=4],coverage,0.5397,
+QCovOursLongDevPct,54,tables/postfix/R2_coverage.csv,line 92 [point=+2;row=METHOD;K=4],coverage,0.5397,whole percent
+QCovBaseLongDev,0.10,tables/postfix/R2_coverage.csv,line 100 [point=+2;row=BASE;K=4],coverage,0.1032,
+QCovBaseLongDevPct,10,tables/postfix/R2_coverage.csv,line 100 [point=+2;row=BASE;K=4],coverage,0.1032,whole percent
+QCovPhysLongDev,0.42,tables/postfix/R2_coverage.csv,line 96 [point=+2;row=NAIVE;K=4],coverage,0.4206,
+QCovPhysLongDevPct,42,tables/postfix/R2_coverage.csv,line 96 [point=+2;row=NAIVE;K=4],coverage,0.4206,whole percent
+QCovLtxLongDev,0.18,tables/postfix/R2_coverage.csv,line 119 [point=+2;row=LTXV4;K=4],coverage,0.1825,
+QCovLtxLongDevPct,18,tables/postfix/R2_coverage.csv,line 119 [point=+2;row=LTXV4;K=4],coverage,0.1825,whole percent
+QCovOursLongTest,0.49,tables/night/test_coverage.csv,line 61 [point=+2;row=METHOD;K=4],coverage,0.4894,
+QCovOursLongTestPct,49,tables/night/test_coverage.csv,line 61 [point=+2;row=METHOD;K=4],coverage,0.4894,whole percent
+QCovBaseLongTest,0.04,tables/night/test_coverage.csv,line 69 [point=+2;row=BASE;K=4],coverage,0.0426,
+QCovBaseLongTestPct,4,tables/night/test_coverage.csv,line 69 [point=+2;row=BASE;K=4],coverage,0.0426,whole percent
+QCovPhysLongTest,0.38,tables/night/test_coverage.csv,line 65 [point=+2;row=NAIVE;K=4],coverage,0.3830,
+QCovPhysLongTestPct,38,tables/night/test_coverage.csv,line 65 [point=+2;row=NAIVE;K=4],coverage,0.3830,whole percent
+QCovOursMinusBaseLongTest,\ensuremath{+}0.45,tables/night/test_coverage.csv,line 69 [point=+2;row=BASE;K=4],M_picture_minus_row,0.4468,
+QCovOursMinusBaseLongTestLo,0.30,tables/night/test_coverage.csv,line 69 [point=+2;row=BASE;K=4],pdiff_lo,0.2979,
+QCovOursMinusBaseLongTestHi,0.60,tables/night/test_coverage.csv,line 69 [point=+2;row=BASE;K=4],pdiff_hi,0.5957,
+QCovOursMinusBaseLongTestCI,"\ensuremath{+}0.45 [0.30, 0.60]",tables/night/test_coverage.csv,"see QCovOursMinusBaseLongTest, QCovOursMinusBaseLongTestLo, QCovOursMinusBaseLongTestHi","M_picture_minus_row,pdiff_lo,pdiff_hi",,combined cell
+QCovOursMinusPhysLongTest,\ensuremath{+}0.11,tables/night/test_coverage.csv,line 65 [point=+2;row=NAIVE;K=4],M_picture_minus_row,0.1064,
+QCovOursMinusPhysLongTestLo,\ensuremath{-}0.04,tables/night/test_coverage.csv,line 65 [point=+2;row=NAIVE;K=4],pdiff_lo,-0.0426,
+QCovOursMinusPhysLongTestHi,0.26,tables/night/test_coverage.csv,line 65 [point=+2;row=NAIVE;K=4],pdiff_hi,0.2553,
+QCovOursMinusPhysLongTestCI,"\ensuremath{+}0.11 [\ensuremath{-}0.04, 0.26]",tables/night/test_coverage.csv,"see QCovOursMinusPhysLongTest, QCovOursMinusPhysLongTestLo, QCovOursMinusPhysLongTestHi","M_picture_minus_row,pdiff_lo,pdiff_hi",,combined cell
+QCovOursMinusBaseLongDev,\ensuremath{+}0.44,tables/postfix/R2_coverage.csv,line 100 [point=+2;row=BASE;K=4],M_picture_minus_row,0.4365,
+QCovOursMinusBaseLongDevLo,0.35,tables/postfix/R2_coverage.csv,line 100 [point=+2;row=BASE;K=4],pdiff_lo,0.3492,
+QCovOursMinusBaseLongDevHi,0.52,tables/postfix/R2_coverage.csv,line 100 [point=+2;row=BASE;K=4],pdiff_hi,0.5238,
+QCovOursMinusBaseLongDevCI,"\ensuremath{+}0.44 [0.35, 0.52]",tables/postfix/R2_coverage.csv,"see QCovOursMinusBaseLongDev, QCovOursMinusBaseLongDevLo, QCovOursMinusBaseLongDevHi","M_picture_minus_row,pdiff_lo,pdiff_hi",,combined cell
+QCovStateLongDev,0.56,tables/postfix/R2_coverage.csv,line 66 [point=+2;row=SYS-M;K=4],coverage,0.5635,
+QCovStateLongDevPct,56,tables/postfix/R2_coverage.csv,line 66 [point=+2;row=SYS-M;K=4],coverage,0.5635,whole percent
+QCovStateNoSelLongDev,0.52,tables/postfix/R2_coverage.csv,line 70 [point=+2;row=SYSMW;K=4],coverage,0.5238,
+QCovStatePhysLongDev,0.40,tables/postfix/R2_coverage.csv,line 74 [point=+2;row=NAIVE_STATE;K=4],coverage,0.4048,
+QCovStateMinusNoSelLongDev,\ensuremath{+}0.04,tables/postfix/R2_coverage.csv,line 70 [point=+2;row=SYSMW;K=4],M_state_minus_row,0.0397,
+QCovStateMinusNoSelLongDevLo,0.00,tables/postfix/R2_coverage.csv,line 70 [point=+2;row=SYSMW;K=4],diff_lo,0.0000,
+QCovStateMinusNoSelLongDevHi,0.08,tables/postfix/R2_coverage.csv,line 70 [point=+2;row=SYSMW;K=4],diff_hi,0.0794,
+QCovStateMinusNoSelLongDevCI,"\ensuremath{+}0.04 [0.00, 0.08]",tables/postfix/R2_coverage.csv,"see QCovStateMinusNoSelLongDev, QCovStateMinusNoSelLongDevLo, QCovStateMinusNoSelLongDevHi","M_state_minus_row,diff_lo,diff_hi",,combined cell
+QCovStateMinusNoSelLongTest,\ensuremath{+}0.04,tables/night/test_coverage.csv,line 88 [point=+2;row=SYSMW;K=4],M_state_minus_row,0.0426,
+QCovStateMinusNoSelLongTestLo,\ensuremath{-}0.04,tables/night/test_coverage.csv,line 88 [point=+2;row=SYSMW;K=4],diff_lo,-0.0426,
+QCovStateMinusNoSelLongTestHi,0.13,tables/night/test_coverage.csv,line 88 [point=+2;row=SYSMW;K=4],diff_hi,0.1277,
+QCovStateMinusNoSelLongTestCI,"\ensuremath{+}0.04 [\ensuremath{-}0.04, 0.13]",tables/night/test_coverage.csv,"see QCovStateMinusNoSelLongTest, QCovStateMinusNoSelLongTestLo, QCovStateMinusNoSelLongTestHi","M_state_minus_row,diff_lo,diff_hi",,combined cell
+QCovStateNoSelLongTest,0.49,tables/night/test_coverage.csv,line 88 [point=+2;row=SYSMW;K=4],coverage,0.4894,
+QCovStateLongTest,0.53,tables/night/test_coverage.csv,line 84 [point=+2;row=SYS-M;K=4],coverage,0.5319,
+QCovParticlesLongTest,0.87,tables/night/test_coverage.csv,line 105 [point=+2;row=UPPER_BOUND;K=1000],coverage,0.8723,
+QCovParticlesLongTestPct,87,tables/night/test_coverage.csv,line 105 [point=+2;row=UPPER_BOUND;K=1000],coverage,0.8723,whole percent
+QCovParticlesLongDev,0.90,tables/night/e1_coverage_at_k.csv,line 23 [point=+2;row=SUMMARY;quantity=particles_hold_truth (upper bound)],value,0.8968,
+QCovParticlesLongDevPct,90,tables/night/e1_coverage_at_k.csv,line 23 [point=+2;row=SUMMARY;quantity=particles_hold_truth (upper bound)],value,0.8968,whole percent
+QChanceBLongDev,0.44,tables/night/e1_coverage_at_k.csv,line 25 [point=+2;row=SUMMARY;quantity=chance_B (n_out random outcomes)],value,0.4446,
+QChanceBLongDevPct,44,tables/night/e1_coverage_at_k.csv,line 25 [point=+2;row=SUMMARY;quantity=chance_B (n_out random outcomes)],value,0.4446,whole percent
+QParticlesMinusBLongDev,\ensuremath{+}0.45,tables/night/e1_coverage_at_k.csv,line 26 [point=+2;row=SUMMARY;quantity=particles minus chance_B],value,0.4522,
+QParticlesMinusBLongDevLo,0.39,tables/night/e1_coverage_at_k.csv,line 26 [point=+2;row=SUMMARY;quantity=particles minus chance_B],lo,0.3905,
+QParticlesMinusBLongDevHi,0.51,tables/night/e1_coverage_at_k.csv,line 26 [point=+2;row=SUMMARY;quantity=particles minus chance_B],hi,0.5120,
+QParticlesMinusBLongDevCI,"\ensuremath{+}0.45 [0.39, 0.51]",tables/night/e1_coverage_at_k.csv,"see QParticlesMinusBLongDev, QParticlesMinusBLongDevLo, QParticlesMinusBLongDevHi","value,lo,hi",,combined cell
+QNoutLongDev,34,tables/night/e1_coverage_at_k.csv,line 27 [point=+2;row=SUMMARY;quantity=n_out],value,34.2143,
+QCovKOneLongDev,0.22,tables/night/e1_coverage_at_k.csv,line 29 [point=+2;row=METHOD;K=1],value,0.2222,
+QCovKOneLongDevPct,22,tables/night/e1_coverage_at_k.csv,line 29 [point=+2;row=METHOD;K=1],value,0.2222,whole percent
+QCovKPhysOneLongDev,0.16,tables/night/e1_coverage_at_k.csv,line 34 [point=+2;row=NAIVE;K=1],value,0.1587,
+QCovKChanceOneLongDev,0.04,tables/night/e1_coverage_at_k.csv,line 39 [point=+2;row=B;K=1],value,0.0371,
+QCovKFourLongDev,0.56,tables/night/e1_coverage_at_k.csv,line 31 [point=+2;row=METHOD;K=4],value,0.5635,
+QCovKFourLongDevPct,56,tables/night/e1_coverage_at_k.csv,line 31 [point=+2;row=METHOD;K=4],value,0.5635,whole percent
+QCovKPhysFourLongDev,0.40,tables/night/e1_coverage_at_k.csv,line 36 [point=+2;row=NAIVE;K=4],value,0.4048,
+QCovKChanceFourLongDev,0.14,tables/night/e1_coverage_at_k.csv,line 41 [point=+2;row=B;K=4],value,0.1447,
+QCovKEightLongDev,0.71,tables/night/e1_coverage_at_k.csv,line 32 [point=+2;row=METHOD;K=8],value,0.7063,
+QCovKEightLongDevPct,71,tables/night/e1_coverage_at_k.csv,line 32 [point=+2;row=METHOD;K=8],value,0.7063,whole percent
+QCovKPhysEightLongDev,0.52,tables/night/e1_coverage_at_k.csv,line 37 [point=+2;row=NAIVE;K=8],value,0.5238,
+QCovKChanceEightLongDev,0.26,tables/night/e1_coverage_at_k.csv,line 42 [point=+2;row=B;K=8],value,0.2597,
+QCovKSixteenLongDev,0.83,tables/night/e1_coverage_at_k.csv,line 33 [point=+2;row=METHOD;K=16],value,0.8333,
+QCovKSixteenLongDevPct,83,tables/night/e1_coverage_at_k.csv,line 33 [point=+2;row=METHOD;K=16],value,0.8333,whole percent
+QCovKPhysSixteenLongDev,0.59,tables/night/e1_coverage_at_k.csv,line 38 [point=+2;row=NAIVE;K=16],value,0.5873,
+QCovKChanceSixteenLongDev,0.42,tables/night/e1_coverage_at_k.csv,line 43 [point=+2;row=B;K=16],value,0.4240,
+QCovRealLongDev,0.84,tables/postfix/R2_coverage.csv,line 88 [point=+2;row=REAL;K=1],coverage,0.8413,
+QAbPhysD,\ensuremath{+}0.57,tables/postfix/ablations.csv,"line 7 [point=+0;row=NAIVE;ablation=no gate (naive physics, same renderer);metric=method minus row d']",value,0.5671,
+QAbPhysDLo,0.35,tables/postfix/ablations.csv,"line 7 [point=+0;row=NAIVE;ablation=no gate (naive physics, same renderer);metric=method minus row d']",lo,0.3543,
+QAbPhysDHi,0.79,tables/postfix/ablations.csv,"line 7 [point=+0;row=NAIVE;ablation=no gate (naive physics, same renderer);metric=method minus row d']",hi,0.7879,
+QAbPhysDCI,"\ensuremath{+}0.57 [0.35, 0.79]",tables/postfix/ablations.csv,"see QAbPhysD, QAbPhysDLo, QAbPhysDHi","value,lo,hi",,combined cell
+QAbPhysF,\ensuremath{-}0.08,tables/postfix/ablations.csv,"line 6 [point=+0;row=NAIVE;ablation=no gate (naive physics, same renderer);metric=method minus row F3]",value,-0.0822,
+QAbPhysFLo,\ensuremath{-}0.14,tables/postfix/ablations.csv,"line 6 [point=+0;row=NAIVE;ablation=no gate (naive physics, same renderer);metric=method minus row F3]",lo,-0.1356,
+QAbPhysFHi,\ensuremath{-}0.03,tables/postfix/ablations.csv,"line 6 [point=+0;row=NAIVE;ablation=no gate (naive physics, same renderer);metric=method minus row F3]",hi,-0.0318,
+QAbPhysFCI,"\ensuremath{-}0.08 [\ensuremath{-}0.14, \ensuremath{-}0.03]",tables/postfix/ablations.csv,"see QAbPhysF, QAbPhysFLo, QAbPhysFHi","value,lo,hi",,combined cell
+QAbNoSelCov,\ensuremath{+}0.08,tables/postfix/ablations.csv,line 35 [point=+0;row=SYSMW;metric=coverage@4; method minus row],value,0.0794,
+QAbNoSelCovLo,0.03,tables/postfix/ablations.csv,line 35 [point=+0;row=SYSMW;metric=coverage@4; method minus row],lo,0.0317,
+QAbNoSelCovHi,0.13,tables/postfix/ablations.csv,line 35 [point=+0;row=SYSMW;metric=coverage@4; method minus row],hi,0.1270,
+QAbNoSelCovCI,"\ensuremath{+}0.08 [0.03, 0.13]",tables/postfix/ablations.csv,"see QAbNoSelCov, QAbNoSelCovLo, QAbNoSelCovHi","value,lo,hi",,combined cell
+QAbRuleD,\ensuremath{+}0.53,tables/postfix/ablations.csv,line 13 [point=+0;row=RULEGATE_A0;metric=method minus row d'],value,0.5297,
+QAbRuleDLo,0.33,tables/postfix/ablations.csv,line 13 [point=+0;row=RULEGATE_A0;metric=method minus row d'],lo,0.3321,
+QAbRuleDHi,0.72,tables/postfix/ablations.csv,line 13 [point=+0;row=RULEGATE_A0;metric=method minus row d'],hi,0.7245,
+QAbRuleDCI,"\ensuremath{+}0.53 [0.33, 0.72]",tables/postfix/ablations.csv,"see QAbRuleD, QAbRuleDLo, QAbRuleDHi","value,lo,hi",,combined cell
+QAbVideoD,\ensuremath{+}1.12,tables/postfix/ablations.csv,line 4 [point=+0;row=BASE;metric=method minus row d'],value,1.1212,
+QAbVideoDLo,0.90,tables/postfix/ablations.csv,line 4 [point=+0;row=BASE;metric=method minus row d'],lo,0.8964,
+QAbVideoDHi,1.36,tables/postfix/ablations.csv,line 4 [point=+0;row=BASE;metric=method minus row d'],hi,1.3591,
+QAbVideoDCI,"\ensuremath{+}1.12 [0.90, 1.36]",tables/postfix/ablations.csv,"see QAbVideoD, QAbVideoDLo, QAbVideoDHi","value,lo,hi",,combined cell
+QAbFirstD,\ensuremath{+}0.15,tables/postfix/ablations.csv,line 160 [point=+0;row=SYS-M;metric=d' future 1 minus mean of 4],value,0.1546,
+QAbFirstDLo,0.06,tables/postfix/ablations.csv,line 160 [point=+0;row=SYS-M;metric=d' future 1 minus mean of 4],lo,0.0615,
+QAbFirstDHi,0.25,tables/postfix/ablations.csv,line 160 [point=+0;row=SYS-M;metric=d' future 1 minus mean of 4],hi,0.2527,
+QAbFirstDCI,"\ensuremath{+}0.15 [0.06, 0.25]",tables/postfix/ablations.csv,"see QAbFirstD, QAbFirstDLo, QAbFirstDHi","value,lo,hi",,combined cell
+QAbPhysDLong,\ensuremath{+}0.36,tables/postfix/ablations.csv,"line 22 [point=+2;row=NAIVE;ablation=no gate (naive physics, same renderer);metric=method minus row d']",value,0.3614,
+QAbPhysDLongLo,0.18,tables/postfix/ablations.csv,"line 22 [point=+2;row=NAIVE;ablation=no gate (naive physics, same renderer);metric=method minus row d']",lo,0.1800,
+QAbPhysDLongHi,0.54,tables/postfix/ablations.csv,"line 22 [point=+2;row=NAIVE;ablation=no gate (naive physics, same renderer);metric=method minus row d']",hi,0.5364,
+QAbPhysDLongCI,"\ensuremath{+}0.36 [0.18, 0.54]",tables/postfix/ablations.csv,"see QAbPhysDLong, QAbPhysDLongLo, QAbPhysDLongHi","value,lo,hi",,combined cell
+QAbPhysFLong,\ensuremath{-}0.07,tables/postfix/ablations.csv,"line 21 [point=+2;row=NAIVE;ablation=no gate (naive physics, same renderer);metric=method minus row F3]",value,-0.0658,
+QAbPhysFLongLo,\ensuremath{-}0.11,tables/postfix/ablations.csv,"line 21 [point=+2;row=NAIVE;ablation=no gate (naive physics, same renderer);metric=method minus row F3]",lo,-0.1140,
+QAbPhysFLongHi,\ensuremath{-}0.02,tables/postfix/ablations.csv,"line 21 [point=+2;row=NAIVE;ablation=no gate (naive physics, same renderer);metric=method minus row F3]",hi,-0.0187,
+QAbPhysFLongCI,"\ensuremath{-}0.07 [\ensuremath{-}0.11, \ensuremath{-}0.02]",tables/postfix/ablations.csv,"see QAbPhysFLong, QAbPhysFLongLo, QAbPhysFLongHi","value,lo,hi",,combined cell
+QAbNoSelCovLong,\ensuremath{+}0.04,tables/postfix/ablations.csv,line 43 [point=+2;row=SYSMW;metric=coverage@4; method minus row],value,0.0397,
+QAbNoSelCovLongLo,0.00,tables/postfix/ablations.csv,line 43 [point=+2;row=SYSMW;metric=coverage@4; method minus row],lo,0.0000,
+QAbNoSelCovLongHi,0.08,tables/postfix/ablations.csv,line 43 [point=+2;row=SYSMW;metric=coverage@4; method minus row],hi,0.0794,
+QAbNoSelCovLongCI,"\ensuremath{+}0.04 [0.00, 0.08]",tables/postfix/ablations.csv,"see QAbNoSelCovLong, QAbNoSelCovLongLo, QAbNoSelCovLongHi","value,lo,hi",,combined cell
+QAbRuleDLong,\ensuremath{+}0.36,tables/postfix/ablations.csv,line 28 [point=+2;row=RULEGATE_A0;metric=method minus row d'],value,0.3604,
+QAbRuleDLongLo,0.17,tables/postfix/ablations.csv,line 28 [point=+2;row=RULEGATE_A0;metric=method minus row d'],lo,0.1692,
+QAbRuleDLongHi,0.54,tables/postfix/ablations.csv,line 28 [point=+2;row=RULEGATE_A0;metric=method minus row d'],hi,0.5447,
+QAbRuleDLongCI,"\ensuremath{+}0.36 [0.17, 0.54]",tables/postfix/ablations.csv,"see QAbRuleDLong, QAbRuleDLongLo, QAbRuleDLongHi","value,lo,hi",,combined cell
+QAbVideoDLong,\ensuremath{+}1.26,tables/postfix/ablations.csv,line 19 [point=+2;row=BASE;metric=method minus row d'],value,1.2623,
+QAbVideoDLongLo,1.07,tables/postfix/ablations.csv,line 19 [point=+2;row=BASE;metric=method minus row d'],lo,1.0742,
+QAbVideoDLongHi,1.46,tables/postfix/ablations.csv,line 19 [point=+2;row=BASE;metric=method minus row d'],hi,1.4604,
+QAbVideoDLongCI,"\ensuremath{+}1.26 [1.07, 1.46]",tables/postfix/ablations.csv,"see QAbVideoDLong, QAbVideoDLongLo, QAbVideoDLongHi","value,lo,hi",,combined cell
+QAbFirstDLong,\ensuremath{+}0.22,tables/postfix/ablations.csv,line 171 [point=+2;row=SYS-M;metric=d' future 1 minus mean of 4],value,0.2240,
+QAbFirstDLongLo,0.11,tables/postfix/ablations.csv,line 171 [point=+2;row=SYS-M;metric=d' future 1 minus mean of 4],lo,0.1141,
+QAbFirstDLongHi,0.35,tables/postfix/ablations.csv,line 171 [point=+2;row=SYS-M;metric=d' future 1 minus mean of 4],hi,0.3453,
+QAbFirstDLongCI,"\ensuremath{+}0.22 [0.11, 0.35]",tables/postfix/ablations.csv,"see QAbFirstDLong, QAbFirstDLongLo, QAbFirstDLongHi","value,lo,hi",,combined cell
+QAbPhysDTest,\ensuremath{+}0.53,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],M_minus_row_dd,0.5310,
+QAbPhysDTestLo,0.18,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],dd_lo,0.1765,
+QAbPhysDTestHi,0.90,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],dd_hi,0.8987,
+QAbPhysDTestCI,"\ensuremath{+}0.53 [0.18, 0.90]",tables/night/test_rows.csv,"see QAbPhysDTest, QAbPhysDTestLo, QAbPhysDTestHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QAbPhysFTest,\ensuremath{-}0.05,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],M_minus_row_dF3,-0.0510,
+QAbPhysFTestLo,\ensuremath{-}0.16,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],dF3_lo,-0.1560,
+QAbPhysFTestHi,0.05,tables/night/test_rows.csv,line 9 [point=+0;group=ALL47;row=NAIVE],dF3_hi,0.0536,
+QAbPhysFTestCI,"\ensuremath{-}0.05 [\ensuremath{-}0.16, 0.05]",tables/night/test_rows.csv,"see QAbPhysFTest, QAbPhysFTestLo, QAbPhysFTestHi","M_minus_row_dF3,dF3_lo,dF3_hi",,combined cell
+QAbRuleDTest,\ensuremath{+}0.29,tables/night/test_rows.csv,line 22 [point=+0;group=STATE;row=RULEGATE_A0],M_minus_row_dd,0.2877,
+QAbRuleDTestLo,\ensuremath{-}0.10,tables/night/test_rows.csv,line 22 [point=+0;group=STATE;row=RULEGATE_A0],dd_lo,-0.0973,
+QAbRuleDTestHi,0.65,tables/night/test_rows.csv,line 22 [point=+0;group=STATE;row=RULEGATE_A0],dd_hi,0.6497,
+QAbRuleDTestCI,"\ensuremath{+}0.29 [\ensuremath{-}0.10, 0.65]",tables/night/test_rows.csv,"see QAbRuleDTest, QAbRuleDTestLo, QAbRuleDTestHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QAbVideoDTest,\ensuremath{+}1.10,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],M_minus_row_dd,1.0989,
+QAbVideoDTestLo,0.75,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],dd_lo,0.7485,
+QAbVideoDTestHi,1.48,tables/night/test_rows.csv,line 5 [point=+0;group=ALL47;row=BASE],dd_hi,1.4770,
+QAbVideoDTestCI,"\ensuremath{+}1.10 [0.75, 1.48]",tables/night/test_rows.csv,"see QAbVideoDTest, QAbVideoDTestLo, QAbVideoDTestHi","M_minus_row_dd,dd_lo,dd_hi",,combined cell
+QBlindOursMoved,0.47,tables/night/e3_audit_postfix.csv,line 10 [source=postfix;row=METHOD_POSTFIX;labeller=pooled],moved_MOVED,0.4744,
+QBlindOursMovedLo,0.32,tables/night/e3_audit_postfix.csv,line 10 [source=postfix;row=METHOD_POSTFIX;labeller=pooled],moved_MOVED_lo,0.3176,
+QBlindOursMovedHi,0.62,tables/night/e3_audit_postfix.csv,line 10 [source=postfix;row=METHOD_POSTFIX;labeller=pooled],moved_MOVED_hi,0.6220,
+QBlindOursMovedCI,"0.47 [0.32, 0.62]",tables/night/e3_audit_postfix.csv,"see QBlindOursMoved, QBlindOursMovedLo, QBlindOursMovedHi","moved_MOVED,moved_MOVED_lo,moved_MOVED_hi",,combined cell
+QBlindOursMovedPct,47,tables/night/e3_audit_postfix.csv,line 10 [source=postfix;row=METHOD_POSTFIX;labeller=pooled],moved_MOVED,0.4744,whole percent
+QBlindOursStayedMoved,0.19,tables/night/e3_audit_postfix.csv,line 10 [source=postfix;row=METHOD_POSTFIX;labeller=pooled],stayed_MOVED,0.1897,
+QBlindRealMoved,0.92,tables/night/e3_audit_postfix.csv,line 4 [source=postfix;row=REAL;labeller=pooled],moved_MOVED,0.9167,
+QBlindRealMovedLo,0.83,tables/night/e3_audit_postfix.csv,line 4 [source=postfix;row=REAL;labeller=pooled],moved_MOVED_lo,0.8289,
+QBlindRealMovedHi,0.98,tables/night/e3_audit_postfix.csv,line 4 [source=postfix;row=REAL;labeller=pooled],moved_MOVED_hi,0.9812,
+QBlindRealMovedCI,"0.92 [0.83, 0.98]",tables/night/e3_audit_postfix.csv,"see QBlindRealMoved, QBlindRealMovedLo, QBlindRealMovedHi","moved_MOVED,moved_MOVED_lo,moved_MOVED_hi",,combined cell
+QBlindRealMovedPct,92,tables/night/e3_audit_postfix.csv,line 4 [source=postfix;row=REAL;labeller=pooled],moved_MOVED,0.9167,whole percent
+QBlindRealStayedMoved,0.06,tables/night/e3_audit_postfix.csv,line 4 [source=postfix;row=REAL;labeller=pooled],stayed_MOVED,0.0560,
+QBlindBaseMoved,0.07,tables/night/e3_audit_postfix.csv,line 7 [source=postfix;row=BASE;labeller=pooled],moved_MOVED,0.0705,
+QBlindBaseMovedLo,0.01,tables/night/e3_audit_postfix.csv,line 7 [source=postfix;row=BASE;labeller=pooled],moved_MOVED_lo,0.0064,
+QBlindBaseMovedHi,0.17,tables/night/e3_audit_postfix.csv,line 7 [source=postfix;row=BASE;labeller=pooled],moved_MOVED_hi,0.1739,
+QBlindBaseMovedCI,"0.07 [0.01, 0.17]",tables/night/e3_audit_postfix.csv,"see QBlindBaseMoved, QBlindBaseMovedLo, QBlindBaseMovedHi","moved_MOVED,moved_MOVED_lo,moved_MOVED_hi",,combined cell
+QBlindBaseMovedPct,7,tables/night/e3_audit_postfix.csv,line 7 [source=postfix;row=BASE;labeller=pooled],moved_MOVED,0.0705,whole percent
+QBlindBaseStayedMoved,0.06,tables/night/e3_audit_postfix.csv,line 7 [source=postfix;row=BASE;labeller=pooled],stayed_MOVED,0.0603,
+QPlausOne,22,tables/night/e3_audit_postfix.csv,line 8 [source=postfix;row=METHOD_POSTFIX;labeller=L1],frame_plausible,22,
+QPlausTwo,23,tables/night/e3_audit_postfix.csv,line 9 [source=postfix;row=METHOD_POSTFIX;labeller=L2],frame_plausible,23,
+QPlausClips,23,tables/night/e3_audit_postfix.csv,line 8 [source=postfix;row=METHOD_POSTFIX;labeller=L1],n_clips,23,
+QBlindRec,23,tables/night/e3_audit_postfix.csv,line 8 [source=postfix;row=METHOD_POSTFIX;labeller=L1],n_clips,23,one clip per recording: the audit covers this many recordings
+QCubeRec,108,tables/cube2_state_rows.csv,line 2 [point=2;row=CUBE-METHOD],n_usable,108,
+QCubeDUnd,0.55,tables/cube2_state_rows.csv,line 2 [point=2;row=CUBE-METHOD],S1_dprime_und,0.5532,
+QCubeDUndLo,0.22,tables/cube2_state_rows.csv,line 2 [point=2;row=CUBE-METHOD],S1_lo,0.2170,
+QCubeDUndHi,0.91,tables/cube2_state_rows.csv,line 2 [point=2;row=CUBE-METHOD],S1_hi,0.9118,
+QCubeDUndCI,"0.55 [0.22, 0.91]",tables/cube2_state_rows.csv,"see QCubeDUnd, QCubeDUndLo, QCubeDUndHi","S1_dprime_und,S1_lo,S1_hi",,combined cell
+QCubeCovOursLong,0.46,tables/cube2_state_rows.csv,line 2 [point=2;row=CUBE-METHOD],cov4,0.4630,
+QCubeCovOursLongPct,46,tables/cube2_state_rows.csv,line 2 [point=2;row=CUBE-METHOD],cov4,0.4630,whole percent
+QCubeCovOurs,0.15,tables/cube2_state_rows.csv,line 9 [point=0;row=CUBE-METHOD],cov4,0.1481,
+QCubeCovOursPct,15,tables/cube2_state_rows.csv,line 9 [point=0;row=CUBE-METHOD],cov4,0.1481,whole percent
+QCubeCovCopyLong,0.21,tables/cube2_state_rows.csv,line 7 [point=2;row=FROZEN],cov4,0.2130,
+QCubeCovCopyLongPct,21,tables/cube2_state_rows.csv,line 7 [point=2;row=FROZEN],cov4,0.2130,whole percent
+QCubeCovCopy,0.01,tables/cube2_state_rows.csv,line 14 [point=0;row=FROZEN],cov4,0.0093,
+QCubeCovCopyPct,1,tables/cube2_state_rows.csv,line 14 [point=0;row=FROZEN],cov4,0.0093,whole percent
+QCubeCovPhysLong,0.17,tables/cube2_state_rows.csv,line 4 [point=2;row=NAIVE],cov4,0.1667,
+QCubeCovPhysLongPct,17,tables/cube2_state_rows.csv,line 4 [point=2;row=NAIVE],cov4,0.1667,whole percent
+QCubeCovPhys,0.16,tables/cube2_state_rows.csv,line 11 [point=0;row=NAIVE],cov4,0.1574,
+QCubeCovPhysPct,16,tables/cube2_state_rows.csv,line 11 [point=0;row=NAIVE],cov4,0.1574,whole percent
+QCubeCovClimLong,0.35,tables/cube2_state_rows.csv,line 8 [point=2;row=CLIM],cov4,0.3519,
+QCubeCovClimLongPct,35,tables/cube2_state_rows.csv,line 8 [point=2;row=CLIM],cov4,0.3519,whole percent
+QCubeCovClim,0.35,tables/cube2_state_rows.csv,line 15 [point=0;row=CLIM],cov4,0.3519,
+QCubeCovClimPct,35,tables/cube2_state_rows.csv,line 15 [point=0;row=CLIM],cov4,0.3519,whole percent
+QCubeCovNoSelLong,0.34,tables/cube2_state_rows.csv,line 5 [point=2;row=SYSMW],cov4,0.3426,
+QCubeCovNoSelLongPct,34,tables/cube2_state_rows.csv,line 5 [point=2;row=SYSMW],cov4,0.3426,whole percent
+QCubeCovNoSel,0.30,tables/cube2_state_rows.csv,line 12 [point=0;row=SYSMW],cov4,0.2963,
+QCubeCovNoSelPct,30,tables/cube2_state_rows.csv,line 12 [point=0;row=SYSMW],cov4,0.2963,whole percent
+QCubeCovMinusCopyLong,\ensuremath{+}0.25,tables/cube2_state_rows.csv,line 2 [point=2;row=CUBE-METHOD],S2_minus_frozen,0.2500,
+QCubeCovMinusCopyLongLo,0.14,tables/cube2_state_rows.csv,line 2 [point=2;row=CUBE-METHOD],S2_lo,0.1389,
+QCubeCovMinusCopyLongHi,0.36,tables/cube2_state_rows.csv,line 2 [point=2;row=CUBE-METHOD],S2_hi,0.3611,
+QCubeCovMinusCopyLongCI,"\ensuremath{+}0.25 [0.14, 0.36]",tables/cube2_state_rows.csv,"see QCubeCovMinusCopyLong, QCubeCovMinusCopyLongLo, QCubeCovMinusCopyLongHi","S2_minus_frozen,S2_lo,S2_hi",,combined cell
+QCubeFMinusPhysLong,\ensuremath{+}0.02,tables/cube2_state_rows.csv,line 2 [point=2;row=CUBE-METHOD],S3_minus_naive,0.0186,
+QCubeFMinusPhysLongLo,\ensuremath{-}0.06,tables/cube2_state_rows.csv,line 2 [point=2;row=CUBE-METHOD],S3_lo,-0.0558,
+QCubeFMinusPhysLongHi,0.09,tables/cube2_state_rows.csv,line 2 [point=2;row=CUBE-METHOD],S3_hi,0.0905,
+QCubeFMinusPhysLongCI,"\ensuremath{+}0.02 [\ensuremath{-}0.06, 0.09]",tables/cube2_state_rows.csv,"see QCubeFMinusPhysLong, QCubeFMinusPhysLongLo, QCubeFMinusPhysLongHi","S3_minus_naive,S3_lo,S3_hi",,combined cell
+QCubeHShort,0.27,tables/cube2_state_rows.csv,line 9 [point=0;row=CUBE-METHOD],H_und,0.2662,
+QCubeFShort,0.01,tables/cube2_state_rows.csv,line 9 [point=0;row=CUBE-METHOD],F_und,0.0093,
+QCubeCubes,816,tables/cube2_state_rows.csv,line 9 [point=0;row=CUBE-METHOD],n_und_moved + n_und_stayed,601+215,
+QCubeMovedShortPct,74,tables/cube2_state_rows.csv,line 9 [point=0;row=CUBE-METHOD],n_und_moved / (n_und_moved + n_und_stayed),601/816,"at the short look no cube is yet seen moving, so every cube is scored"
+QCubeDAllOursLong,1.34,cube/port2/score.json,"[""2""][""CUBE-METHOD""]",dprime_all,1.3445896264216994,
+QCubeDAllCopyLong,2.21,cube/port2/score.json,"[""2""][""FROZEN""]",dprime_all,2.2067406344753793,
+QCubeDAllPhysLong,0.88,cube/port2/score.json,"[""2""][""NAIVE""]",dprime_all,0.8771060431916267,
+QCovStateNoSelDevPct,29,tables/postfix/R2_coverage.csv,line 9 [point=+0;row=SYSMW;K=4],coverage,0.2857,whole percent
+QCovStateNoSelLongDevPct,52,tables/postfix/R2_coverage.csv,line 70 [point=+2;row=SYSMW;K=4],coverage,0.5238,whole percent
+QAucShareDev,0.80,tables/k2b_resolution.csv,line 2 [part=A;arm=SHARE;model=-;metric=AUC],value,0.8044,"EXPLORATORY (C75, V_K2b)"
+QAucGateDev,0.81,tables/k2b_resolution.csv,line 4 [part=A;arm=GATE;model=-;metric=AUC],value,0.8056,"EXPLORATORY (C75, V_K2b)"
+QAucGeoDev,0.80,tables/k2b_resolution.csv,line 10 [part=A;arm=GEO-EST;model=logit;metric=AUC],value,0.8041,"EXPLORATORY (C75, V_K2b)"
+QAucGeoShareDev,0.81,tables/k2b_resolution.csv,line 18 [part=A;arm=GEO-EST+q;model=logit;metric=AUC],value,0.8144,"EXPLORATORY (C75, V_K2b)"
+QAucGeoShareMinusShareDev,\ensuremath{+}0.01,tables/k2b_resolution.csv,line 28 [part=A;arm=GEO-EST+q - SHARE;model=logit;metric=dAUC],value,0.0100,
+QAucGeoShareMinusShareDevLo,\ensuremath{-}0.01,tables/k2b_resolution.csv,line 28 [part=A;arm=GEO-EST+q - SHARE;model=logit;metric=dAUC],lo,-0.0097,
+QAucGeoShareMinusShareDevHi,0.03,tables/k2b_resolution.csv,line 28 [part=A;arm=GEO-EST+q - SHARE;model=logit;metric=dAUC],hi,0.0292,
+QAucGeoShareMinusShareDevCI,"\ensuremath{+}0.01 [\ensuremath{-}0.01, 0.03]",tables/k2b_resolution.csv,"see QAucGeoShareMinusShareDev, QAucGeoShareMinusShareDevLo, QAucGeoShareMinusShareDevHi","value,lo,hi",,combined cell
+QJointOursOneDevPct,13,tables/k2b_joint.csv,line 2 [part=B;sampler=S6;K=1;quantity=coverage],value,0.1270,whole percent
+QJointIndepOneDevPct,13,tables/k2b_joint.csv,line 5 [part=B;sampler=INDEP-GATE;K=1;quantity=coverage],value,0.1270,whole percent
+QJointOursFourDevPct,37,tables/k2b_joint.csv,line 3 [part=B;sampler=S6;K=4;quantity=coverage],value,0.3651,whole percent
+QJointIndepFourDevPct,37,tables/k2b_joint.csv,line 6 [part=B;sampler=INDEP-GATE;K=4;quantity=coverage],value,0.3651,whole percent
+QJointOursSixteenDevPct,67,tables/k2b_joint.csv,line 4 [part=B;sampler=S6;K=16;quantity=coverage],value,0.6746,whole percent
+QJointIndepSixteenDevPct,57,tables/k2b_joint.csv,line 7 [part=B;sampler=INDEP-GATE;K=16;quantity=coverage],value,0.5714,whole percent
+QRankerFourDevPct,34,tables/k1b_ranker.csv,line 18 [stage=gate2;point=+0;row=in-sample ranker cov4],value,0.3413,whole percent
+QCubeHoldPct,62,tables/k1_cube_support.csv,line 2 [scene_type=cube_stacks;point=+0;quantity=particles_hold_truth (not seen moving)],value,0.6204,whole percent
+QCubeChancePct,48,tables/k1_cube_support.csv,"line 4 [scene_type=cube_stacks;point=+0;quantity=chance_B (E1 rule, gating)]",value,0.4836,whole percent
+QCubeHoldLongPct,68,tables/k1_cube_support.csv,line 11 [scene_type=cube_stacks;point=+2;quantity=particles_hold_truth (not seen moving)],value,0.6759,whole percent
+QCubeChanceLongPct,56,tables/k1_cube_support.csv,"line 13 [scene_type=cube_stacks;point=+2;quantity=chance_B (E1 rule, gating)]",value,0.5586,whole percent
+QOldAucShareDev,0.78,tables/k2_resolution.csv,line 2 [point=0;arm=SHARE;model=-;metric=AUC],value,0.7805,"EXPLORATORY, older inputs (C74, C74a)"
+QOldAucGeoDev,0.75,tables/k2_resolution.csv,line 10 [point=0;arm=GEO-EST;model=logit;metric=AUC],value,0.7511,"EXPLORATORY, older inputs; geometry folder later found stale (C75)"
+QCubeSealed,70,decision.md,line 1877,"regex ""Sealed cube part \((\d+) recordings\)""",70,count of sealed cube recordings; none opened
+QBaseFTestSeedOne,0.06,test_run/hypotheses/TEST_hypotheses.csv,line 22 [id=EX6] with tables/night/test_rows.csv line 3 [point=+0;group=ALL47;row=METHOD],F3 - stat,45/196 - 34/196,derived: (45-34)/196 resting pins
+QPlanBaseDTest,\ensuremath{+}0.86,test_run/hypotheses/TEST_hypotheses.csv,line 2 [id=A1],stat,0.8571,
+QPlanBaseDTestLo,0.34,test_run/hypotheses/TEST_hypotheses.csv,line 2 [id=A1],lo,0.3393,
+QPlanBaseDTestHi,1.46,test_run/hypotheses/TEST_hypotheses.csv,line 2 [id=A1],hi,1.4584,
+QPlanBaseDTestCI,"\ensuremath{+}0.86 [0.34, 1.46]",test_run/hypotheses/TEST_hypotheses.csv,"see QPlanBaseDTest, QPlanBaseDTestLo, QPlanBaseDTestHi","stat,lo,hi",,combined cell

@@ -1,0 +1,13 @@
+group,label,count,n,share,wilson_lo,wilson_hi,source
+M,STILL,3,40,0.075,0.026,0.199,oov2/audit/w14b_p0 (labels LABELS_1.csv; panels audit/w14b_p0/panels)
+M,DISPLACED,8,40,0.200,0.105,0.348,oov2/audit/w14b_p0 (labels LABELS_1.csv; panels audit/w14b_p0/panels)
+M,FELL,11,40,0.275,0.161,0.428,oov2/audit/w14b_p0 (labels LABELS_1.csv; panels audit/w14b_p0/panels)
+M,ARTIFACT,13,40,0.325,0.201,0.480,oov2/audit/w14b_p0 (labels LABELS_1.csv; panels audit/w14b_p0/panels)
+M,SCENE_SHIFT,1,40,0.025,0.004,0.129,oov2/audit/w14b_p0 (labels LABELS_1.csv; panels audit/w14b_p0/panels)
+M,UNCLEAR,4,40,0.100,0.040,0.231,oov2/audit/w14b_p0 (labels LABELS_1.csv; panels audit/w14b_p0/panels)
+N,STILL,20,40,0.500,0.352,0.648,oov2/audit/w14b_p0 (labels LABELS_1.csv; panels audit/w14b_p0/panels)
+N,DISPLACED,3,40,0.075,0.026,0.199,oov2/audit/w14b_p0 (labels LABELS_1.csv; panels audit/w14b_p0/panels)
+N,FELL,2,40,0.050,0.014,0.165,oov2/audit/w14b_p0 (labels LABELS_1.csv; panels audit/w14b_p0/panels)
+N,ARTIFACT,12,40,0.300,0.181,0.454,oov2/audit/w14b_p0 (labels LABELS_1.csv; panels audit/w14b_p0/panels)
+N,SCENE_SHIFT,1,40,0.025,0.004,0.129,oov2/audit/w14b_p0 (labels LABELS_1.csv; panels audit/w14b_p0/panels)
+N,UNCLEAR,2,40,0.050,0.014,0.165,oov2/audit/w14b_p0 (labels LABELS_1.csv; panels audit/w14b_p0/panels)

@@ -1,0 +1,16 @@
+test,point,a,b,n_rec,mean_a,mean_b,diff,lo,hi,extra
+W1_vs_strongest,8,LORA,FROZEN,126,0.1929,0.0241,+0.1688,+0.1491,+0.1889,mean<=+0.01
+W1_vs_base,8,LORA,BASE,126,0.1929,0.2070,-0.0141,-0.0278,-0.0007,hi<-0.01
+W2_noninf,0,LORA,T-PLATT,126,0.3875,0.1918,+0.1957,+0.1681,+0.2226,p=1.0000 holm_rejected=False
+W2_noninf,2,LORA,T-PLATT,126,0.3244,0.1353,+0.1891,+0.1622,+0.2145,p=1.0000 holm_rejected=False
+W3_recall_really_moved,0,LORA,BASE,123,0.2912,0.1130,-0.1782,-0.2329,-0.1256,real=0.7821 |gapLoRA|-|gapBase| hi<0
+W3_survivor_moved_call,8,LORA,BASE,123,0.2258,0.2944,-0.0686,-0.0976,-0.0403,real=0.1744 |gapLoRA|-|gapBase| hi<0
+sec_brier_vs_base,0,LORA,BASE,126,0.3875,0.3995,-0.0120,-0.0365,+0.0115,
+sec_stayed_call,0,LORA,BASE,125,0.2859,0.1461,+0.1398,+0.1042,+0.1767,
+sec_recall,0,LORA,BASE,123,0.2912,0.1130,+0.1782,+0.1256,+0.2329,
+sec_brier_vs_base,2,LORA,BASE,126,0.3244,0.3381,-0.0137,-0.0356,+0.0084,
+sec_stayed_call,2,LORA,BASE,125,0.3165,0.1883,+0.1282,+0.0832,+0.1738,
+sec_recall,2,LORA,BASE,123,0.4798,0.2611,+0.2188,+0.1636,+0.2750,
+sec_brier_vs_base,8,LORA,BASE,126,0.1929,0.2070,-0.0141,-0.0278,-0.0007,
+sec_stayed_call,8,LORA,BASE,125,0.2095,0.2917,-0.0822,-0.1267,-0.0400,
+sec_recall,8,LORA,BASE,123,0.7672,0.7550,+0.0121,-0.0139,+0.0419,

@@ -1,0 +1,13 @@
+point,split,row,n_pins,n_rec,mean_p,brier_moved,real_rate,realframe_call_rate,source
+0,all,GVID,1007,126,0.1182,0.4296,0.3962,0.3903,oov2/T3/gvid_p0.json
+0,all,VIDEO-S01,1007,126,0.1773,0.4166,0.3962,0.3903,oov2/T3/video_s01_p0.json
+0,survivors,GVID,1007,126,0.1182,0.4296,0.3962,0.3903,oov2/T3/gvid_p0.json
+0,survivors,VIDEO-S01,1007,126,0.1773,0.4166,0.3962,0.3903,oov2/T3/video_s01_p0.json
+0,movers,GVID,0,0,nan,nan,nan,nan,oov2/T3/gvid_p0.json
+0,movers,VIDEO-S01,0,0,nan,nan,nan,nan,oov2/T3/video_s01_p0.json
+8,all,GVID,1007,126,0.3649,0.1675,0.3962,0.3903,oov2/T3/gvid_p8.json
+8,all,VIDEO-S01,1007,126,0.4652,0.2258,0.3962,0.3903,oov2/T3/video_s01_p8.json
+8,survivors,GVID,611,123,0.1170,0.1453,0.0311,0.1538,oov2/T3/gvid_p8.json
+8,survivors,VIDEO-S01,611,123,0.2725,0.2529,0.0311,0.1538,oov2/T3/video_s01_p8.json
+8,movers,GVID,396,123,0.7475,0.2076,0.9596,0.7551,oov2/T3/gvid_p8.json
+8,movers,VIDEO-S01,396,123,0.7626,0.2128,0.9596,0.7551,oov2/T3/video_s01_p8.json

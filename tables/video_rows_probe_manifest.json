@@ -1,0 +1,126 @@
+{
+ "_what": "card S3: causal probes on base VACE-1.3B (decision C5, C11), 64 recordings, seed 0. Own manifest: a 64-recording row would shrink the common pin set of tables/video_rows_r*.csv (reports_w/S2_report.md). Reference BASE_S0 = the unedited seed-0 base VACE clips of the same recordings. v3 rows: T3r3/<name>_p{k}.json (score_video3.py --rows).",
+ "reference": "BASE_S0",
+ "points": [
+  0,
+  8
+ ],
+ "tables": {
+  "v1": "tables/video_rows_probe_r1.csv",
+  "v2": "tables/video_rows_probe_r2.csv"
+ },
+ "rows": [
+  {
+   "name": "REAL",
+   "readout": "v1",
+   "kind": "real",
+   "K": 1,
+   "files": [
+    "T3/readout_real.json"
+   ]
+  },
+  {
+   "name": "BASE_S0",
+   "readout": "v1",
+   "kind": "video",
+   "K": 1,
+   "files": [
+    "T3/base2_BASE_S0_p{k}.json"
+   ]
+  },
+  {
+   "name": "PROBE_FREEZE",
+   "readout": "v1",
+   "kind": "video",
+   "K": 1,
+   "files": [
+    "T3/base2_FREEZE_p{k}.json"
+   ],
+   "points": [
+    0,
+    8
+   ]
+  },
+  {
+   "name": "PROBE_REVERSE",
+   "readout": "v1",
+   "kind": "video",
+   "K": 1,
+   "files": [
+    "T3/base2_REVERSE_p{k}.json"
+   ],
+   "points": [
+    0,
+    8
+   ]
+  },
+  {
+   "name": "PROBE_NOBALL",
+   "readout": "v1",
+   "kind": "video",
+   "K": 1,
+   "files": [
+    "T3/base2_NOBALL_p{k}.json"
+   ],
+   "points": [
+    8
+   ]
+  },
+  {
+   "name": "REAL",
+   "readout": "v2",
+   "kind": "real",
+   "K": 1,
+   "files": [
+    "T3/readout2_real.json"
+   ]
+  },
+  {
+   "name": "BASE_S0",
+   "readout": "v2",
+   "kind": "video",
+   "K": 1,
+   "files": [
+    "T3r2/base2_BASE_S0_p{k}.json"
+   ]
+  },
+  {
+   "name": "PROBE_FREEZE",
+   "readout": "v2",
+   "kind": "video",
+   "K": 1,
+   "files": [
+    "T3r2/base2_FREEZE_p{k}.json"
+   ],
+   "points": [
+    0,
+    8
+   ]
+  },
+  {
+   "name": "PROBE_REVERSE",
+   "readout": "v2",
+   "kind": "video",
+   "K": 1,
+   "files": [
+    "T3r2/base2_REVERSE_p{k}.json"
+   ],
+   "points": [
+    0,
+    8
+   ]
+  },
+  {
+   "name": "PROBE_NOBALL",
+   "readout": "v2",
+   "kind": "video",
+   "K": 1,
+   "files": [
+    "T3r2/base2_NOBALL_p{k}.json"
+   ],
+   "points": [
+    8
+   ]
+  }
+ ]
+}

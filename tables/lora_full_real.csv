@@ -1,0 +1,7 @@
+quantity,point,n_rec,real_frame_readout,source
+stayed_call,0,125,0.1569,code/lora_full.py --synthetic real (LoRA replaced by the read-out calls on the real return frames; same 1007-pin set; per-recording mean)
+recall,0,123,0.7821,code/lora_full.py --synthetic real (LoRA replaced by the read-out calls on the real return frames; same 1007-pin set; per-recording mean)
+stayed_call,2,125,0.1569,code/lora_full.py --synthetic real (LoRA replaced by the read-out calls on the real return frames; same 1007-pin set; per-recording mean)
+recall,2,123,0.7821,code/lora_full.py --synthetic real (LoRA replaced by the read-out calls on the real return frames; same 1007-pin set; per-recording mean)
+stayed_call,8,125,0.1569,code/lora_full.py --synthetic real (LoRA replaced by the read-out calls on the real return frames; same 1007-pin set; per-recording mean)
+recall,8,123,0.7821,code/lora_full.py --synthetic real (LoRA replaced by the read-out calls on the real return frames; same 1007-pin set; per-recording mean)

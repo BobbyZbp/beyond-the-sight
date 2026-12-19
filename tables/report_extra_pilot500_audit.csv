@@ -1,0 +1,17 @@
+# Render-LoRA pilot at step 500, blind audit (card W3 item 4). Values only from the verifier's report and the decision log; pilot H and F are in tables/pilot500.csv. Sources: reports_w/V13_verify_pilot500.md, reports_w/PA1_report.md; decision.md C34, C26a (iv), C33.
+metric,value,source_file,decision
+guard_n,385,reports_w/V13_verify_pilot500.md,C34
+guard_agree_v1,0.800,reports_w/V13_verify_pilot500.md,C34
+guard_kappa_v1,0.601,reports_w/V13_verify_pilot500.md,C34
+guard_agree_needed,0.85,decision.md,C26a (iv)
+moved_n,156,reports_w/V13_verify_pilot500.md,C34
+moved_not_standing,143,decision.md,C34
+moved_displaced_or_lying,65,reports_w/V13_verify_pilot500.md,C34
+moved_gone_or_deformed,78,reports_w/V13_verify_pilot500.md,C34
+stayed_n,232,reports_w/V13_verify_pilot500.md,C34
+stayed_disturbed,51,decision.md,C34
+stayed_gone_or_deformed,33,reports_w/V13_verify_pilot500.md,C34
+stayed_displaced,18,reports_w/V13_verify_pilot500.md,C34
+guard_gone_max,0.15,decision.md,C26a (iv)
+guard_gone_stayed,0.142,reports_w/V13_verify_pilot500.md,C34 / C33 (c) reading
+guard_gone_all,0.286,reports_w/V13_verify_pilot500.md,C34 literal reading

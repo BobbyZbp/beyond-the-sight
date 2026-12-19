@@ -1,0 +1,6 @@
+heldout_fold,n_rec,es_A0,es_A0FIX,es_A0N4000,es_A0FPS16,es_A0FPS20,es_STACK_s0,stack_minus_a0,mixture_given_to_fold,source
+0,23,0.2499,0.2510,0.2501,0.2604,0.2559,0.2490,-0.0009,A0:0.50+A0FIX:0.50,T2/scores/joint_p0.json + T2/stack/select_p0.json
+1,22,0.1965,0.1935,0.1941,0.2062,0.2000,0.1931,-0.0034,A0:0.50+A0FIX:0.50,T2/scores/joint_p0.json + T2/stack/select_p0.json
+2,29,0.2692,0.2548,0.2710,0.2943,0.2840,0.2701,+0.0009,A0:0.50+A0N4000:0.50,T2/scores/joint_p0.json + T2/stack/select_p0.json
+3,26,0.2019,0.2069,0.2042,0.2328,0.2191,0.2033,+0.0013,A0:0.50+A0FIX:0.50,T2/scores/joint_p0.json + T2/stack/select_p0.json
+4,26,0.2461,0.2502,0.2465,0.2632,0.2559,0.2464,+0.0003,A0:0.50+A0FIX:0.50,T2/scores/joint_p0.json + T2/stack/select_p0.json

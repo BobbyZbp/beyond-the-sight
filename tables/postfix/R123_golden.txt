@@ -1,0 +1,9 @@
+# golden checks of code/results_r123.py, 2026-12-13 06:39:50
+pass,readout4.py sha256,5e8782b545cff02a
+pass,+0 SYS-M / SYSMW K = 1, 2 draws are prefixes of the stored four,126 recordings
+pass,+2 SYS-M / SYSMW K = 1, 2 draws are prefixes of the stored four,126 recordings
+pass,+8 SYS-M / SYSMW K = 1, 2 draws are prefixes of the stored four,126 recordings
+pass,+0 state scored set = video 1,007 set; state truth = pins outcome,1007 vs 1007 objects, truth equal True
+pass,+0 harness state vectors = ensemble moved matrix (SYS-M, SYSMW, NAIVE; 126 x 3),0 recordings differ
+pass,+2 state scored set = video 1,007 set; state truth = pins outcome,1007 vs 1007 objects, truth equal True
+pass,+2 harness state vectors = ensemble moved matrix (SYS-M, SYSMW, NAIVE; 126 x 3),0 recordings differ

@@ -1,0 +1,32 @@
+# Read-out v4 adoption test and the pilot under v4 (card W3 follow-up 3). Values only from the verifier's report and the decision log. Sources: reports_w/V14_verify_readout4.md (own code, incl. "Follow-up: 750 vs 500"); decision.md C37, C32a, C32b, C35.
+metric,value,lo,hi,source_file,decision
+val2_sheets,512,,,reports_w/V14_verify_readout4.md,C37 / C32a
+val2_recordings,16,,,decision.md,C32 (c): indices 2 10 ... 122
+v4_agree,0.974,,,reports_w/V14_verify_readout4.md,C37
+v4_kappa,0.916,,,reports_w/V14_verify_readout4.md,C37
+v4_recall_stayed,0.980,,,reports_w/V14_verify_readout4.md,C37
+v4_recall_notstayed,0.947,,,reports_w/V14_verify_readout4.md,C37
+occluded_sheets,73,,,reports_w/V14_verify_readout4.md,C37 / C32b
+v4_noocc_agree,0.977,,,reports_w/V14_verify_readout4.md,C37
+v4_noocc_kappa,0.932,,,reports_w/V14_verify_readout4.md,C37
+v4_noocc_recall_stayed,0.985,,,reports_w/V14_verify_readout4.md,C37
+v4_noocc_recall_notstayed,0.947,,,reports_w/V14_verify_readout4.md,C37
+v3_val2_recall_notstayed,0.936,,,reports_w/V14_verify_readout4.md,C37 (1)
+ir2_sheets,101,,,reports_w/V14_verify_readout4.md,C37 (binary; one UNSURE of the 102-sheet subset left out)
+v4_recall_ns_rec_ci,0.947,0.903,0.982,reports_w/V14_verify_readout4.md,C37 (5)
+ns_recordings,13,,,decision.md,C37 (5)
+script_minutes_after_hash,4,,,decision.md,C37 (2)
+ir2_kappa,0.921,,,reports_w/V14_verify_readout4.md,C37
+v4_real_H,0.9925,,,reports_w/V14_verify_readout4.md,C37
+v4_real_F,0.028,,,reports_w/V14_verify_readout4.md,C37
+v4_real_moved_share,0.06,,,decision.md,C37 (4)
+p500_H3,0.891,,,reports_w/V14_verify_readout4.md,C37
+p500_F3,0.224,,,reports_w/V14_verify_readout4.md,C37
+p750_H3,0.904,,,reports_w/V14_verify_readout4.md,C37
+p750_F3,0.121,,,reports_w/V14_verify_readout4.md,C37
+d_F3_750_500,-0.103,-0.153,-0.055,reports_w/V14_verify_readout4.md,C37 / C35 proviso
+d_H3_750_500,0.013,-0.030,0.057,reports_w/V14_verify_readout4.md,C37 / C35 proviso
+fa_500_only,26,,,reports_w/V14_verify_readout4.md,C37 / C35 proviso
+fa_750_only,2,,,reports_w/V14_verify_readout4.md,C37 / C35 proviso
+audit500_v4_agree,0.961,,,reports_w/V14_verify_readout4.md,C37
+audit500_v4_kappa,0.922,,,reports_w/V14_verify_readout4.md,C37

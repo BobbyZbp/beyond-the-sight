@@ -1,0 +1,11 @@
+quantity,value,source
+n_pins,611,oov2/T3/g0b/*.json (code/g0b.py)
+n_recordings,123,oov2/T3/g0b/*.json (code/g0b.py)
+valid,611,oov2/T3/g0b/*.json (code/g0b.py)
+fitted,604,oov2/T3/g0b/*.json (code/g0b.py)
+agree,603,oov2/T3/g0b/*.json (code/g0b.py)
+share_agree,0.9869067103109657,oov2/T3/g0b/*.json (code/g0b.py)
+real_rate_all,0.031096563011456628,oov2/T3/g0b/*.json (code/g0b.py)
+real_rate_valid_flag,0.031096563011456628,oov2/T3/g0b/*.json (code/g0b.py)
+real_rate_valid_and_agree,0.029850746268656716,oov2/T3/g0b/*.json (code/g0b.py)
+G0b,PASS,oov2/T3/g0b/*.json (code/g0b.py)

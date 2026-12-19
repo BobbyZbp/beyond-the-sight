@@ -1,0 +1,5 @@
+check,value,target,tolerance,pass,source
+real moved, +8 survivors,0.031097,0.031,0.0005,True,/pscratch/sd/r/olduser/rfr/stage0_v3/CURVE_CORRECTED/curve_corrected_p8.json
+A0 Brier moved, +8 survivors,0.109999,0.110,0.0010,True,/pscratch/sd/r/olduser/rfr/stage0_v3/CURVE_CORRECTED/curve_corrected_p8.json
+FROZEN Brier moved, +8 survivors,0.031097,0.031,0.0010,True,/pscratch/sd/r/olduser/rfr/stage0_v3/CURVE_CORRECTED/curve_corrected_p8.json
+A0 share p in {0,1}, +8 survivors,0.697218,0.697,0.0020,True,/pscratch/sd/r/olduser/rfr/stage0_v3/CURVE_CORRECTED/curve_corrected_p8.json
